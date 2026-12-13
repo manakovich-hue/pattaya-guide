@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-12T00:00:00Z",
+  "rates": {
+    "base": "THB",
+    "RUB": 2.45,
+    "USD": 0.031,
+    "EUR": 0.027,
+    "GBP": 0.024,
+    "CNY": 0.22,
+    "updatedAt": "2026-12-12T00:00:00Z"
+  },
+  "weather": {
+    "lat": 12.9236,
+    "lon": 100.8825,
+    "daily": []
+  },
+  "events": [],
+  "prices": [
+    {
+      "id": "bahtbus",
+      "name": {
+        "ru": "Бас (сонгтэу) по городу",
+        "en": "Baht bus in town"
+      },
+      "value": {
+        "ru": "10–20 THB",
+        "en": "10–20 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "moto-short",
+      "name": {
+        "ru": "Мотобайк-такси, короткая поездка",
+        "en": "Motorbike taxi, short hop"
+      },
+      "value": {
+        "ru": "20–40 THB",
+        "en": "20–40 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "grab-town",
+      "name": {
+        "ru": "Grab через город",
+        "en": "Grab across town"
+      },
+      "value": {
+        "ru": "80–150 THB",
+        "en": "80–150 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "ferry-kohlarn",
+      "name": {
+        "ru": "Паром на Ко Лан",
+        "en": "Ferry to Koh Larn"
+      },
+      "value": {
+        "ru": "30 THB",
+        "en": "30 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "speedboat-kohlarn",
+      "name": {
+        "ru": "Спидбот на Ко Лан",
+        "en": "Speedboat to Koh Larn"
+      },
+      "value": {
+        "ru": "150–250 THB",
+        "en": "150–250 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "big-buddha",
+      "name": {
+        "ru": "Вход на Большого Будду",
+        "en": "Big Buddha entry"
+      },
+      "value": {
+        "ru": "Бесплатно (пожертвование)",
+        "en": "Free (donation)"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "sanctuary-of-truth",
+      "name": {
+        "ru": "Sanctuary of Truth",
+        "en": "Sanctuary of Truth"
+      },
+      "value": {
+        "ru": "500 THB",
+        "en": "500 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "nong-nooch",
+      "name": {
+        "ru": "Нонг Нуч (сад)",
+        "en": "Nong Nooch Garden"
+      },
+      "value": {
+        "ru": "500 THB",
+        "en": "500 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "tiffany-show",
+      "name": {
+        "ru": "Шоу Tiffany's",
+        "en": "Tiffany's show"
+      },
+      "value": {
+        "ru": "800–1200 THB",
+        "en": "800–1200 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "sunbed",
+      "name": {
+        "ru": "Лежак на пляже",
+        "en": "Sunbed on the beach"
+      },
+      "value": {
+        "ru": "100 THB",
+        "en": "100 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "airport-bus",
+      "name": {
+        "ru": "Автобус до Суварнабхуми",
+        "en": "Airport bus to Suvarnabhumi"
+      },
+      "value": {
+        "ru": "150 THB",
+        "en": "150 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "moto-rent",
+      "name": {
+        "ru": "Аренда байка, сутки",
+        "en": "Motorbike rental per day"
+      },
+      "value": {
+        "ru": "200–300 THB",
+        "en": "200–300 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "thai-massage",
+      "name": {
+        "ru": "Тайский массаж, 1 час",
+        "en": "Thai massage, 1 hour"
+      },
+      "value": {
+        "ru": "250–350 THB",
+        "en": "250–350 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "pad-thai",
+      "name": {
+        "ru": "Пад тай на улице",
+        "en": "Pad thai on the street"
+      },
+      "value": {
+        "ru": "50–70 THB",
+        "en": "50–70 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "chang-beer",
+      "name": {
+        "ru": "Большой Chang в 7-Eleven",
+        "en": "Large Chang beer in 7-Eleven"
+      },
+      "value": {
+        "ru": "65–75 THB",
+        "en": "65–75 THB"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "atm-fee",
+      "name": {
+        "ru": "Комиссия банкомата",
+        "en": "ATM fee"
+      },
+      "value": {
+        "ru": "220 THB",
+        "en": "220 THB"
+      },
+      "asOf": "2026-12"
+    }
+  ]
+}

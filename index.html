@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Паттайя · Путеводитель</title>
+<meta name="description" content="Круглогодичный путеводитель по Паттайе: климат по месяцам, события, рынки, пляжи, острова, транспорт и цены. Работает офлайн.">
+<meta name="theme-color" content="#053b52" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Паттайя">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar"></header>
+
+<main id="view" aria-live="polite"></main>
+
+<nav class="tabbar" id="tabbar">
+  <button class="tab" data-tab="home"><span class="ti">🏠</span><span data-i18n="tab.home">Главная</span></button>
+  <button class="tab" data-tab="events"><span class="ti">🎉</span><span data-i18n="tab.events">События</span></button>
+  <button class="tab" data-tab="places"><span class="ti">🏝</span><span data-i18n="tab.places">Места</span></button>
+  <button class="tab" data-tab="transport"><span class="ti">🚐</span><span data-i18n="tab.transport">Транспорт</span></button>
+  <button class="tab" data-tab="more"><span class="ti">☰</span><span data-i18n="tab.more">Ещё</span></button>
+</nav>
+
+<section class="sheet hidden" id="searchSheet" role="dialog" aria-label="Поиск">
+  <div class="sheet-head">
+    <div class="searchbox">
+      <span>🔎</span>
+      <input id="searchInput" type="search" placeholder="Пляжи, рынки, храмы, цены…" autocomplete="off" autocorrect="off">
+    </div>
+    <button class="cancel" id="searchCancel" data-i18n="cancel">Отмена</button>
+  </div>
+  <div class="sheet-body" id="searchResults"></div>
+</section>
+
+<div id="toast" role="status"></div>
+
+<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+<script src="js/data.js"></script>
+<script src="js/data2.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/food.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

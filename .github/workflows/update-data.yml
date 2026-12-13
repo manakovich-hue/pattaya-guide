@@ -1,0 +1,45 @@
+name: Update live data
+
+on:
+  schedule:
+    # 23:00 UTC = 06:00 in Bangkok (UTC+7), every day
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-live-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Refresh data/live.json
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Refresh exchange rates and forecast
+        run: node tools/update-data.mjs
+
+      - name: Commit data/live.json if changed
+        run: |
+          if git diff --quiet -- data/live.json; then
+            echo "data/live.json is unchanged — nothing to commit"
+            exit 0
+          fi
+          git config user.name "pattaya-guide-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/live.json
+          git commit -m "chore: update live data $(date -u +%Y-%m-%d)"
+          git push
+
+      # Deployment is intentionally not part of this workflow:
+      # GitHub Pages is configured manually (Settings → Pages).
