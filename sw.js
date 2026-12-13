@@ -1,6 +1,6 @@
 /* Pattaya Guide service worker.
    Bump CACHE_NAME when you change any asset so phones pick up the new version. */
-const CACHE_NAME = "pattaya-guide-v1.3.2";
+const CACHE_NAME = "pattaya-guide-v1.3.3";
 
 const PRECACHE = [
   "./",

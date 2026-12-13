@@ -726,7 +726,8 @@
     if (!d.phrases.length) return '<div class="empty">' + (state.lang === "ru" ? "Раздел наполняется" : "Coming soon") + "</div>";
     var html = '<div class="rows">';
     d.phrases.forEach(function (p) {
-      html += '<div class="phrase"><div><div class="ru">' + esc(L(p)) + '</div><div class="pr">' + esc(p.pron || "") + "</div></div>";
+      var label = state.lang === "ru" ? p.ru : p.en;
+      html += '<div class="phrase"><div><div class="ru">' + esc(label) + '</div><div class="pr">' + esc(p.pron || "") + "</div></div>";
       html += '<div style="text-align:right"><div class="th">' + esc(p.thai || "") + "</div>" + (p.thai ? '<button class="speak" data-say="' + esc(p.thai) + '" aria-label="speak">🔊</button>' : "") + "</div></div>";
     });
     html += "</div>";
