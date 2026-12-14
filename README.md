@@ -12,7 +12,9 @@
 > Screen via Safari → Share → Add to Home Screen. Service worker/offline mode requires
 > **https** or **localhost**. Prices and events are approximate — verify before you travel.
 
-Публичный URL: <https://manakovich-hue.github.io/pattaya-guide/>
+Публичные URL:
+<https://manakovich-hue.github.io/pattaya-guide/> (основной, GitHub Pages)
+<https://pattaya-guide-dtn.pages.dev/> (зеркало, Cloudflare Pages)
 
 Круглогодичный путеводитель по Паттайе: когда ехать и что происходит по месяцам, пляжи,
 острова, храмы, еда, транспорт, аэропорты Бангкока, обмен валют в 9 валютах, новости
@@ -123,7 +125,7 @@ pattaya-guide/
 ## Зеркало на Cloudflare Pages (Direct Upload)
 
 Сайт можно бесплатно продублировать на Cloudflare Pages: без лимита трафика для
-статики, быстрый CDN и адрес вида `https://pattaya-guide.pages.dev`. Код при этом
+статики, быстрый CDN и адрес вида `https://pattaya-guide-dtn.pages.dev`. Код при этом
 не меняется — приложение использует относительные пути и работает в любой папке.
 GitHub Pages остаётся основным адресом.
 
@@ -143,7 +145,7 @@ GitHub Pages остаётся основным адресом.
 5. Запустите workflow вручную: **Actions → Deploy to Cloudflare Pages → Run workflow**.
    Он сам создаст проект `pattaya-guide` (production branch `main`) и загрузит сайт.
 
-Через минуту сайт будет доступен по адресу `https://pattaya-guide.pages.dev`
+Через минуту сайт будет доступен по адресу `https://pattaya-guide-dtn.pages.dev`
 (если имя занято другим пользователем Cloudflare — поменяйте `CF_PAGES_PROJECT` в
 workflow и имя проекта).
 
