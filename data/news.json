@@ -1,0 +1,545 @@
+{
+  "version": 9,
+  "updatedAt": "2026-12-14T17:57:42.902Z",
+  "sources": [
+    {
+      "id": "pattaya-city",
+      "url": "https://www.pattaya.go.th/",
+      "official": true,
+      "name": {
+        "ru": "Мэрия Паттайи",
+        "en": "Pattaya City Hall"
+      },
+      "short": {
+        "ru": "Паттайя",
+        "en": "Pattaya"
+      }
+    },
+    {
+      "id": "tat",
+      "url": "https://www.tatnews.org/",
+      "official": true,
+      "name": {
+        "ru": "Туристическое управление Таиланда",
+        "en": "Tourism Authority of Thailand"
+      },
+      "short": {
+        "ru": "TAT",
+        "en": "TAT"
+      }
+    },
+    {
+      "id": "tat-pattaya",
+      "url": "https://www.tatnews.org/tag/pattaya/",
+      "official": true,
+      "name": {
+        "ru": "TAT · Паттайя",
+        "en": "TAT · Pattaya"
+      },
+      "short": {
+        "ru": "TAT",
+        "en": "TAT"
+      }
+    },
+    {
+      "id": "khaosod-pattaya",
+      "url": "https://www.khaosodenglish.com/tag/pattaya/",
+      "official": false,
+      "name": {
+        "ru": "Khaosod English",
+        "en": "Khaosod English"
+      },
+      "short": {
+        "ru": "Khaosod",
+        "en": "Khaosod"
+      }
+    },
+    {
+      "id": "thaiger-pattaya",
+      "url": "https://thethaiger.com/tag/pattaya/",
+      "official": false,
+      "name": {
+        "ru": "The Thaiger",
+        "en": "The Thaiger"
+      },
+      "short": {
+        "ru": "Thaiger",
+        "en": "Thaiger"
+      }
+    },
+    {
+      "id": "khaosod",
+      "url": "https://www.khaosodenglish.com/",
+      "official": false,
+      "name": {
+        "ru": "Khaosod English",
+        "en": "Khaosod English"
+      },
+      "short": {
+        "ru": "Khaosod",
+        "en": "Khaosod"
+      }
+    },
+    {
+      "id": "bangkokpost",
+      "url": "https://www.bangkokpost.com/rss/data/thailand.xml",
+      "official": false,
+      "name": {
+        "ru": "Bangkok Post",
+        "en": "Bangkok Post"
+      },
+      "short": {
+        "ru": "Bangkok Post",
+        "en": "Bangkok Post"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "2026-12-14-f0-9f-8e-89-e0-b8-99-e0-b8-b1-e0-b8-9",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "event"
+      ],
+      "date": "2026-12-14T08:51:48.000Z",
+      "link": "https://pattaya.go.th/2026/12/14/%f0%9f%8e%89%e0%b8%99%e0%b8%b1%e0%b8%9a%e0%b8%96%e0%b8%ad%e0%b8%a2%e0%b8%ab%e0%b8%a5%e0%b8%b1%e0%b8%87%e0%b8%aa%e0%b8%b9%e0%b9%88%e0%b8%9b%e0%b8%b5%e0%b9%83%e0%b8%ab%e0%b8%a1%e0%b9%88-%e0%b9%80/",
+      "image": "images/news/8aa0548f3775.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "Обратный отсчет до Нового года! Паттайя проводит интенсивные встречи по подготовке к обратному отсчету 2027, грандиозному событию на 3 полных дня",
+        "en": "Countdown to the New Year! Pattaya City holds intensive meetings to prepare for Countdown 2027, a grand event for 3 full days"
+      },
+      "summary": {
+        "ru": "(14 декабря 2026 г.) в конференц-зале 401 мэрии Паттайи. Г-н Дамронгкиат Финийкарн, заместитель мэра города Паттайя, председательствовал на совещании по подготовке к мероприятию Pattaya Countdown 2027 вместе с исполнительным комитетом города Паттайи. руководитель государственного учреждения и связанных с ним учреждений…",
+        "en": "(14 December 2026) at Meeting Room 401, Pattaya City Hall. Mr. Damrongkiat Phinijkarn, Deputy Mayor of Pattaya City Chaired the meeting to prepare for the Pattaya Countdown 2027 event along with the Pattaya City Executive Committee. head of government agency and related agencies…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "นับถอยหลังสู่ปีใหม่! เมืองพัทยาประชุมเข้มเตรียมจัด Countdown 2027 ยิ่งใหญ่ 3 วันเต็ม"
+      }
+    },
+    {
+      "id": "2026-12-09-f0-9f-8c-8a-f0-9f-8f-81-e0-b9-80-e0-b",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "tourism"
+      ],
+      "date": "2026-12-09T08:28:37.000Z",
+      "link": "https://pattaya.go.th/2026/12/09/%f0%9f%8c%8a%f0%9f%8f%81%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1%e0%b8%a3%e0%b8%b0%e0%b9%80/",
+      "image": "images/news/36cc04186e40.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "Паттайя-Сити готовится к битве на гидроциклах мирового класса! «WGP#1 WATERJET WORLD CUP 2026» Спортсмены из более чем 40 стран соревнуются с 13 по 17 января 2027 года на пляже Джомтьен!!",
+        "en": "Pattaya City is gearing up for a world-class jet ski battle! “WGP#1 WATERJET WORLD CUP 2026” Athletes from over 40 nations competing 13 – 17 Jan. 2027 at Jomtien Beach!!"
+      },
+      "summary": {
+        "ru": "(9 декабря 2026 г.) в 10:00 г-н Крицана Бунсават, заместитель мэра города Паттайя, председательствовал на совещании по подготовке к международным соревнованиям по водным лыжам «WGP#1 WATERJET WORLD CUP AND WORLD SERIES 2026» с г-ном Сухартом Хундзингом, членом городского совета Паттайи. Г-н Виситсак Вонгворачат...",
+        "en": "(Dec. 9, 2026) at 10:00 a.m. Mr. Kritsana Bunsawat, Deputy Mayor of Pattaya City Chaired the meeting to prepare for the international jet ski competition, \"WGP#1 WATERJET WORLD CUP AND WORLD SERIES 2026\", with Mr. Suchart Khunjing, member of the Pattaya City Council. Mr. Wisitsak Wongworachat..."
+      },
+      "original": {
+        "lang": "th",
+        "title": "เมืองพัทยาเตรียมระเบิดศึกเจ็ตสกีระดับโลก! “WGP#1 WATERJET WORLD CUP 2026” นักกีฬากว่า 40 ชาติ ร่วมชิงชัย 13 – 17 ม.ค.70 ณ ชายหาดจอมเทียน!!"
+      }
+    },
+    {
+      "id": "2026-12-thailand-makes-history-with-the-debut-of",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "thailand",
+        "event",
+        "money"
+      ],
+      "date": "2026-12-12T05:47:57.000Z",
+      "link": "https://www.tatnews.org/2026/12/thailand-makes-history-with-the-debut-of-tomorrowland-thailand-2026/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Таиланд входит в историю с дебютом Tomorrowland Thailand 2026.",
+        "en": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
+      },
+      "summary": {
+        "ru": "Tomorrowland Thai 2026 станет первым в Азии полномасштабным фестивалем электронной танцевальной музыки. Аншлаговое мероприятие в Паттайе демонстрирует отличительные тайские культурные впечатления посредством мероприятий ТАТ «Удивительный Таиланд» и поддерживает…",
+        "en": "Tomorrowland Thailand 2026 marks Asia’s first full-scale edition of the world-renowned electronic dance music festival. The sold-out event in Pattaya showcases distinctive Thai cultural experiences through TAT’s Amazing Thailand activities and supports the…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
+      }
+    },
+    {
+      "id": "2026-12-14-f0-9f-93-8c-e0-b8-a7-e0-b8-b2-e0-b8-8",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya"
+      ],
+      "date": "2026-12-14T08:19:52.000Z",
+      "link": "https://pattaya.go.th/2026/12/14/%f0%9f%93%8c%e0%b8%a7%e0%b8%b2%e0%b8%87%e0%b9%81%e0%b8%9c%e0%b8%99%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%81%e0%b9%88%e0%b8%ad%e0%b8%99%e0%b8%a3%e0%b9%88%e0%b8%a7-2/",
+      "image": "images/news/8eeeaf0dfb1f.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "Спланируйте свое путешествие перед посещением церемонии подношения цветов сандалового дерева 16 декабря. Банг Ламунг организовал бесплатный трансфер и доставку по 4 линиям.",
+        "en": "Plan your travel before attending the sandalwood flower offering ceremony on Dec. 16. Bang Lamung has arranged free pick-up and delivery services on 4 lines."
+      },
+      "summary": {
+        "ru": "Спланируйте свое путешествие перед посещением церемонии подношения цветов сандалового дерева 16 декабря. Bang Lamung организовал бесплатный трансфер и высадку на 4 линиях. Проверьте маршруты, закрытые для движения. Район Банг Ламунг интегрирует сотрудничество со всеми секторами региона. Подготовьтесь к церемонии, предложив цветы сандалового дерева. Для людей на церемонии королевской кремации…",
+        "en": "Plan your trip before attending the sandalwood flower offering ceremony on December 16th. Bang Lamung has arranged free pick-up and drop-off services on 4 lines. Check the routes that are closed to traffic. Bang Lamung District integrates cooperation with all sectors in the area. Prepare for the ceremony to offer sandalwood flowers. For the people at the Royal Cremation Ceremony…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "วางแผนเดินทางก่อนร่วมพิธีถวายดอกไม้จันทน์ 16 ธ.ค.นี้ บางละมุงจัดรถรับ–ส่งฟรี 4 สาย"
+      }
+    },
+    {
+      "id": "2026-12-tat-welcomes-launch-of-sass-first-ever-d",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "transport",
+        "leisure"
+      ],
+      "date": "2026-12-11T07:15:26.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-welcomes-launch-of-sass-first-ever-direct-flights-to-krabi-and-phuket/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "ТАТ приветствует запуск первых прямых рейсов SAS в Краби и Пхукет",
+        "en": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
+      },
+      "summary": {
+        "ru": "TAT приветствует первые прямые рейсы SAS из Копенгагена в Краби и Пхукет, что позволит этой зимой добавить до 1500 прибывающих мест в неделю. Ознакомительная поездка для руководителей демонстрирует оздоровительный отдых, природу и уникальные впечатления от скандинавских путешествий…",
+        "en": "TAT welcomes SAS’s first direct flights from Copenhagen to Krabi and Phuket, adding up to 1,500 inbound seats weekly this winter. An executive familiarisation trip showcases wellness, nature and distinctive community experiences to Scandinavian travel…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
+      }
+    },
+    {
+      "id": "2026-12-michelin-guide-culinary-pop-up-experienc",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "event",
+        "money",
+        "leisure"
+      ],
+      "date": "2026-12-03T11:26:44.000Z",
+      "link": "https://www.tatnews.org/2026/12/michelin-guide-culinary-pop-up-experience-marks-a-decade-of-michelin-guide-thailand/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Всплывающее кулинарное окно гида MICHELIN отмечает десятилетие существования гида MICHELIN в Таиланде",
+        "en": "MICHELIN Guide Culinary Pop-Up Experience marks a decade of MICHELIN Guide Thailand"
+      },
+      "summary": {
+        "ru": "Отпразднуйте десятилетие MICHELIN Guide по Таиланду на кулинарном фестивале Pop-Up Experience, который пройдет в EMSPHERE, Бангкок, с 3 по 6 декабря 2026 года. В пяти известных ресторанах, в том числе Mia, удостоенной двух звезд MICHELIN, подают фирменные блюда стоимостью менее 500 бат.",
+        "en": "Celebrate a decade of MICHELIN Guide Thailand at the Culinary Pop-Up Experience, held at EMSPHERE, Bangkok, from 3–6 December 2026. Five acclaimed restaurants, including two-MICHELIN-Star Mia, serve signature dishes below 500 Baht."
+      },
+      "original": {
+        "lang": "en",
+        "title": "MICHELIN Guide Culinary Pop-Up Experience marks a decade of MICHELIN Guide Thailand"
+      }
+    },
+    {
+      "id": "2026-12-tat-launches-100-baht-travel-across-thai",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "money"
+      ],
+      "date": "2026-12-04T08:00:26.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-launches-100-baht-travel-across-thailand-campaign-with-travel-deals-for-thais-and-expats/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "ТАТ запускает кампанию «100 бат, путешествие по Таиланду» с туристическими предложениями для тайцев и эмигрантов",
+        "en": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
+      },
+      "summary": {
+        "ru": "Кампания TAT «Путешествие по Таиланду за 100 бат» приглашает граждан Таиланда и иностранцев воспользоваться эксклюзивными предложениями путешествий в будние дни от более чем 700 туристических компаний по всей стране.",
+        "en": "TAT’s 100 Baht Travel Across Thailand campaign invites Thai nationals and expatriates to enjoy exclusive weekday travel offers from over 700 tourism businesses nationwide."
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
+      }
+    },
+    {
+      "id": "2026-12-tat-welcomes-star-voyager-cruise-to-krab",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "leisure"
+      ],
+      "date": "2026-12-07T04:26:25.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-welcomes-star-voyager-cruise-to-krabi-as-malaysia-charter-programme-targets-18000-visitors/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "ТАТ приветствует круиз Star Voyager в Краби, поскольку чартерная программа Малайзии рассчитана на 18 000 посетителей",
+        "en": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
+      },
+      "summary": {
+        "ru": "ТАТ приветствовала 2000 посетителей из Малайзии на борту Star Voyager в Краби, поскольку чартерная программа из девяти судов рассчитана на 18 000 прибытий на Пхукет и Краби к 22 декабря 2026 года.",
+        "en": "TAT welcomed 2,000 Malaysian visitors aboard Star Voyager in Krabi as a nine-sailing charter programme targets 18,000 arrivals to Phuket and Krabi by 22 December 2026."
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
+      }
+    },
+    {
+      "id": "2026-12-11-f0-9f-8e-86-e0-b9-80-e0-b8-84-e0-b8-b",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "event"
+      ],
+      "date": "2026-12-11T07:03:13.000Z",
+      "link": "https://pattaya.go.th/2026/12/11/%f0%9f%8e%86-%e0%b9%80%e0%b8%84%e0%b8%b2%e0%b8%99%e0%b8%95%e0%b9%8c%e0%b8%94%e0%b8%b2%e0%b8%a7%e0%b8%99%e0%b9%8c%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2-29-31-%e0%b8%98-%e0%b8%84-%e0%b8%99/",
+      "image": "images/news/8e13f9f513eb.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "Обратный отсчет Паттайя 29-31 декабря. 3 дня веселья! Паттайя Сити готов обеспечить удобство. Организовать парковку для размещения туристов.",
+        "en": "Countdown Pattaya 29-31 Dec. 3 days of fun! Pattaya City is prepared to provide convenience. Arrange parking space to accommodate tourists."
+      },
+      "summary": {
+        "ru": "Зарегистрируйтесь, чтобы принять участие и выиграть призы в приложении Peep Share: https://open.peepshare.ai/Yxf0/COUNTDOWN2027 https://www.facebook.com/share/1CENiLKy3v/?mibextid=wwXIfr",
+        "en": "Register to attend and win prizes at the Peep Share app: https://open.peepshare.ai/Yxf0/COUNTDOWN2027 https://www.facebook.com/share/1CENiLKy3v/?mibextid=wwXIfr"
+      },
+      "original": {
+        "lang": "th",
+        "title": "เคานต์ดาวน์พัทยา 29-31 ธ.ค. นี้ สนุกเต็มอิ่ม 3 วัน! เมืองพัทยาเตรียมพร้อมอำนวยความสะดวก จัดพื้นที่จอดรถรองรับนักท่องเที่ยว"
+      }
+    },
+    {
+      "id": "news-pattaya-tomorrowland-taxi-fares-pattaya-bac",
+      "source": "thaiger-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "transport",
+        "event",
+        "money"
+      ],
+      "date": "2026-12-11T02:21:28.000Z",
+      "link": "https://thethaiger.com/news/pattaya/tomorrowland-taxi-fares-pattaya-backlash",
+      "image": "images/news/74a66a634f46.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Тарифы на такси в «Tomorrowland» вызвали волну критики из-за высоких цен",
+        "en": "Tomorrowland taxi fares face backlash over steep prices"
+      },
+      "summary": {
+        "ru": "Тарифы на такси в Tomorrowland столкнулись с негативной реакцией из-за высоких цен. Наследие Табличка с тарифами на такси, по сообщениям, установленная возле места проведения Tomorrowland в Таиланде, вызвала критику в Интернете за рекламу поездок в центральную Паттайю по цене 1200 бат и в аэропорт Дон Муанг по цене 4000 бат.",
+        "en": "Tomorrowland taxi fares face backlash over steep prices Legacy A taxi fare sign reportedly displayed near the Tomorrowland Thailand venue has drawn criticism online for advertising trips to central Pattaya at 1,200 baht and Don Mueang Airport at 4,000 baht."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Tomorrowland taxi fares face backlash over steep prices"
+      }
+    },
+    {
+      "id": "2026-12-christmas-in-thailand-is-where-december-",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "event"
+      ],
+      "date": "2026-12-08T03:32:00.000Z",
+      "link": "https://www.tatnews.org/2026/12/christmas-in-thailand-is-where-december-wears-a-different-magic/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Рождество в Таиланде — это место, где декабрь носит другое волшебство",
+        "en": "Christmas in Thailand is Where December Wears a Different Magic"
+      },
+      "summary": {
+        "ru": "Испытайте Рождество в Таиланде, посетив сверкающие представления Бангкока и звездный парад Тха Рэ в Сакон Накхоне. Откройте для себя звездные традиции католической общины, тропический «снег», световые шоу на берегу реки и праздники за пределами столицы.",
+        "en": "Experience Christmas in Thailand through Bangkok’s glittering displays and Tha Rae’s star parade in Sakon Nakhon. Discover the Catholic community’s handcrafted star tradition, tropical “snow”, riverside light shows, and celebrations beyond the capital."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Christmas in Thailand is Where December Wears a Different Magic"
+      }
+    },
+    {
+      "id": "news-pattaya-skydivers-world-record-thai-flag-pa",
+      "source": "thaiger-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "money",
+        "weather",
+        "leisure"
+      ],
+      "date": "2026-12-06T08:35:28.000Z",
+      "link": "https://thethaiger.com/news/pattaya/skydivers-world-record-thai-flag-pattaya",
+      "image": "images/news/b65dbd999318.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Парашютисты побили мировой рекорд с гигантским тайским флагом в Паттайе",
+        "en": "Skydivers break world record with giant Thai flag in Pattaya"
+      },
+      "summary": {
+        "ru": "Парашютисты побили мировой рекорд с гигантским тайским флагом в Pattaya Legacy Шесть парашютистов побили свой мировой рекорд Гиннеса вчера, 5 декабря, над пляжем Паттайи, развернув в свободном падении гигантский тайский флаг площадью 448 квадратных метров, чтобы отметить Национальный день Таиланда и…",
+        "en": "Skydivers break world record with giant Thai flag in Pattaya Legacy Six skydivers broke their Guinness World Record above Pattaya Beach yesterday, December 5, by unfurling a giant 448-square-metre Thai flag in freefall to mark Thailand’s National Day and…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Skydivers break world record with giant Thai flag in Pattaya"
+      }
+    },
+    {
+      "id": "2026-12-14-e0-b8-88-e0-b8-b2-e0-b8-81-e0-b8-9b-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official"
+      ],
+      "date": "2026-12-14T07:54:43.000Z",
+      "link": "https://pattaya.go.th/2026/12/14/%e0%b8%88%e0%b8%b2%e0%b8%81%e0%b8%9b%e0%b8%b1%e0%b8%8d%e0%b8%ab%e0%b8%b2%e0%b8%aa%e0%b8%b9%e0%b9%88%e0%b9%81%e0%b8%9c%e0%b8%99%e0%b8%9e%e0%b8%b1%e0%b8%92%e0%b8%99%e0%b8%b2-%e0%b9%80%e0%b8%a1%e0%b8%b7/",
+      "image": "images/news/c5910d07230a.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "От проблем к планам развития! Город Паттайя планирует пятилетнюю экологическую стратегию.",
+        "en": "From problems to development plans! Pattaya City plans a 5-year environmental strategy."
+      },
+      "summary": {
+        "ru": "(14 декабря 2026 г.) Г-н Прамет Нгампичет, мэр города Паттайя, вместе с г-ном Пхумфифатом Камоннатхом, председателем Консультативного совета при мэре города Паттайя, дают интервью консультанту проекта по подготовке генерального плана управления природными ресурсами и окружающей средой города Паттайя (B.E.",
+        "en": "(14 December 2026) Mr. Pramet Ngampichet, Mayor of Pattaya City along with Mr. Phumphiphat Kamonnath, Chairman of the Advisory Board to the Mayor of Pattaya City Giving an interview to the consultant for the project to prepare the master plan for natural resource and environmental management of Pattaya City (B.E."
+      },
+      "original": {
+        "lang": "th",
+        "title": "จากปัญหาสู่แผนพัฒนา! เมืองพัทยาวางยุทธศาสตร์สิ่งแวดล้อมระยะ 5 ปี"
+      }
+    },
+    {
+      "id": "thailand-general-3372104-round-two-at-wisdom-val",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand"
+      ],
+      "date": "2026-12-14T00:24:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3372104/round-two-at-wisdom-valley-tomorrowland-thailand-locks-in-dec-2027-dates",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Второй раунд в Долине мудрости: Tomorrowland в Таиланде пройдёт в декабре 2027 года.",
+        "en": "Round two at Wisdom Valley: Tomorrowland Thailand locks in Dec 2027 dates"
+      },
+      "summary": {
+        "ru": "Всего через несколько часов после того, как занавес закрылся на своем азиатском дебюте, гигант электронной музыки Tomorrowland подтвердил, что Tomorrowland Таиланд вернется в Wisdom Valley в Паттайе с 10 по 12 декабря следующего года, а предварительная регистрация откроется в 16:00 по тайскому времени (10:00…",
+        "en": "Barely hours after the curtains closed on its Asian debut, electronic music giant Tomorrowland has confirmed that Tomorrowland Thailand will return to Wisdom Valley in Pattaya from Dec 10-12 next year, with pre-registration opening at 4pm Thailand time (10am…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Round two at Wisdom Valley: Tomorrowland Thailand locks in Dec 2027 dates"
+      }
+    },
+    {
+      "id": "news-2026-12-14-udon-thani-grilled-banana-seller",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "money"
+      ],
+      "date": "2026-12-14T11:19:13.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/14/udon-thani-grilled-banana-seller-defends-10-baht-price-amid-online-row/",
+      "image": "images/news/cf9ffd73b0a6.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Продавец жареных бананов Удонтхани защищает цену в 10 бат на фоне скандала в Интернете",
+        "en": "Udon Thani grilled banana seller defends 10-baht price amid online row"
+      },
+      "summary": {
+        "ru": "Продавец жареных бананов в Удонтхани выступил в защиту взимания платы до 10 бат за штуку после того, как сообщение в Facebook с жалобой на цену вызвало споры в Интернете, при этом многие комментаторы заявили, что продавцы должны покрыть свои расходы.",
+        "en": "A grilled banana seller in Udon Thani has defended charging up to 10 baht per piece after a Facebook post complaining about the price sparked debate online, with many commenters saying vendors had to cover their costs."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Udon Thani grilled banana seller defends 10-baht price amid online row"
+      }
+    },
+    {
+      "id": "thailand-general-3372220-thousands-brave-chill-f",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "weather"
+      ],
+      "date": "2026-12-14T07:10:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3372220/thousands-brave-chill-for-meteor-shower-in-chiang-dao",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Тысячи людей выдержали холод из-за метеоритного дождя в Чианг Дао",
+        "en": "Thousands brave chill for meteor shower in Chiang Dao"
+      },
+      "summary": {
+        "ru": "ЧИАНГМАЙ – Более 5000 тайцев и иностранцев выдержали холодную погоду в районе Чианг Дао этой северной провинции в воскресенье вечером, чтобы наблюдать метеорный дождь Геминиды.",
+        "en": "CHIANG MAI &mdash; More than 5,000 Thais and foreigners braved the chilly weather in Chiang Dao district of this northern province on Sunday night to watch the Geminid meteor shower."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thousands brave chill for meteor shower in Chiang Dao"
+      }
+    },
+    {
+      "id": "thailand-general-3372185-rabbit-wallet-visa-laun",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "visa"
+      ],
+      "date": "2026-12-14T05:02:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3372185/rabbit-wallet-visa-launch-emv-prepaid-card",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Rabbit Wallet и Visa запускают предоплаченную карту EMV",
+        "en": "Rabbit Wallet, Visa launch EMV prepaid card"
+      },
+      "summary": {
+        "ru": "Rabbit Wallet в партнерстве с Visa выпустил предоплаченную карту Rabbit Wallet Visa, которая поддерживает бесконтактные платежи Europay, Mastercard и Visa (EMV) на всех основных транспортных линиях, а также покупки в торговых точках, принимающих Visa, по всему миру.",
+        "en": "Rabbit Wallet has partnered with Visa to launch the Rabbit Wallet Visa prepaid card, which supports Europay, Mastercard and Visa (EMV) contactless payments across all major transit lines as well as purchases at Visa-accepting merchants worldwide."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Rabbit Wallet, Visa launch EMV prepaid card"
+      }
+    }
+  ]
+}

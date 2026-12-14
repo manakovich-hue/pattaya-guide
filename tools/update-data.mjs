@@ -32,7 +32,7 @@ const WEATHER_URL =
 
 const LAT = 12.9236;
 const LON = 100.8825;
-const CURRENCIES = ["RUB", "USD", "EUR", "GBP", "CNY"];
+const CURRENCIES = ["RUB", "USD", "EUR", "GBP", "CNY", "ILS", "AUD", "JPY", "KRW"];
 const FETCH_TIMEOUT_MS = 20000;
 const SEED_UPDATED_AT = "2026-12-12T00:00:00Z";
 
@@ -146,6 +146,10 @@ function defaultLive() {
       EUR: 0.027,
       GBP: 0.024,
       CNY: 0.22,
+      ILS: 0.098,
+      AUD: 0.045,
+      JPY: 4.75,
+      KRW: 39.05,
       updatedAt: SEED_UPDATED_AT,
     },
     weather: { lat: LAT, lon: LON, daily: [] },

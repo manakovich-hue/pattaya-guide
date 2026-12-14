@@ -3,18 +3,21 @@
 > **English summary.** Pattaya Guide is an offline-first, year-round travel guide for Pattaya,
 > Thailand, built as a plain static PWA (no build step, no dependencies). It covers climate
 > month by month, festivals, beaches, islands, markets, restaurants, malls, transport, Bangkok
-> airports (BKK, DMK, UTP with terminal maps), currency exchange with live rates, 110 Thai
-> phrases with bundled MP3 audio, prices and practical info. Live exchange rates and a 7-day
-> forecast are refreshed from CORS APIs in the browser and, when the scheduled workflow runs,
-> into `data/live.json`. Publish for free on GitHub Pages, then add the site to the iPhone Home
+> airports (BKK, DMK, UTP with terminal maps), currency exchange with live rates in 9 currencies,
+> a bilingual news feed from official Thai sources (RU/EN), an official guide to the Thailand
+> Digital Arrival Card (TDAC), 110 Thai phrases with bundled MP3 audio, prices and practical
+> info. Live exchange rates and a 7-day forecast are refreshed from CORS APIs in the browser and,
+> when the scheduled workflow runs, into `data/live.json`; news is refreshed into
+> `data/news.json`. Publish for free on GitHub Pages, then add the site to the iPhone Home
 > Screen via Safari → Share → Add to Home Screen. Service worker/offline mode requires
 > **https** or **localhost**. Prices and events are approximate — verify before you travel.
 
 Публичный URL: <https://manakovich-hue.github.io/pattaya-guide/>
 
 Круглогодичный путеводитель по Паттайе: когда ехать и что происходит по месяцам, пляжи,
-острова, храмы, еда, транспорт, аэропорты Бангкока, обмен валют, 110 озвученных фраз, цены
-и практические советы. Приложение статическое, без сборки и без зависимостей: открывается
+острова, храмы, еда, транспорт, аэропорты Бангкока, обмен валют в 9 валютах, новости
+Таиланда с переводом на русский и английский, официальный гид по TDAC, 110 озвученных фраз,
+цены и практические советы. Приложение статическое, без сборки и без зависимостей: открывается
 как обычный сайт и работает офлайн после первого визита.
 
 ## Что это и где лежат файлы
@@ -26,19 +29,21 @@ pattaya-guide/
 ├── js/
 │   ├── data.js              контент ч.1: климат по месяцам, события, пляжи, острова
 │   ├── data2.js             контент ч.2: рынки, ТЦ, достопримечательности, транспорт, инфо, фразы, бюджет
-│   ├── extras.js            аэропорты BKK/DMK/UTP, обмен валют, 110 фраз в 8 темах
+│   ├── extras.js            аэропорты BKK/DMK/UTP, обмен валют, гид TDAC, 110 фраз в 8 темах
 │   ├── faq.js               14 вопросов и ответов
 │   ├── food.js              рестораны, забегаловки и что заказать
 │   └── app.js               логика интерфейса, поиск, избранное, озвучка, обновление данных
 ├── audio/                   110 MP3 с тайскими фразами + index.json (офлайн)
-├── images/                  12 фото Паттайи (Wikimedia Commons) + credits.json
+├── images/                  фото Паттайи (Wikimedia Commons) + credits.json + SVG-иллюстрации разделов
 ├── data/
-│   └── live.json            «живые» данные: курсы валют, прогноз, цены
+│   ├── live.json            «живые» данные: курсы валют, прогноз, цены
+│   └── news.json            новости Таиланда: заголовки и лиды на RU и EN
 ├── icons/                   иконки приложения
 ├── manifest.webmanifest     манифест PWA (имя, иконки, цвета)
 ├── sw.js                    service worker: кэш и офлайн-режим
 ├── tools/
 │   ├── update-data.mjs      скрипт обновления live.json (Node 18+, без зависимостей)
+│   ├── update-news.mjs      сбор, отбор и перевод новостей Таиланда → data/news.json
 │   ├── build-audio.mjs      генерация MP3 для фраз (node tools/build-audio.mjs)
 │   ├── serve.mjs            локальный сервер для проверки (node tools/serve.mjs)
 │   ├── make-icons.ps1       генерация PNG-иконок из кода
@@ -144,6 +149,8 @@ JPEG q70–80) и поднимите `CACHE_NAME` в `sw.js`.
 | Транспорт | `#/transport` | сонгтэу, байк-такси, автобусы, паромы, цены |
 | Аэропорты | `#/airport` | BKK, DMK, UTP: схемы терминалов, трансферы, пошагово |
 | Деньги | `#/money` | курсы, обменники, банкоматы, номиналы купюр |
+| Новости | `#/news` | лента Таиланда: официальные источники + СМИ, перевод RU/EN |
+| TDAC | `#/tdac` | официальный гид по карте прибытия: 8 шагов, шпаргалка полей, чек-лист, FAQ |
 | Фразы | `#/phrases` | 110 фраз в 8 темах, поиск, озвучка |
 | Климат | `#/climate` | 12 месяцев: жара, дожди, море, когда ехать |
 | Цены | `#/prices` | актуальные цены и автообновление |
@@ -173,6 +180,35 @@ JPEG q70–80) и поднимите `CACHE_NAME` в `sw.js`.
 (SuperRich, T.T., Damini, банки). Ниже — банкоматы (комиссия 220 THB), номиналы
 купюр и правила: брать больше за один раз, выбирать списание в THB, не менять
 в отеле. Все суммы обновляются вместе с курсом.
+
+Калькулятор на главной понимает 9 популярных валют: RUB, USD, EUR, GBP, CNY,
+ILS, AUD, JPY, KRW. Достаточно ввести сумму в батах и выбрать плитку валюты —
+пересчёт мгновенный, выбранная валюта запоминается.
+
+## Новости Таиланда
+
+`#/news` — лента из официальных каналов (мэрия Паттайи `pattaya.go.th`,
+Туристическое управление Таиланда `tatnews.org`) и качественных тайских СМИ
+(Khaosod English, The Thaiger, Bangkok Post). Каждая новость выводится с
+переводом заголовка и лида на русский и английский, бейджем «официально»,
+временем публикации и ссылкой на оригинал. Фильтры: всё, Паттайя, официально,
+туризм, события, визы, транспорт.
+
+`tools/update-news.mjs` собирает RSS, отсеивает нерелевантное (криминал,
+политика, светская хроника), убирает дубли, переводит через публичный endpoint
+Google Translate и кэширует переводы по ссылке, чтобы не переводить одно и то
+же дважды. Запускается ежедневно тем же workflow, что и `update-data.mjs`.
+Клиентская часть офлайн показывает последние сохранённые новости из
+`localStorage`.
+
+## TDAC — цифровая карта прибытия
+
+`#/tdac` — официальный гид по Thailand Digital Arrival Card: что это, кому
+нужна, когда заполнять (за 3 дня до прилёта), 8 шагов заполнения, шпаргалка по
+полям с примерами (нажатие копирует пример), интерактивный чек-лист и FAQ.
+Ссылки ведут только на официальный сайт `tdac.immigration.go.th` и его
+руководство. Карта бесплатна; сайты, которые берут за неё деньги, — клоны.
+Материал сверен с официальным руководством в декабре 2026.
 
 ## Фразы и озвучка
 
@@ -210,7 +246,8 @@ node tools/validate.mjs   # события, климат, фразы, аэроп
 
 | Данные | Как обновляется |
 | --- | --- |
-| Курс валют (RUB, USD, EUR, GBP, CNY к THB) | автоматически, ежедневно |
+| Курс валют (RUB, USD, EUR, GBP, CNY, ILS, AUD, JPY, KRW к THB) | автоматически, ежедневно |
+| Новости Таиланда с переводом RU/EN | автоматически, ежедневно (`tools/update-news.mjs`) |
 | Прогноз погоды на 7 дней | автоматически, ежедневно |
 | События (фестивали, шоу) | вручную |
 | Цены (транспорт, входные билеты, еда) | вручную |
@@ -227,7 +264,8 @@ node tools/validate.mjs   # события, климат, фразы, аэроп
    - берёт прогноз на 7 дней с `open-meteo.com` (округление температур и осадков
      до целых);
    - увеличивает `version`, обновляет `updatedAt`, **не трогая** `events` и `prices`;
-   - коммитит `data/live.json`, если файл изменился (бот `pattaya-guide-bot`).
+   - запускает `node tools/update-news.mjs` (RSS → отбор → перевод → `data/news.json`);
+   - коммитит `data/live.json` и `data/news.json`, если файлы изменились (бот `pattaya-guide-bot`).
    Workflow можно запустить вручную: **Actions → Update live data → Run workflow**.
    Если сеть или API недоступны, скрипт не падает — оставляет прежние значения
    и пишет предупреждение в лог.
@@ -311,7 +349,7 @@ node tools/validate.mjs   # события, климат, фразы, аэроп
 Когда меняете `index.html`, `css/`, `js/` или иконки:
 
 1. Откройте `sw.js`.
-2. Измените `CACHE_NAME`, например `pattaya-guide-v1.4.0` → `pattaya-guide-v1.5.0`.
+2. Измените `CACHE_NAME`, например `pattaya-guide-v1.6.0` → `pattaya-guide-v1.7.0`.
    Это заставит браузер скачать новые файлы и выбросить старый кэш.
 3. Закоммитьте изменения. При следующем открытии приложение покажет предложение
    обновиться (или обновится после полного закрытия и повторного запуска).
@@ -324,4 +362,6 @@ node tools/validate.mjs   # события, климат, фразы, аэроп
 2026 года. Они могут меняться без предупреждения: сезонные надбавки, курс валют,
 новые правила для туристов. Перед поездкой и перед покупкой билетов **проверяйте
 актуальные цены и даты на официальных сайтах и на месте**. Автоматически обновляются
-только курс валют и прогноз погоды; всё остальное — вручную поддерживаемые данные.
+курс валют, прогноз погоды и новостная лента; перевод новостей машинный, поэтому
+возможны неточности — оригинал всегда по ссылке на источник. Остальное — вручную
+поддерживаемые данные.

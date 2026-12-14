@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Thailand Digital Arrival Card">
+  <defs>
+    <linearGradient id="tsky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#041726"/>
+      <stop offset=".5" stop-color="#0a3f57"/>
+      <stop offset="1" stop-color="#0f7a77"/>
+    </linearGradient>
+    <radialGradient id="tglow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8ff5dc" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#2bb0a1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tpass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#134a63"/>
+      <stop offset="1" stop-color="#08263a"/>
+    </linearGradient>
+    <linearGradient id="twhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9eef0"/>
+    </linearGradient>
+    <linearGradient id="tgold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb84d"/>
+      <stop offset="1" stop-color="#ff7a59"/>
+    </linearGradient>
+    <filter id="tsh" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#02121d" flood-opacity=".5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#tsky)"/>
+  <circle cx="930" cy="90" r="230" fill="url(#tglow)"/>
+
+  <g stroke="#8ff5dc" stroke-width="1" opacity=".1">
+    <path d="M0 65 H1200 M0 130 H1200 M0 195 H1200"/>
+    <path d="M200 0 V260 M400 0 V260 M600 0 V260 M800 0 V260 M1000 0 V260"/>
+  </g>
+
+  <!-- flight path -->
+  <path d="M40 44 C 260 8, 460 14, 660 62" fill="none" stroke="#ffd79b" stroke-width="2.2" stroke-dasharray="9 8" opacity=".65"/>
+  <g transform="translate(676 66) rotate(16)">
+    <path d="M0 0 L34 11 L0 22 L8 11 Z" fill="#ffe6ae"/>
+  </g>
+
+  <!-- passport -->
+  <g transform="rotate(-9 610 170)" filter="url(#tsh)">
+    <rect x="546" y="52" width="150" height="228" rx="14" fill="url(#tpass)"/>
+    <rect x="546" y="52" width="150" height="228" rx="14" fill="none" stroke="#2f7f93" stroke-width="2"/>
+    <rect x="562" y="70" width="118" height="190" rx="8" fill="none" stroke="#67c9c4" stroke-width="1.4" opacity=".5"/>
+    <circle cx="621" cy="124" r="26" fill="none" stroke="#9be9d9" stroke-width="2" opacity=".8"/>
+    <path d="M621 102 V146 M599 124 H643" stroke="#9be9d9" stroke-width="1.8" opacity=".65"/>
+    <circle cx="621" cy="124" r="9" fill="#ffd79b" opacity=".9"/>
+    <rect x="582" y="170" width="78" height="8" rx="4" fill="#9be9d9" opacity=".5"/>
+    <rect x="594" y="188" width="54" height="6" rx="3" fill="#9be9d9" opacity=".32"/>
+  </g>
+
+  <!-- arrival card -->
+  <g filter="url(#tsh)">
+    <rect x="748" y="26" width="262" height="206" rx="20" fill="url(#twhite)"/>
+    <rect x="748" y="26" width="262" height="46" rx="20" fill="#0e6d78"/>
+    <rect x="748" y="58" width="262" height="14" fill="#0e6d78"/>
+    <rect x="764" y="42" width="104" height="12" rx="6" fill="#eafffb" opacity=".95"/>
+    <circle cx="982" cy="49" r="8" fill="#ffd79b"/>
+    <rect x="766" y="86" width="86" height="8" rx="4" fill="#0e6d78" opacity=".4"/>
+    <rect x="766" y="102" width="132" height="7" rx="3.5" fill="#0e6d78" opacity=".26"/>
+
+    <rect x="836" y="122" width="92" height="92" rx="10" fill="#ffffff" stroke="#0e6d78" stroke-width="2"/>
+    <g fill="#0b2f40">
+      <rect x="848" y="134" width="24" height="24" rx="3"/>
+      <rect x="892" y="134" width="24" height="24" rx="3"/>
+      <rect x="848" y="172" width="24" height="24" rx="3"/>
+      <rect x="880" y="134" width="8" height="8" rx="1.5"/>
+      <rect x="892" y="164" width="8" height="8" rx="1.5"/>
+      <rect x="878" y="162" width="8" height="8" rx="1.5"/>
+      <rect x="892" y="178" width="10" height="10" rx="1.5"/>
+      <rect x="908" y="178" width="8" height="8" rx="1.5"/>
+      <rect x="878" y="188" width="8" height="8" rx="1.5"/>
+      <rect x="906" y="146" width="8" height="8" rx="1.5"/>
+    </g>
+    <circle cx="972" cy="118" r="20" fill="url(#tgold)"/>
+    <path d="M963 118 l6 7 l12 -14" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="766" y="196" width="70" height="7" rx="3.5" fill="#0e6d78" opacity=".3"/>
+    <rect x="856" y="196" width="42" height="7" rx="3.5" fill="#0e6d78" opacity=".18"/>
+  </g>
+
+  <!-- floating status chips -->
+  <g filter="url(#tsh)" opacity=".97">
+    <rect x="1046" y="44" width="120" height="42" rx="13" fill="#ffffff"/>
+    <circle cx="1068" cy="65" r="10" fill="#12b886" opacity=".16"/>
+    <path d="M1063 65 l4 4 l7 -8" fill="none" stroke="#0f9f78" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1086" y="56" width="58" height="7" rx="3.5" fill="#0b2f40" opacity=".7"/>
+    <rect x="1086" y="69" width="36" height="6" rx="3" fill="#0e6d78" opacity=".3"/>
+  </g>
+  <g filter="url(#tsh)" opacity=".9">
+    <rect x="1046" y="102" width="106" height="42" rx="13" fill="#ffffff"/>
+    <circle cx="1068" cy="123" r="10" fill="#ffb84d" opacity=".22"/>
+    <path d="M1068 116 v8 l5 3" fill="none" stroke="#c07a16" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="1086" y="114" width="48" height="7" rx="3.5" fill="#0b2f40" opacity=".66"/>
+    <rect x="1086" y="127" width="30" height="6" rx="3" fill="#0e6d78" opacity=".28"/>
+  </g>
+
+  <!-- stamp -->
+  <g transform="rotate(-10 1088 196)" opacity=".85">
+    <rect x="1016" y="166" width="146" height="58" rx="10" fill="none" stroke="#ffd79b" stroke-width="2.2" stroke-dasharray="8 6"/>
+    <rect x="1036" y="184" width="54" height="7" rx="3.5" fill="#ffd79b" opacity=".8"/>
+    <rect x="1036" y="198" width="82" height="6" rx="3" fill="#ffd79b" opacity=".42"/>
+  </g>
+</svg>

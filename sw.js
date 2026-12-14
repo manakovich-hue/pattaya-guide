@@ -1,6 +1,6 @@
 /* Pattaya Guide service worker.
    Bump CACHE_NAME when you change any asset so phones pick up the new version. */
-const CACHE_NAME = "pattaya-guide-v1.5.0";
+const CACHE_NAME = "pattaya-guide-v1.7.0";
 
 const PRECACHE = [
   "./",
@@ -27,11 +27,14 @@ const PRECACHE = [
   "./images/skyline.jpg",
   "./images/airport.svg",
   "./images/money.svg",
+  "./images/news.svg",
+  "./images/tdac.svg",
   "./icons/icon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon.png",
   "./data/live.json",
+  "./data/news.json",
   "./audio/index.json"
 ];
 
@@ -78,8 +81,8 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  // Live data: network first, fall back to cache.
-  if (url.pathname.endsWith("/data/live.json")) {
+  // Live data (rates, weather, news): network first, fall back to cache.
+  if (url.pathname.endsWith("/data/live.json") || url.pathname.endsWith("/data/news.json")) {
     event.respondWith(
       fetch(req, { cache: "no-store" })
         .then((res) => {

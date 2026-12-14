@@ -343,5 +343,138 @@ window.GUIDE5 = {
       { ru: "В банкомате откажитесь от «конвертации в вашу валюту» и выбирайте списание в THB.", en: "At the ATM decline «conversion to your currency» and choose to be charged in THB." },
       { ru: "Снимайте максимум за раз: сбор 220 THB фиксированный, лимит 20 000–30 000 THB.", en: "Withdraw the maximum at once: the 220 THB fee is fixed, the limit 20,000–30,000 THB." }
     ]
+  },
+
+  /* ---------- TDAC: Thailand Digital Arrival Card ---------- */
+  tdac: {
+    official: "https://tdac.immigration.go.th",
+    manual: "https://tdac.immigration.go.th/manual/en/",
+    email: "contact@tdac.immigration.go.th",
+    checked: "2026-12",
+
+    facts: [
+      { icon: "🆓", k: { ru: "Стоимость", en: "Cost" }, v: { ru: "Бесплатно", en: "Free" }, s: { ru: "0 ฿, без сборов", en: "no fee at all" } },
+      { icon: "⏳", k: { ru: "Когда", en: "When" }, v: { ru: "За 3 дня", en: "3 days before" }, s: { ru: "72 часа до въезда", en: "72 hours before entry" } },
+      { icon: "🧑‍🤝‍🧑", k: { ru: "Кому", en: "Who" }, v: { ru: "Все иностранцы", en: "All non-Thais" }, s: { ru: "дети и младенцы тоже", en: "children included" } },
+      { icon: "🔂", k: { ru: "Срок", en: "Validity" }, v: { ru: "Один въезд", en: "One entry" }, s: { ru: "новая карта каждый раз", en: "new card each trip" } },
+      { icon: "👨‍👩‍👧", k: { ru: "Группа", en: "Group" }, v: { ru: "До 10 человек", en: "Up to 10 people" }, s: { ru: "одна подача", en: "one submission" } },
+      { icon: "⏱", k: { ru: "Время", en: "Time" }, v: { ru: "3–5 минут", en: "3–5 minutes" }, s: { ru: "если всё готово", en: "when prepared" } }
+    ],
+
+    steps: [
+      {
+        icon: "🖥",
+        t: { ru: "Откройте официальный сайт", en: "Open the official website" },
+        d: { ru: "tdac.immigration.go.th → кнопка «Arrival Card». Интерфейс на английском, с телефона работает так же, как с компьютера.", en: "tdac.immigration.go.th → the “Arrival Card” button. The interface is in English and works the same on a phone." },
+        tip: { ru: "Любой сайт, который просит деньги за TDAC, — не официальный. Настоящая карта всегда бесплатна.", en: "Any site charging for a TDAC is not official. The real card is always free." }
+      },
+      {
+        icon: "🛂",
+        t: { ru: "Паспорт и личные данные", en: "Passport and personal details" },
+        d: { ru: "Можно отсканировать MRZ (две строки внизу фото-страницы) или загрузить её фото — поля заполнятся сами. Фамилия и имя — латиницей, точно как в паспорте. Дальше: номер паспорта, гражданство, дата рождения, профессия, пол, телефон.", en: "Scan the MRZ (the two lines at the bottom of the photo page) or upload its picture and the fields fill themselves. Family and first name go in Latin letters exactly as printed. Then passport number, nationality, date of birth, occupation, gender, phone." },
+        tip: { ru: "После сканирования всегда сверяйте номер паспорта и дату рождения: опечатку здесь нельзя исправить после отправки.", en: "After scanning, always check the passport number and date of birth: these cannot be fixed after submission." }
+      },
+      {
+        icon: "✈️",
+        t: { ru: "Рейс и дата прилёта", en: "Flight and arrival date" },
+        d: { ru: "Дата прилёта, страна посадки, цель поездки (Holiday), вид транспорта (Air → Commercial flight) и номер рейса. Данные обратного вылета — по желанию.", en: "Arrival date, country of boarding, purpose of travel (Holiday), mode of travel (Air → Commercial flight) and flight number. Onward flight details are optional." },
+        tip: { ru: "При пересадке указывайте страну, где вы сели на рейс, прилетающий в Таиланд.", en: "With a connection, use the country where you boarded the flight that lands in Thailand." }
+      },
+      {
+        icon: "🏨",
+        t: { ru: "Адрес в Паттайе", en: "Your address in Pattaya" },
+        d: { ru: "Тип жилья, провинция Chonburi, район Bang Lamung, подрайон Nong Prue, индекс 20150 и адрес отеля из брони — до 215 символов.", en: "Accommodation type, Chonburi province, Bang Lamung district, Nong Prue sub-district, post code 20150 and the hotel address from your booking — up to 215 characters." },
+        tip: { ru: "Копируйте строку из подтверждения брони: название отеля, улица, дом, Moo. Если живёте у друзей — их адрес и имя.", en: "Copy the line from your booking: hotel name, street, house number, Moo. Staying with friends? Use their address and name." }
+      },
+      {
+        icon: "🩺",
+        t: { ru: "Декларация здоровья", en: "Health declaration" },
+        d: { ru: "Перечислите страны, где были за 2 недели до въезда. Дополнительные вопросы появятся только если ваша страна, рейс или гражданство есть в списке Минздрава Таиланда.", en: "List the countries you stayed in during the 2 weeks before arrival. Extra questions appear only if your country, flight or nationality is on Thailand’s Ministry of Public Health list." },
+        tip: { ru: "Если была страна с риском жёлтой лихорадки, нужен сертификат о вакцинации: до паспортного контроля идите на стойку Department of Disease Control.", en: "If you visited a yellow-fever risk country, bring the vaccination certificate: visit the Department of Disease Control desk before immigration." }
+      },
+      {
+        icon: "👀",
+        t: { ru: "Проверьте Preview", en: "Check the preview" },
+        d: { ru: "Система показывает все введённые данные. Кнопка Edit возвращает к нужному шагу, Delete удаляет путешественника из группы.", en: "The system shows everything you entered. Edit takes you back to the step, Delete removes a traveller from the group." },
+        tip: { ru: "Сравните номер паспорта и дату рождения с самим паспортом — это самые дорогие для исправления поля.", en: "Compare the passport number and date of birth with the passport itself — the hardest fields to fix later." }
+      },
+      {
+        icon: "📧",
+        t: { ru: "Email и отправка", en: "Email and submit" },
+        d: { ru: "Укажите почту, которую откроете на телефоне, поставьте галочку согласия и нажмите Submit. Без email кнопка не активна.", en: "Enter an email you can open on your phone, tick the agreement and press Submit. Without an email the button stays grey." },
+        tip: { ru: "Пишите адрес без опечаток: именно туда придёт QR-код.", en: "Type the address carefully: that is where the QR code goes." }
+      },
+      {
+        icon: "📲",
+        t: { ru: "Сохраните QR-код офлайн", en: "Save the QR code offline" },
+        d: { ru: "Скачайте карту (PDF) и сделайте скриншот QR. Копия придёт на почту и будет доступна на весь срок поездки.", en: "Download the card (PDF) and screenshot the QR. A copy arrives by email and stays valid for the whole trip." },
+        tip: { ru: "Печатать не обязательно, но скриншот в «Избранном» надёжнее, чем поиск письма в роуминге.", en: "Printing is optional, but a screenshot in your favourites beats hunting for the email on roaming." }
+      }
+    ],
+
+    fields: [
+      {
+        g: { ru: "Паспорт и человек", en: "Passport and person" },
+        rows: [
+          { k: { ru: "Family name / First name", en: "Family name / First name" }, v: { ru: "как в паспорте, только A–Z", en: "as printed, A–Z only" }, ex: "SHCHERBAKOVA / ANNA" },
+          { k: { ru: "Passport No.", en: "Passport No." }, v: { ru: "без пробелов", en: "no spaces" }, ex: "751234567" },
+          { k: { ru: "Nationality", en: "Nationality" }, v: { ru: "из списка", en: "pick from list" }, ex: "Russian Federation" },
+          { k: { ru: "Date of Birth", en: "Date of Birth" }, v: { ru: "год / месяц / день", en: "year / month / day" }, ex: "1990 / 05 / 17" },
+          { k: { ru: "Occupation", en: "Occupation" }, v: { ru: "любое слово по-английски", en: "any English word" }, ex: "Manager" },
+          { k: { ru: "Phone No.", en: "Phone No." }, v: { ru: "код страны + номер", en: "country code + number" }, ex: "+7 999 123-45-67" }
+        ]
+      },
+      {
+        g: { ru: "Рейс", en: "Flight" },
+        rows: [
+          { k: { ru: "Date of Arrival", en: "Date of Arrival" }, v: { ru: "дата прилёта в Таиланд", en: "date you land" }, ex: "2027 / 01 / 12" },
+          { k: { ru: "Country where boarded", en: "Country where boarded" }, v: { ru: "страна вылета рейса в Таиланд", en: "where the flight to Thailand starts" }, ex: "Russian Federation" },
+          { k: { ru: "Purpose of Travel", en: "Purpose of Travel" }, v: { ru: "туризм", en: "tourism" }, ex: "Holiday" },
+          { k: { ru: "Mode of Travel", en: "Mode of Travel" }, v: { ru: "самолёт", en: "air" }, ex: "Air · Commercial flight" },
+          { k: { ru: "Flight No.", en: "Flight No." }, v: { ru: "номер из билета", en: "from your ticket" }, ex: "SU271" }
+        ]
+      },
+      {
+        g: { ru: "Адрес в Паттайе", en: "Address in Pattaya" },
+        rows: [
+          { k: { ru: "Province", en: "Province" }, v: { ru: "наберите «Cho» и выберите", en: "type “Cho” and pick" }, ex: "Chonburi" },
+          { k: { ru: "District", en: "District" }, v: { ru: "район Паттайи", en: "Pattaya district" }, ex: "Bang Lamung" },
+          { k: { ru: "Sub-district", en: "Sub-district" }, v: { ru: "центральная Паттайя", en: "central Pattaya" }, ex: "Nong Prue" },
+          { k: { ru: "Postal code", en: "Postal code" }, v: { ru: "подставится сам", en: "fills in itself" }, ex: "20150" },
+          { k: { ru: "Address", en: "Address" }, v: { ru: "отель, улица, дом, Moo", en: "hotel, street, house, Moo" }, ex: "Hilton Pattaya, 333/101 Moo 9, Nong Prue, Bang Lamung, Chonburi 20150", copy: true }
+        ]
+      }
+    ],
+
+    tips: [
+      { ru: "Все поля — латиницей. «Щербакова» → SHCHERBAKOVA, без диакритики и отчества.", en: "Everything in Latin letters. Щербакова → SHCHERBAKOVA, no accents or patronymic." },
+      { ru: "Нет фамилии в паспорте — поставьте дефис «-», как подсказывает само поле.", en: "No family name in the passport? Type a dash “-”, as the field hint says." },
+      { ru: "Черновик сохранить нельзя: держите под рукой паспорт, бронь, номер рейса и почту.", en: "There is no draft: keep passport, booking, flight number and email at hand." },
+      { ru: "После отправки можно изменить всё, кроме ФИО, гражданства и даты рождения. Иначе — новая карта, действует последняя.", en: "After submitting you can change anything except name, nationality and date of birth. Otherwise submit a new card — the latest one counts." },
+      { ru: "TDAC — не виза: она не даёт права на въезд и не продлевает срок пребывания.", en: "TDAC is not a visa: it grants no right to enter and extends nothing." },
+      { ru: "Транзит без прохождения паспортного контроля — карта не нужна. Выходите в город — нужна.", en: "Airside transit without immigration needs no card. Leaving the airport — it does." },
+      { ru: "Нет смартфона или интернета — в аэропорту есть киоски и Wi-Fi, но там очередь.", en: "No smartphone or data? Airports have kiosks and Wi-Fi, but expect a queue." },
+      { ru: "Каждый новый въезд — новая карта, даже с многократной визой.", en: "Every new entry needs a new card, even with a multiple-entry visa." }
+    ],
+
+    checklist: [
+      { ru: "Паспорт под рукой (фото-страница)", en: "Passport at hand (photo page)" },
+      { ru: "Дата прилёта и номер рейса", en: "Arrival date and flight number" },
+      { ru: "Адрес отеля и индекс 20150", en: "Hotel address and post code 20150" },
+      { ru: "Email, который откроется на телефоне", en: "An email you can open on the phone" },
+      { ru: "Страны за 2 недели до выезда", en: "Countries from the last 2 weeks" },
+      { ru: "Скриншот QR сохранён офлайн", en: "QR screenshot saved offline" }
+    ],
+
+    faq: [
+      { q: { ru: "Нужна ли TDAC, если у меня виза?", en: "Do I need TDAC if I have a visa?" }, a: { ru: "Да. Карта нужна при любом типе въезда: безвизовый режим, туристическая виза, visa on arrival и даже дипломатический паспорт.", en: "Yes. The card is required for every entry type: visa exemption, tourist visa, visa on arrival and even diplomatic passports." } },
+      { q: { ru: "Можно заполнить раньше, чем за 3 дня?", en: "Can I fill it earlier than 3 days?" }, a: { ru: "Официальный срок — 72 часа до прилёта, включая день въезда. Подавать за месяц нет смысла: карта привязана к конкретной дате.", en: "The official window is 72 hours before arrival, including the arrival day. A month ahead makes no sense: the card is tied to one date." } },
+      { q: { ru: "Что будет, если прилететь без TDAC?", en: "What happens if I land without a TDAC?" }, a: { ru: "В аэропорту есть киоски и Wi-Fi, но это очередь после длинного перелёта. Заполните заранее — это 3–5 минут.", en: "Airports have kiosks and Wi-Fi, but that means a queue after a long flight. Do it in advance — it takes 3–5 minutes." } },
+      { q: { ru: "Нужна ли карта детям?", en: "Do children need a card?" }, a: { ru: "Да, на каждого путешественника, включая младенцев. До 10 человек можно оформить одной подачей через групповой режим.", en: "Yes, for every traveller including infants. Up to 10 people fit in one group submission." } },
+      { q: { ru: "Письмо с QR не пришло — что делать?", en: "The QR email never arrived — what now?" }, a: { ru: "Проверьте «Спам». Карта также доступна сразу после отправки на экране — сделайте скриншот. На границе обратитесь к офицеру иммиграции.", en: "Check spam. The card is also shown right after submitting — screenshot it. At the border, ask an immigration officer." } },
+      { q: { ru: "Отель или рейс изменились", en: "My hotel or flight changed" }, a: { ru: "Откройте «Update Arrival Card», найдите запись по номеру карты, дате рождения и гражданству и исправьте данные. Действует последняя версия.", en: "Open “Update Arrival Card”, find the record by card number, date of birth and nationality, then edit it. The latest version counts." } },
+      { q: { ru: "Можно заполнить за родственника?", en: "Can I fill it for a relative?" }, a: { ru: "Да. Родственники, друзья и группа до 10 человек оформляются в одном визите; для одинаковых отелей есть «Same as Previous Traveler».", en: "Yes. Family, friends and groups up to 10 go in one session; for identical hotels use “Same as Previous Traveler”." } },
+      { q: { ru: "Это точно бесплатно?", en: "Is it really free?" }, a: { ru: "Да, официальный сайт не берёт денег. Если просят оплату «за оформление» — это сайт-клон. Официальная поддержка: contact@tdac.immigration.go.th.", en: "Yes, the official site charges nothing. If a site asks for a “processing fee”, it is a clone. Official support: contact@tdac.immigration.go.th." } }
+    ]
   }
 };
