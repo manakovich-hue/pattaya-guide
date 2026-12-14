@@ -61,6 +61,25 @@ jobs:
             echo "::notice::Cloudflare secrets not set — skipping mirror deploy."
           fi
 
+      - name: Ensure Pages project (production branch main)
+        if: steps.cf.outputs.ready == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          project="pattaya-guide"
+          code=$(curl -sS -o /tmp/pg-project.json -w "%{http_code}" -H "$auth" "$api/$project")
+          if [ "$code" = "404" ]; then
+            curl -sS --fail-with-body -X POST "$api" -H "$auth" -H "Content-Type: application/json" \
+              --data "{\"name\":\"$project\",\"production_branch\":\"main\"}" > /dev/null
+          else
+            curl -sS --fail-with-body -X PATCH "$api/$project" -H "$auth" -H "Content-Type: application/json" \
+              --data '{"production_branch":"main"}' > /dev/null
+          fi
+
       - name: Deploy refreshed site to Cloudflare Pages
         if: steps.cf.outputs.ready == 'true'
         uses: cloudflare/wrangler-action@v3

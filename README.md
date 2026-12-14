@@ -127,28 +127,36 @@ pattaya-guide/
 не меняется — приложение использует относительные пути и работает в любой папке.
 GitHub Pages остаётся основным адресом.
 
-Разовая настройка (5 минут):
+Разовая настройка (5 минут, проект создаётся автоматически):
 
-1. Зайдите в [dash.cloudflare.com](https://dash.cloudflare.com) → **Workers & Pages →
-   Create → Pages → Direct Upload** (кнопка **Upload assets** / **Create project**).
-2. Имя проекта — `pattaya-guide`, Production branch — `main`. Нажмите **Create project**.
-3. Создайте API-токен: **My Profile → API Tokens → Create Token → шаблон
+1. Зарегистрируйтесь на [dash.cloudflare.com](https://dash.cloudflare.com) (бесплатно,
+   карта не нужна).
+2. Создайте API-токен: **My Profile → API Tokens → Create Token → шаблон
    «Edit Cloudflare Workers»** (или Custom token с правом **Account → Cloudflare Pages →
    Edit**). Скопируйте токен.
-4. Скопируйте **Account ID** со страницы Workers & Pages (правая колонка) или из
+3. Скопируйте **Account ID** со страницы **Workers & Pages** (правая колонка) или из
    адресной строки дашборда.
-5. В GitHub-репозитории: **Settings → Secrets and variables → Actions → New repository
+4. В GitHub-репозитории: **Settings → Secrets and variables → Actions → New repository
    secret**. Добавьте два секрета:
-   - `CLOUDFLARE_API_TOKEN` — токен из шага 3;
-   - `CLOUDFLARE_ACCOUNT_ID` — Account ID из шага 4.
-6. Запустите workflow: **Actions → Deploy to Cloudflare Pages → Run workflow** (или
-   просто сделайте любой push в `main`).
+   - `CLOUDFLARE_API_TOKEN` — токен из шага 2;
+   - `CLOUDFLARE_ACCOUNT_ID` — Account ID из шага 3.
+5. Запустите workflow вручную: **Actions → Deploy to Cloudflare Pages → Run workflow**.
+   Он сам создаст проект `pattaya-guide` (production branch `main`) и загрузит сайт.
+
+Через минуту сайт будет доступен по адресу `https://pattaya-guide.pages.dev`
+(если имя занято другим пользователем Cloudflare — поменяйте `CF_PAGES_PROJECT` в
+workflow и имя проекта).
 
 После этого каждый push в `main` автоматически публикуется в Cloudflare Pages, а
 ежедневный workflow `update-data.yml` сам перевыкладывает свежие `data/live.json`,
 `data/news.json` и `images/news/` (потому что коммиты бота не запускают другие
 workflow). Пока секреты не добавлены, шаг Cloudflare просто пропускается — ничего
 не ломается.
+
+Можно и без токена: в дашборде **Workers & Pages → Create → Pages → Drag and drop your
+files**, перетащить содержимое папки `pattaya-guide` (не `.git`) или `pattaya-guide.zip`
+и нажать **Deploy site**. Так сайт появится сразу, но обновлять его придётся вручную
+перетаскиванием; после добавления секретов workflow подхватит тот же проект.
 
 Вручную из папки проекта (если установлен Wrangler):
 

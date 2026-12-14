@@ -6,9 +6,12 @@ name: Deploy to Cloudflare Pages
 # with the default GITHUB_TOKEN do not trigger other workflows.
 #
 # Setup (one time):
-#   1. Create a Direct Upload project in Cloudflare Pages (name: pattaya-guide).
-#   2. Add repository secrets CLOUDFLARE_API_TOKEN (Pages: Edit) and
-#      CLOUDFLARE_ACCOUNT_ID (Settings -> Actions -> Secrets and variables).
+#   1. Add repository secrets CLOUDFLARE_API_TOKEN (Account -> Cloudflare Pages:
+#      Edit) and CLOUDFLARE_ACCOUNT_ID (Settings -> Secrets and variables ->
+#      Actions).
+#   2. Run this workflow by hand (Actions -> Deploy to Cloudflare Pages -> Run
+#      workflow). It creates the "pattaya-guide" Pages project with production
+#      branch "main" if it does not exist yet, then uploads the site.
 # Without the secrets this workflow simply skips and stays green.
 
 on:
@@ -45,6 +48,26 @@ jobs:
       - name: Checkout
         if: steps.cf.outputs.ready == 'true'
         uses: actions/checkout@v4
+
+      # The project is created through the API when missing, and its production
+      # branch is forced to "main" (Direct Upload projects have no dashboard
+      # control for it). This makes the first deploy fully self-service.
+      - name: Ensure Pages project (production branch main)
+        if: steps.cf.outputs.ready == 'true'
+        run: |
+          set -euo pipefail
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          code=$(curl -sS -o /tmp/pg-project.json -w "%{http_code}" -H "$auth" "$api/$CF_PAGES_PROJECT")
+          if [ "$code" = "404" ]; then
+            echo "Creating Pages project $CF_PAGES_PROJECT"
+            curl -sS --fail-with-body -X POST "$api" -H "$auth" -H "Content-Type: application/json" \
+              --data "{\"name\":\"$CF_PAGES_PROJECT\",\"production_branch\":\"main\"}" > /dev/null
+          else
+            echo "Pages project $CF_PAGES_PROJECT already exists (HTTP $code) — forcing production branch main"
+            curl -sS --fail-with-body -X PATCH "$api/$CF_PAGES_PROJECT" -H "$auth" -H "Content-Type: application/json" \
+              --data '{"production_branch":"main"}' > /dev/null
+          fi
 
       - name: Deploy static site
         if: steps.cf.outputs.ready == 'true'
