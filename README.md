@@ -50,7 +50,9 @@ pattaya-guide/
 │   ├── check.mjs            синтаксис JS/JSON, кэш, прекеш картинок и озвучки
 │   └── validate.mjs         проверка целостности данных (события, климат, фразы, аэропорты)
 ├── .github/workflows/
-│   └── update-data.yml      ежедневное автообновление через GitHub Actions
+│   ├── update-data.yml      ежедневное автообновление через GitHub Actions
+│   └── deploy-cloudflare.yml зеркало на Cloudflare Pages (Direct Upload)
+├── _headers                 заголовки кэширования для Cloudflare Pages
 ├── .nojekyll                отключает Jekyll на GitHub Pages
 └── README.md                этот файл
 ```
@@ -117,6 +119,46 @@ pattaya-guide/
 
 Если вместо сайта открывается README или 404 — проверьте, что `index.html` лежит
 именно в корне репозитория (рядом с `README.md`), а не внутри вложенной папки.
+
+## Зеркало на Cloudflare Pages (Direct Upload)
+
+Сайт можно бесплатно продублировать на Cloudflare Pages: без лимита трафика для
+статики, быстрый CDN и адрес вида `https://pattaya-guide.pages.dev`. Код при этом
+не меняется — приложение использует относительные пути и работает в любой папке.
+GitHub Pages остаётся основным адресом.
+
+Разовая настройка (5 минут):
+
+1. Зайдите в [dash.cloudflare.com](https://dash.cloudflare.com) → **Workers & Pages →
+   Create → Pages → Direct Upload** (кнопка **Upload assets** / **Create project**).
+2. Имя проекта — `pattaya-guide`, Production branch — `main`. Нажмите **Create project**.
+3. Создайте API-токен: **My Profile → API Tokens → Create Token → шаблон
+   «Edit Cloudflare Workers»** (или Custom token с правом **Account → Cloudflare Pages →
+   Edit**). Скопируйте токен.
+4. Скопируйте **Account ID** со страницы Workers & Pages (правая колонка) или из
+   адресной строки дашборда.
+5. В GitHub-репозитории: **Settings → Secrets and variables → Actions → New repository
+   secret**. Добавьте два секрета:
+   - `CLOUDFLARE_API_TOKEN` — токен из шага 3;
+   - `CLOUDFLARE_ACCOUNT_ID` — Account ID из шага 4.
+6. Запустите workflow: **Actions → Deploy to Cloudflare Pages → Run workflow** (или
+   просто сделайте любой push в `main`).
+
+После этого каждый push в `main` автоматически публикуется в Cloudflare Pages, а
+ежедневный workflow `update-data.yml` сам перевыкладывает свежие `data/live.json`,
+`data/news.json` и `images/news/` (потому что коммиты бота не запускают другие
+workflow). Пока секреты не добавлены, шаг Cloudflare просто пропускается — ничего
+не ломается.
+
+Вручную из папки проекта (если установлен Wrangler):
+
+```powershell
+npx wrangler pages deploy . --project-name=pattaya-guide --branch=main
+```
+
+Файл `_headers` задаёт правильное кэширование на Cloudflare: `sw.js` и `data/*.json`
+не кэшируются намертво, MP3 озвучки — на год. На GitHub Pages этот файл просто
+игнорируется.
 
 ## Фотографии и анимации
 
