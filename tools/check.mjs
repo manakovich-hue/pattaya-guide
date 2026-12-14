@@ -1,22 +1,37 @@
 import fs from "node:fs";
 import path from "node:path";
 let ok = true;
-for (const f of ["js/app.js", "js/data.js", "js/data2.js", "js/faq.js", "js/food.js", "sw.js"]) {
+for (const f of ["js/app.js", "js/data.js", "js/data2.js", "js/extras.js", "js/faq.js", "js/food.js", "sw.js"]) {
   try { new Function(fs.readFileSync(f, "utf8")); } catch (e) { ok = false; console.log("SYNTAX FAIL", f, e.message); }
 }
 for (const f of ["data/live.json", "manifest.webmanifest", "images/credits.json"]) {
   try { JSON.parse(fs.readFileSync(f, "utf8")); } catch (e) { ok = false; console.log("JSON FAIL", f, e.message); }
 }
-const imgs = fs.readdirSync("images").filter((f) => f.endsWith(".jpg"));
+const imgs = fs.readdirSync("images").filter((f) => /\.(jpg|svg)$/.test(f));
 const sw = fs.readFileSync("sw.js", "utf8");
 const cache = /const CACHE_NAME = "(.+?)"/.exec(sw)[1];
 const inPrecache = (sw.match(/\.\/images\//g) || []).length;
 const missing = imgs.filter((f) => !sw.includes("./images/" + f));
+
+// every phrase must have a bundled MP3 (see tools/build-audio.mjs)
+const w = {};
+new Function("window", "self", fs.readFileSync("js/extras.js", "utf8") + "\n;return window;")(w, w);
+const phrases = (w.GUIDE5 && w.GUIDE5.phrases) || [];
+const hash = (text) => {
+  let h = 5381;
+  for (let i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) >>> 0;
+  return "th-" + h.toString(36);
+};
+const noAudio = phrases.filter((p) => !fs.existsSync(path.join("audio", hash(p.thai) + ".mp3")));
+
 console.log(JSON.stringify({
   ok,
-  jpgs: imgs.length,
+  images: imgs.length,
   cache,
   inPrecache,
   missing,
-  totalMB: Math.round(fs.readdirSync("images").reduce((a, f) => a + (f.endsWith(".jpg") ? fs.statSync(path.join("images", f)).size : 0), 0) / 1048576 * 100) / 100
+  phrases: phrases.length,
+  noAudio,
+  audioMB: fs.existsSync("audio") ? Math.round(fs.readdirSync("audio").reduce((a, f) => a + (f.endsWith(".mp3") ? fs.statSync(path.join("audio", f)).size : 0), 0) / 1048576 * 100) / 100 : 0,
+  totalMB: Math.round(fs.readdirSync("images").reduce((a, f) => a + (/\.(jpg|svg)$/.test(f) ? fs.statSync(path.join("images", f)).size : 0), 0) / 1048576 * 100) / 100
 }, null, 2));

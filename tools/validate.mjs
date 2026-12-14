@@ -7,12 +7,13 @@ const loadJs = (f) => {
   fn(w, w);
 };
 
-for (const f of ["js/data.js", "js/data2.js", "js/food.js", "js/faq.js"]) loadJs(f);
+for (const f of ["js/data.js", "js/data2.js", "js/extras.js", "js/food.js", "js/faq.js"]) loadJs(f);
 
 const G = w.GUIDE || {};
 const G2 = w.GUIDE2 || {};
 const G4 = w.GUIDE4 || {};
 const G3 = w.GUIDE3 || {};
+const G5 = w.GUIDE5 || {};
 
 const monthIds = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
 let ok = true;
@@ -41,7 +42,10 @@ const counts = {
   sights: (G2.sights || []).length,
   transport: (G2.transport || []).length,
   info: (G2.info || []).length,
-  phrases: (G2.phrases || []).length,
+  phrases: (G5.phrases || []).length,
+  phraseGroups: (G5.phraseGroups || []).length,
+  airportHubs: Object.keys((G5.airport || {}).hubs || {}).length,
+  moneyPlaces: ((G5.money || {}).places || []).length,
   itineraries: (G2.itineraries || []).length,
   budget: (G2.budget || []).length,
   faq: (G3 && G3.faq || []).length,
@@ -50,6 +54,30 @@ const counts = {
 };
 console.log("counts:", JSON.stringify(counts));
 for (const [k, v] of Object.entries(counts)) if (v < 1) { ok = false; console.log("empty", k); }
+
+// phrasebook: every phrase has a known category, thai text and both languages
+const catIds = new Set((G5.phraseGroups || []).map((g) => g.id));
+const seenThai = new Set();
+for (const p of G5.phrases || []) {
+  if (!catIds.has(p.cat)) { ok = false; console.log("phrase bad cat", p.cat, p.en); }
+  if (!p.thai || !p.pron || !p.ru || !p.en) { ok = false; console.log("phrase incomplete", JSON.stringify(p)); }
+  if (seenThai.has(p.thai)) { ok = false; console.log("duplicate thai", p.thai); }
+  seenThai.add(p.thai);
+}
+
+// airport: three hubs with transfers and steps
+for (const id of ["bkk", "dmk", "utp"]) {
+  const h = (G5.airport || {}).hubs && G5.airport.hubs[id];
+  if (!h) { ok = false; console.log("missing hub", id); continue; }
+  if (!(h.transfer || []).length || !(h.steps || []).length) { ok = false; console.log("hub incomplete", id); }
+  if (!h.name || !h.name.ru || !h.name.en) { ok = false; console.log("hub name", id); }
+}
+
+// money: channels and places
+if (!((G5.money || {}).channels || []).length) { ok = false; console.log("money channels missing"); }
+for (const p of (G5.money || {}).places || []) {
+  if (!p.name || !p.area || !p.hours) { ok = false; console.log("money place incomplete", p.name); }
+}
 
 const sw = fs.readFileSync("sw.js", "utf8");
 if (!/const CACHE_NAME = "pattaya-guide-v/.test(sw)) { ok = false; console.log("cache name wrong"); }

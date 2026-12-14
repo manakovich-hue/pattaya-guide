@@ -1,6 +1,6 @@
 /* Pattaya Guide service worker.
    Bump CACHE_NAME when you change any asset so phones pick up the new version. */
-const CACHE_NAME = "pattaya-guide-v1.3.3";
+const CACHE_NAME = "pattaya-guide-v1.5.0";
 
 const PRECACHE = [
   "./",
@@ -8,6 +8,7 @@ const PRECACHE = [
   "./css/app.css",
   "./js/data.js",
   "./js/data2.js",
+  "./js/extras.js",
   "./js/faq.js",
   "./js/food.js",
   "./js/app.js",
@@ -24,12 +25,30 @@ const PRECACHE = [
   "./images/walking.jpg",
   "./images/floating.jpg",
   "./images/skyline.jpg",
+  "./images/airport.svg",
+  "./images/money.svg",
   "./icons/icon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon.png",
-  "./data/live.json"
+  "./data/live.json",
+  "./audio/index.json"
 ];
+
+// Phrase pronunciations are listed in audio/index.json so this file stays short.
+async function precacheAudio() {
+  const cache = await caches.open(CACHE_NAME);
+  try {
+    const res = await fetch("./audio/index.json", { cache: "no-store" });
+    const list = await res.json();
+    const files = (list && list.files) || [];
+    for (let i = 0; i < files.length; i += 12) {
+      await Promise.all(
+        files.slice(i, i + 12).map((f) => cache.add("./audio/" + f).catch(() => {}))
+      );
+    }
+  } catch (e) {}
+}
 
 self.addEventListener("message", (event) => {
   if (event.data && event.data.type === "SKIP_WAITING") self.skipWaiting();
@@ -39,6 +58,7 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => cache.addAll(PRECACHE).catch(() => {}))
+      .then(precacheAudio)
       .then(() => self.skipWaiting())
   );
 });

@@ -1,22 +1,21 @@
 # Pattaya Guide — офлайн-путеводитель (PWA)
 
 > **English summary.** Pattaya Guide is an offline-first, year-round travel guide for Pattaya,
-> Thailand, built as a plain static PWA (no build step, no dependencies). It lives in this
-> folder and runs from any static host. The guide covers climate month by month, festivals,
-> beaches, islands, markets, restaurants, malls, transport, prices and practical info. Live
-> exchange rates and a 7-day forecast are refreshed daily by a GitHub Actions workflow into
-> `data/live.json`; the app also has an «Обновить данные» button. Everything else (events,
-> prices, texts) is edited by hand. Publish for free on GitHub Pages, then add the site to the
-> iPhone Home Screen via Safari → Share → Add to Home Screen. Service worker/offline mode
-> requires **https** or **localhost**. Prices and events are approximate — verify before you
-> travel.
+> Thailand, built as a plain static PWA (no build step, no dependencies). It covers climate
+> month by month, festivals, beaches, islands, markets, restaurants, malls, transport, Bangkok
+> airports (BKK, DMK, UTP with terminal maps), currency exchange with live rates, 110 Thai
+> phrases with bundled MP3 audio, prices and practical info. Live exchange rates and a 7-day
+> forecast are refreshed from CORS APIs in the browser and, when the scheduled workflow runs,
+> into `data/live.json`. Publish for free on GitHub Pages, then add the site to the iPhone Home
+> Screen via Safari → Share → Add to Home Screen. Service worker/offline mode requires
+> **https** or **localhost**. Prices and events are approximate — verify before you travel.
 
 Публичный URL: <https://manakovich-hue.github.io/pattaya-guide/>
 
 Круглогодичный путеводитель по Паттайе: когда ехать и что происходит по месяцам, пляжи,
-острова, храмы, еда, транспорт, цены и практические советы. Приложение статическое, без
-сборки и без зависимостей: открывается как обычный сайт и работает офлайн после первого
-визита.
+острова, храмы, еда, транспорт, аэропорты Бангкока, обмен валют, 110 озвученных фраз, цены
+и практические советы. Приложение статическое, без сборки и без зависимостей: открывается
+как обычный сайт и работает офлайн после первого визита.
 
 ## Что это и где лежат файлы
 
@@ -27,9 +26,11 @@ pattaya-guide/
 ├── js/
 │   ├── data.js              контент ч.1: климат по месяцам, события, пляжи, острова
 │   ├── data2.js             контент ч.2: рынки, ТЦ, достопримечательности, транспорт, инфо, фразы, бюджет
+│   ├── extras.js            аэропорты BKK/DMK/UTP, обмен валют, 110 фраз в 8 темах
 │   ├── faq.js               14 вопросов и ответов
 │   ├── food.js              рестораны, забегаловки и что заказать
-│   └── app.js               логика интерфейса, поиск, избранное, обновление данных
+│   └── app.js               логика интерфейса, поиск, избранное, озвучка, обновление данных
+├── audio/                   110 MP3 с тайскими фразами + index.json (офлайн)
 ├── images/                  12 фото Паттайи (Wikimedia Commons) + credits.json
 ├── data/
 │   └── live.json            «живые» данные: курсы валют, прогноз, цены
@@ -38,10 +39,11 @@ pattaya-guide/
 ├── sw.js                    service worker: кэш и офлайн-режим
 ├── tools/
 │   ├── update-data.mjs      скрипт обновления live.json (Node 18+, без зависимостей)
+│   ├── build-audio.mjs      генерация MP3 для фраз (node tools/build-audio.mjs)
 │   ├── serve.mjs            локальный сервер для проверки (node tools/serve.mjs)
 │   ├── make-icons.ps1       генерация PNG-иконок из кода
-│   ├── check.mjs            проверка синтаксиса JS, JSON, кэша и прекеша картинок
-│   └── validate.mjs         проверка целостности данных (события, климат, счётчики)
+│   ├── check.mjs            синтаксис JS/JSON, кэш, прекеш картинок и озвучки
+│   └── validate.mjs         проверка целостности данных (события, климат, фразы, аэропорты)
 ├── .github/workflows/
 │   └── update-data.yml      ежедневное автообновление через GitHub Actions
 ├── .nojekyll                отключает Jekyll на GitHub Pages
@@ -68,9 +70,13 @@ pattaya-guide/
 
    # или через Node.js (npx скачает пакет один раз)
    npx serve .
+
+   # или встроенный сервер проекта (без зависимостей)
+   node tools/serve.mjs
    ```
 
-   Затем откройте `http://localhost:8080`.
+   Затем откройте `http://localhost:8080` (или `http://localhost:4173` для
+   `tools/serve.mjs`).
 
 ### iPhone
 
@@ -128,6 +134,76 @@ JPEG q70–80) и поднимите `CACHE_NAME` в `sw.js`.
 Для тех, кому анимация мешает: при включённом в iOS «Уменьшении движения»
 (`prefers-reduced-motion`) все эффекты отключаются автоматически.
 
+## Разделы
+
+| Экран | Маршрут | Что внутри |
+| --- | --- | --- |
+| Главная | `#/home` | фото-герой, погода и курс, калькулятор, «Когда ехать», быстрые плитки |
+| События | `#/events` | 23 события, отсортированы по месяцам, фильтры |
+| Места | `#/places/…` | пляжи, острова, рынки, ТЦ, храмы и достопримечательности |
+| Транспорт | `#/transport` | сонгтэу, байк-такси, автобусы, паромы, цены |
+| Аэропорты | `#/airport` | BKK, DMK, UTP: схемы терминалов, трансферы, пошагово |
+| Деньги | `#/money` | курсы, обменники, банкоматы, номиналы купюр |
+| Фразы | `#/phrases` | 110 фраз в 8 темах, поиск, озвучка |
+| Климат | `#/climate` | 12 месяцев: жара, дожди, море, когда ехать |
+| Цены | `#/prices` | актуальные цены и автообновление |
+| Бюджет | `#/budget` | калькулятор поездки |
+| Маршруты | `#/itinerary` | готовые планы на 3 и 7 дней |
+| Вопросы | `#/faq` | 14 ответов |
+| Избранное | `#/saved` | сохранённые места и события |
+| Ещё | `#/more` | полезное, настройки, о приложении |
+
+## Аэропорты Бангкока
+
+Раздел `#/airport` — офлайн-справочник по трём аэропортам:
+
+- **BKK (Суварнабхуми)** — схема терминалов, поезд Airport Rail Link, автобусы
+  к Паттайе, такси, бесплатный шаттл между терминалами.
+- **DMK (Дон Мыанг)** — схема T1/T2, автобус 999, такси и пересадка на BKK.
+- **UTP (У-Тапао)** — самый близкий к Паттайе, такси и минивэны.
+
+Для каждого — таблица трансферов с ценой и временем, пошаговая инструкция «после
+трапа» и подсказки для позднего прилёта. Схемы терминалов нарисованы как SVG
+внутри приложения: они работают без интернета и не тянут карты.
+
+## Деньги и обмен
+
+`#/money` показывает курс из `data/live.json` (или напрямую из API, если файл
+устарел), спред обменников, часы работы и 6 конкретных точек в Паттайе
+(SuperRich, T.T., Damini, банки). Ниже — банкоматы (комиссия 220 THB), номиналы
+купюр и правила: брать больше за один раз, выбирать списание в THB, не менять
+в отеле. Все суммы обновляются вместе с курсом.
+
+## Фразы и озвучка
+
+110 фраз в 8 темах: базовое, такси, отель, еда, покупки, здоровье, вежливость,
+числа. Каждая фраза содержит тайский текст, транскрипцию и перевод.
+
+Звук встроен: `tools/build-audio.mjs` заранее скачивает MP3 для каждой фразы в
+`audio/` (около 1,3 МБ), а `sw.js` кэширует их через `audio/index.json`. Поэтому
+кнопка 🔊 работает **офлайн и на iPhone**, независимо от системных голосов.
+Если запись почему-то недоступна, приложение пробует тайский системный голос, а
+затем онлайн-озвучку Google.
+
+Пересобрать звук после правки фраз:
+
+```powershell
+node tools/build-audio.mjs          # только новые фразы
+node tools/build-audio.mjs --force  # перезаписать все MP3
+```
+
+Скрипт сам обновляет `audio/index.json`. После пересборки поднимите `CACHE_NAME`
+в `sw.js`, чтобы телефоны скачали новые файлы.
+
+## Проверка перед публикацией
+
+```powershell
+node tools/check.mjs      # синтаксис, кэш, прекеш картинок и всех MP3
+node tools/validate.mjs   # события, климат, фразы, аэропорты, обменники
+```
+
+Оба скрипта должны завершиться с `"ok": true` / `ALL OK`.
+
 ## Как работает автообновление
 
 Обновляются только те данные, которые имеют смысл «здесь и сейчас»:
@@ -155,8 +231,11 @@ JPEG q70–80) и поднимите `CACHE_NAME` в `sw.js`.
    Workflow можно запустить вручную: **Actions → Update live data → Run workflow**.
    Если сеть или API недоступны, скрипт не падает — оставляет прежние значения
    и пишет предупреждение в лог.
-3. **Кнопка «Обновить данные»** в приложении заново запрашивает `data/live.json`
-   и показывает актуальные курс и погоду.
+3. **Кнопка «Обновить курс и погоду»** в приложении:
+   - сначала пробует получить свежие курсы и прогноз напрямую из CORS API
+     (`open.er-api.com`, `open-meteo.com`) и сохраняет их в `localStorage`;
+   - если прямой запрос не удался, заново читает `data/live.json`.
+   Так курс и погода обновляются, даже если GitHub Actions не запускался.
 4. **Service worker** кэширует файлы. Когда вы меняете код или контент, `sw.js`
    обновляется, и приложение предлагает перезагрузиться — так пользователь получает
    новую версию, не переустанавливая приложение.
@@ -232,7 +311,7 @@ JPEG q70–80) и поднимите `CACHE_NAME` в `sw.js`.
 Когда меняете `index.html`, `css/`, `js/` или иконки:
 
 1. Откройте `sw.js`.
-2. Измените `CACHE_NAME`, например `pattaya-guide-v1.0.0` → `pattaya-guide-v1.0.1`.
+2. Измените `CACHE_NAME`, например `pattaya-guide-v1.4.0` → `pattaya-guide-v1.5.0`.
    Это заставит браузер скачать новые файлы и выбросить старый кэш.
 3. Закоммитьте изменения. При следующем открытии приложение покажет предложение
    обновиться (или обновится после полного закрытия и повторного запуска).

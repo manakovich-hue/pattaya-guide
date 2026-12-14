@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071d2e"/>
+      <stop offset=".45" stop-color="#125173"/>
+      <stop offset=".72" stop-color="#2b8aa0"/>
+      <stop offset=".88" stop-color="#efa76b"/>
+      <stop offset="1" stop-color="#ffd79b"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffe9b0" stop-opacity=".95"/>
+      <stop offset=".35" stop-color="#ffcf79" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffb45e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd6ff"/>
+      <stop offset=".55" stop-color="#2b9bc9"/>
+      <stop offset="1" stop-color="#0c4a68"/>
+    </linearGradient>
+    <linearGradient id="runway" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#243746"/>
+      <stop offset="1" stop-color="#101b26"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#dfeefb"/>
+      <stop offset="1" stop-color="#9cc0da"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <circle cx="902" cy="352" r="190" fill="url(#sun)"/>
+  <circle cx="902" cy="352" r="42" fill="#ffe6ae" opacity="1"/>
+
+  <!-- stars -->
+  <g fill="#cfeaff" opacity=".55">
+    <circle cx="120" cy="70" r="1.5"/><circle cx="238" cy="112" r="1.2"/><circle cx="366" cy="54" r="1.6"/>
+    <circle cx="512" cy="96" r="1.1"/><circle cx="648" cy="48" r="1.4"/><circle cx="760" cy="118" r="1"/>
+    <circle cx="1010" cy="84" r="1.5"/><circle cx="1096" cy="150" r="1.1"/><circle cx="912" cy="36" r="1.2"/>
+    <circle cx="300" cy="176" r="1"/><circle cx="566" cy="150" r="1.1"/><circle cx="842" cy="188" r="1"/>
+  </g>
+
+  <!-- clouds -->
+  <g fill="#cfeaf7" opacity=".26">
+    <ellipse cx="300" cy="234" rx="150" ry="13"/>
+    <ellipse cx="510" cy="204" rx="96" ry="9"/>
+    <ellipse cx="1030" cy="218" rx="130" ry="11"/>
+    <ellipse cx="760" cy="252" rx="110" ry="8"/>
+  </g>
+
+  <!-- horizon / sea -->
+  <rect y="368" width="1200" height="232" fill="#082231"/>
+  <path d="M0 368h1200v10c-120 8-210-6-330 0s-200 10-320 3-230-11-330-4-160 7-220 3z" fill="#0f3a4c" opacity=".8"/>
+  <g stroke="#f7c98e" stroke-width="2" opacity=".35">
+    <path d="M760 390h180"/><path d="M806 404h120"/><path d="M850 418h90"/><path d="M790 432h70"/>
+  </g>
+
+  <!-- distant skyline -->
+  <g fill="#061a26" opacity=".85">
+    <rect x="0" y="318" width="60" height="52"/><rect x="66" y="332" width="34" height="38"/>
+    <rect x="108" y="308" width="44" height="62"/><rect x="160" y="326" width="26" height="44"/>
+    <rect x="520" y="322" width="40" height="48"/><rect x="566" y="336" width="24" height="34"/>
+    <rect x="1120" y="326" width="54" height="44"/><rect x="1180" y="342" width="20" height="28"/>
+  </g>
+
+  <!-- control tower -->
+  <g>
+    <path d="M1050 372l16-96h30l16 96z" fill="#0b1e2b"/>
+    <rect x="1038" y="254" width="86" height="26" rx="5" fill="#123243"/>
+    <path d="M1042 254h78l-8-18h-62z" fill="url(#glass)"/>
+    <g fill="#bfe8ff" opacity=".85">
+      <rect x="1048" y="240" width="10" height="12" rx="1"/><rect x="1062" y="240" width="10" height="12" rx="1"/>
+      <rect x="1076" y="240" width="10" height="12" rx="1"/><rect x="1090" y="240" width="10" height="12" rx="1"/>
+      <rect x="1104" y="240" width="10" height="12" rx="1"/>
+    </g>
+    <rect x="1074" y="212" width="8" height="14" fill="#0b1e2b"/>
+    <circle cx="1078" cy="208" r="4" fill="#ff5a52" filter="url(#glow)"/>
+    <path d="M1050 276h62l6 14h-74z" fill="#0e2836"/>
+  </g>
+
+  <!-- terminal -->
+  <g>
+    <path d="M0 452c96-8 188-24 286-24 108 0 196 14 306 18 118 4 214-6 320-2v156H0z" fill="#081a25"/>
+    <path d="M0 430c110-16 206-30 316-28l16 22c-112 0-214 12-332 24z" fill="#0d2b3a"/>
+    <rect x="28" y="448" width="286" height="26" rx="6" fill="url(#glass)" opacity=".9"/>
+    <g fill="#ffd79a" opacity=".95">
+      <rect x="40" y="454" width="12" height="13" rx="2"/><rect x="62" y="454" width="12" height="13" rx="2"/>
+      <rect x="84" y="454" width="12" height="13" rx="2"/><rect x="106" y="454" width="12" height="13" rx="2"/>
+      <rect x="128" y="454" width="12" height="13" rx="2"/><rect x="150" y="454" width="12" height="13" rx="2"/>
+      <rect x="172" y="454" width="12" height="13" rx="2"/><rect x="194" y="454" width="12" height="13" rx="2"/>
+      <rect x="216" y="454" width="12" height="13" rx="2"/><rect x="238" y="454" width="12" height="13" rx="2"/>
+      <rect x="260" y="454" width="12" height="13" rx="2"/><rect x="282" y="454" width="12" height="13" rx="2"/>
+    </g>
+    <g stroke="#1e5468" stroke-width="3" opacity=".8">
+      <path d="M0 492h352"/><path d="M0 520h420"/><path d="M0 548h470"/>
+    </g>
+  </g>
+
+  <!-- runway -->
+  <polygon points="700,372 826,372 1200,600 640,600" fill="url(#runway)"/>
+  <g fill="#f4d9a8">
+    <polygon points="772,376 786,376 792,396 776,396"/>
+    <polygon points="790,410 806,410 816,444 794,444"/>
+    <polygon points="810,458 830,458 846,510 818,510"/>
+    <polygon points="838,526 864,526 888,600 850,600"/>
+  </g>
+  <g fill="#7fe4ff" opacity="1">
+    <circle cx="770" cy="378" r="3"/><circle cx="808" cy="382" r="2.4"/><circle cx="858" cy="390" r="2"/>
+    <circle cx="736" cy="420" r="3"/><circle cx="894" cy="432" r="2.4"/><circle cx="686" cy="500" r="3"/>
+    <circle cx="960" cy="498" r="2.6"/><circle cx="640" cy="585" r="3"/><circle cx="1050" cy="576" r="3"/>
+  </g>
+
+  <!-- plane -->
+  <g transform="translate(742 196) rotate(-13) scale(1.18)">
+    <path d="M0 30c26-14 74-20 126-16l58 5 34-24 17 3-11 26 42 4 22-14 12 2-9 17 9 7-30 8-52 3-42 4-72 1c-48 0-84-6-106-14z" fill="url(#body)"/>
+    <path d="M128 35l-8-34 14-4 24 34z" fill="#bcd9ec"/>
+    <path d="M120 36l-34 30 16 4 40-30z" fill="#a7cbe2"/>
+    <g fill="#2f6a8c">
+      <circle cx="66" cy="27" r="3"/><circle cx="88" cy="26" r="3"/><circle cx="110" cy="26" r="3"/>
+      <circle cx="132" cy="26" r="3"/><circle cx="154" cy="27" r="3"/>
+    </g>
+    <path d="M-2 30l-46 18 4 6 52-12z" fill="#e8f4ff" opacity=".5" filter="url(#soft)"/>
+  </g>
+
+  <!-- palms -->
+  <g fill="#041019" opacity=".9">
+    <path d="M580 600c-4-42 0-84 4-118l8 1c-2 36-3 76-1 117z"/>
+    <path d="M592 484c-22-22-44-28-64-26 14 16 34 28 58 32z"/>
+    <path d="M592 484c20-24 42-32 62-32-12 18-32 32-56 38z"/>
+    <path d="M590 480c-8-28-4-50 6-66 6 20 6 42-2 64z"/>
+    <path d="M590 480c16-24 34-36 54-40-6 20-22 36-46 46z"/>
+    <path d="M1150 600c-6-52-2-96 4-134l9 1c-4 42-5 88-2 133z"/>
+    <path d="M1163 470c-26-24-50-30-72-27 17 18 39 30 66 34z"/>
+    <path d="M1163 470c22-26 47-35 69-34-14 20-36 34-63 40z"/>
+    <path d="M1160 466c-10-30-6-55 6-73 7 23 7 48-2 72z"/>
+  </g>
+
+  <!-- foreground haze -->
+  <rect y="520" width="1200" height="80" fill="#031019" opacity=".5"/>
+</svg>

@@ -63,7 +63,7 @@
     return "low";
   }
 
-  var DEFAULT_RATES = { base: "THB", RUB: 2.45, USD: 0.031, EUR: 0.027 };
+  var DEFAULT_RATES = { base: "THB", RUB: 2.438, USD: 0.02945, EUR: 0.02729, GBP: 0.02278, CNY: 0.197 };
 
   var DEFAULT_PRICES = [
     { id: "bahtbus", name: { ru: "Бас (сонгтэу) по городу", en: "Baht bus in town" }, value: { ru: "10–20 THB", en: "10–20 THB" }, asOf: "2026-12" },
@@ -71,7 +71,7 @@
     { id: "grab", name: { ru: "Grab/Bolt по городу", en: "Grab/Bolt across town" }, value: { ru: "60–150 THB", en: "60–150 THB" }, asOf: "2026-12" },
     { id: "ferry", name: { ru: "Паром до Ко Лан", en: "Ferry to Koh Larn" }, value: { ru: "30 THB", en: "30 THB" }, asOf: "2026-12" },
     { id: "speedboat", name: { ru: "Скоростная лодка до Ко Лан", en: "Speedboat to Koh Larn" }, value: { ru: "150–300 THB", en: "150–300 THB" }, asOf: "2026-12" },
-    { id: "airport-bus", name: { ru: "Автобус Суварнабхуми → Паттайя", en: "Suvarnabhumi → Pattaya bus" }, value: { ru: "143 THB", en: "143 THB" }, asOf: "2026-12" },
+    { id: "airport-bus", name: { ru: "Автобус Суварнабхуми → Паттайя", en: "Suvarnabhumi → Pattaya bus" }, value: { ru: "135–158 THB", en: "135–158 THB" }, asOf: "2026-12" },
     { id: "sunbed", name: { ru: "Лежак на пляже", en: "Beach sunbed" }, value: { ru: "100 THB/день", en: "100 THB/day" }, asOf: "2026-12" },
     { id: "massage", name: { ru: "Тайский массаж, 1 час", en: "Thai massage, 1 hour" }, value: { ru: "300–400 THB", en: "300–400 THB" }, asOf: "2026-12" },
     { id: "padthai", name: { ru: "Пад Тай на улице", en: "Street pad Thai" }, value: { ru: "50–80 THB", en: "50–80 THB" }, asOf: "2026-12" },
@@ -90,7 +90,9 @@
     live: null,
     liveStatus: "idle",
     placesCat: "beaches",
-    eventMonth: "all"
+    eventMonth: "all",
+    airHub: "bkk",
+    phraseCat: "all"
   };
 
   try { state.fav = JSON.parse(localStorage.getItem("pg.fav") || "[]"); } catch (e) { state.fav = []; }
@@ -117,6 +119,7 @@
   function D() {
     var g1 = window.GUIDE || {};
     var g2 = window.GUIDE2 || {};
+    var g5 = window.GUIDE5 || {};
     var live = state.live;
     var events = (live && Array.isArray(live.events) && live.events.length) ? live.events : (g1.events || []);
     return {
@@ -130,7 +133,8 @@
       sights: g2.sights || [],
       transport: g2.transport || [],
       info: g2.info || [],
-      phrases: g2.phrases || [],
+      phrases: (g5.phrases && g5.phrases.length) ? g5.phrases : (g2.phrases || []),
+      phraseGroups: g5.phraseGroups || [],
       itineraries: g2.itineraries || [],
       budget: g2.budget || [],
       weather: g1.weather || [],
@@ -144,8 +148,24 @@
     return {
       RUB: Number(r.RUB) || DEFAULT_RATES.RUB,
       USD: Number(r.USD) || DEFAULT_RATES.USD,
-      EUR: Number(r.EUR) || DEFAULT_RATES.EUR
+      EUR: Number(r.EUR) || DEFAULT_RATES.EUR,
+      GBP: Number(r.GBP) || DEFAULT_RATES.GBP,
+      CNY: Number(r.CNY) || DEFAULT_RATES.CNY
     };
+  }
+
+  function thbPer(code) {
+    var r = rates();
+    var v = Number(r[code]);
+    return v > 0 ? 1 / v : 0;
+  }
+
+  function fmtNum(n, dec) {
+    dec = dec == null ? 0 : dec;
+    return Number(n).toLocaleString(state.lang === "ru" ? "ru-RU" : "en-GB", {
+      minimumFractionDigits: dec,
+      maximumFractionDigits: dec
+    });
   }
 
   function catById(id) {
@@ -173,7 +193,9 @@
     faq: "images/skyline.jpg",
     budget: "images/skyline.jpg",
     climate: "images/jomtien.jpg",
-    itinerary: "images/hero.jpg"
+    itinerary: "images/hero.jpg",
+    airport: "images/airport.svg",
+    money: "images/money.svg"
   };
   var PHOTO_RULES = [
     [/larn|tawaen|samae|koh-sak|island/, "images/koh-larn.jpg"],
@@ -282,22 +304,103 @@
     return true;
   }
 
+  function fetchJson(url) {
+    var opts = { cache: "no-store" };
+    if (typeof AbortSignal !== "undefined" && AbortSignal.timeout) opts.signal = AbortSignal.timeout(14000);
+    return fetch(url, opts).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
+  }
+
+  function mergeRates(j) {
+    var table = j && j.rates;
+    if (!table || typeof table !== "object") return false;
+    var codes = ["RUB", "USD", "EUR", "GBP", "CNY"], next = {}, any = false;
+    codes.forEach(function (code) {
+      var v = Number(table[code]);
+      if (Number.isFinite(v) && v > 0) { next[code] = v; any = true; }
+    });
+    if (!any) return false;
+    state.live = state.live || {};
+    state.live.rates = Object.assign({}, state.live.rates || {}, next, {
+      base: "THB",
+      updatedAt: new Date().toISOString()
+    });
+    state.live.updatedAt = new Date().toISOString();
+    localStorage.setItem("pg.live", JSON.stringify(state.live));
+    localStorage.setItem("pg.ratesAt", String(Date.now()));
+    return true;
+  }
+
+  function mergeWeather(j) {
+    var daily = j && j.daily;
+    if (!daily || !Array.isArray(daily.time) || !daily.time.length) return false;
+    var days = [];
+    for (var i = 0; i < daily.time.length; i++) {
+      var date = String(daily.time[i] || "").slice(0, 10);
+      var tmax = Number(daily.temperature_2m_max && daily.temperature_2m_max[i]);
+      var tmin = Number(daily.temperature_2m_min && daily.temperature_2m_min[i]);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !Number.isFinite(tmax) || !Number.isFinite(tmin)) continue;
+      days.push({
+        date: date,
+        code: Number(daily.weather_code && daily.weather_code[i]) || 0,
+        tmax: Math.round(tmax),
+        tmin: Math.round(tmin),
+        rain: Math.max(0, Math.round(Number(daily.precipitation_sum && daily.precipitation_sum[i]) || 0))
+      });
+    }
+    if (!days.length) return false;
+    state.live = state.live || {};
+    state.live.weather = { lat: 12.9236, lon: 100.8825, daily: days };
+    state.live.updatedAt = new Date().toISOString();
+    localStorage.setItem("pg.live", JSON.stringify(state.live));
+    localStorage.setItem("pg.wxAt", String(Date.now()));
+    return true;
+  }
+
+  function directRefresh(force) {
+    var jobs = [];
+    var now = Date.now();
+    var ratesAt = Number(localStorage.getItem("pg.ratesAt") || 0);
+    var wxAt = Number(localStorage.getItem("pg.wxAt") || 0);
+
+    jobs.push(
+      fetchJson("https://open.er-api.com/v6/latest/THB")
+        .then(mergeRates)
+        .catch(function () { return false; })
+    );
+    if (force || now - wxAt > 3 * 3600 * 1000) {
+      jobs.push(
+        fetchJson("https://api.open-meteo.com/v1/forecast?latitude=12.9236&longitude=100.8825" +
+          "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Asia%2FBangkok")
+          .then(mergeWeather)
+          .catch(function () { return false; })
+      );
+    }
+    return Promise.all(jobs);
+  }
+
   function loadLive(manual) {
     if (manual) toast(state.lang === "ru" ? "Обновляю…" : "Refreshing…");
     var url = "data/live.json?ts=" + Date.now();
-    fetch(url, { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) {
-        applyLive(j);
-        localStorage.setItem("pg.liveAt", String(Date.now()));
-        state.liveStatus = "ok";
-        if (manual) toast(state.lang === "ru" ? "Данные обновлены" : "Data updated");
-        render();
-      })
-      .catch(function () {
-        state.liveStatus = "offline";
-        if (manual) toast(state.lang === "ru" ? "Нет связи — показываю сохранённые данные" : "Offline — showing saved data");
-        render();
+    fetchJson(url)
+      .then(function (j) { applyLive(j); return true; })
+      .catch(function () { return false; })
+      .then(function (baseOk) {
+        return directRefresh(manual).then(function (results) {
+          var any = baseOk || results.some(function (x) { return x; });
+          state.liveStatus = any ? "ok" : "offline";
+          localStorage.setItem("pg.liveAt", String(Date.now()));
+          if (manual) {
+            toast(any
+              ? (state.lang === "ru" ? "Курс и погода обновлены" : "Rates and weather updated")
+              : (state.lang === "ru" ? "Нет связи — показываю сохранённые данные" : "Offline — showing saved data"));
+          }
+          var y = window.scrollY || 0;
+          render(true);
+          requestAnimationFrame(function () { window.scrollTo(0, y); });
+        });
       });
   }
 
@@ -436,6 +539,17 @@
     html += '<div><label>RUB</label><div class="rate-out" id="rubOut">' + (1000 * r.RUB).toFixed(0) + " ₽</div></div>";
     html += "</div>";
     html += '<div class="s" style="font-size:12px;color:var(--muted);margin-top:6px" id="usdOut">$' + (1000 * r.USD).toFixed(1) + " · €" + (1000 * r.EUR).toFixed(1) + "</div>";
+    html += "</section>";
+
+    html += '<section class="quickgrid">';
+    [
+      { href: "#/airport", icon: "✈️", cls: "q-air", t: { ru: "Аэропорты", en: "Airports" }, s: { ru: "BKK · DMK · UTP", en: "BKK · DMK · UTP" } },
+      { href: "#/money", icon: "💱", cls: "q-money", t: { ru: "Деньги и обмен", en: "Money & exchange" }, s: { ru: "курс · обменники", en: "rates · booths" } },
+      { href: "#/phrases", icon: "🗣", cls: "q-talk", t: { ru: "Фразы", en: "Phrases" }, s: { ru: d.phrases.length + " с озвучкой", en: d.phrases.length + " with audio" } },
+      { href: "#/transport", icon: "🚐", cls: "q-go", t: { ru: "Транспорт", en: "Getting around" }, s: { ru: "сонгтэу · Grab · паром", en: "songthaew · Grab · ferry" } }
+    ].forEach(function (q) {
+      html += '<a class="qtile ' + q.cls + '" href="' + q.href + '"><span class="qi">' + q.icon + '</span><span class="qt">' + esc(L(q.t)) + '</span><span class="qs">' + esc(L(q.s)) + '</span><span class="qa">›</span></a>';
+    });
     html += "</section>";
 
     var shots = [
@@ -590,12 +704,253 @@
     return html;
   }
 
+  function viewAirport() {
+    var A = window.GUIDE5 && window.GUIDE5.airport;
+    if (!A) return '<div class="empty">' + (state.lang === "ru" ? "Раздел наполняется" : "Coming soon") + "</div>";
+    var hub = A.hubs[state.airHub] || A.hubs.bkk;
+    var html = bannerHtml("airport", "✈️",
+      state.lang === "ru" ? "Аэропорты Бангкока" : "Bangkok airports",
+      state.lang === "ru" ? "BKK · DMK · UTP — как доехать до Паттайи" : "BKK · DMK · UTP — how to reach Pattaya");
+
+    html += '<div class="seg hubtabs">';
+    ["bkk", "dmk", "utp"].forEach(function (id) {
+      var h = A.hubs[id];
+      html += '<button class="segbtn' + (state.airHub === id ? " on" : "") + '" data-airhub="' + id + '"><b>' + h.code + '</b><span>' + esc(L(h.name)) + "</span><i>" + esc(L(h.time)) + "</i></button>";
+    });
+    html += "</div>";
+
+    html += '<section class="airhero" style="--hub:' + hub.color + '">';
+    html += '<div class="airhero-top"><div class="aircode">' + hub.code + '</div><div class="airt"><h2>' + esc(L(hub.name)) + '</h2><div class="airrole">' + esc(L(hub.role)) + "</div></div></div>";
+    html += '<p class="airblurb">' + esc(L(hub.blurb)) + "</p>";
+    html += '<div class="airstats">';
+    html += '<div><b>' + esc(L(hub.distance)) + '</b><span>' + (state.lang === "ru" ? "расстояние" : "distance") + "</span></div>";
+    html += '<div><b>' + esc(L(hub.time)) + '</b><span>' + (state.lang === "ru" ? "в пути" : "travel time") + "</span></div>";
+    html += '<div><b>' + esc(L(hub.terminals)) + '</b><span>' + (state.lang === "ru" ? "терминалы" : "terminals") + "</span></div>";
+    html += "</div></section>";
+
+    html += '<section class="section airmapsection"><div class="section-head"><h2>' + (state.lang === "ru" ? "Схема терминала" : "Terminal map") + '</h2><span class="link" style="color:var(--muted)">' + (state.lang === "ru" ? "упрощённо" : "schematic") + "</span></div>";
+    html += airportMap(state.airHub, hub);
+    html += '<div class="maplegend"><span><i class="lg hot"></i>' + (state.lang === "ru" ? "выход к автобусам" : "bus exit") + "</span><span><i class=\"lg cool\"></i>" + (state.lang === "ru" ? "пассажирские уровни" : "passenger levels") + "</span><span><i class=\"lg dash\"></i>" + (state.lang === "ru" ? "путь в Паттайю" : "route to Pattaya") + "</span></div>";
+    html += "</section>";
+
+    html += '<section class="section"><div class="section-head"><h2>' + (state.lang === "ru" ? "До Паттайи" : "To Pattaya") + '</h2><span class="link" style="color:var(--muted)">' + (state.lang === "ru" ? "цены 2026" : "2026 prices") + "</span></div>";
+    html += '<div class="transfers">';
+    (hub.transfer || []).forEach(function (t) {
+      html += '<article class="tr' + (t.best ? " best" : "") + '">';
+      html += '<span class="tri">' + transferIcon(L(t.mode)) + "</span>";
+      html += '<div class="trmain"><div class="trmode">' + esc(L(t.mode)) + (t.best ? '<span class="besttag">' + (state.lang === "ru" ? "лучший выбор" : "best pick") + "</span>" : "") + "</div>";
+      html += '<div class="trwhere">📍 ' + esc(L(t.where)) + "</div>";
+      html += '<div class="trnote">' + esc(L(t.note)) + "</div>";
+      html += '<div class="trlinks">' + (t.map ? '<a class="minilink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(t.map) + '">🗺 ' + (state.lang === "ru" ? "карта" : "map") + "</a>" : "") + "</div></div>";
+      html += '<div class="trside"><b>' + esc(t.price) + "</b><span>" + esc(t.time) + "</span></div>";
+      html += "</article>";
+    });
+    html += "</div></section>";
+
+    html += '<section class="section"><div class="section-head"><h2>' + (state.lang === "ru" ? "Пошагово" : "Step by step") + "</h2></div>";
+    html += '<ol class="steps">';
+    (hub.steps || []).forEach(function (s, i) {
+      html += '<li><span class="sn">' + (i + 1) + "</span><div>" + esc(L(s)) + "</div></li>";
+    });
+    html += "</ol></section>";
+
+    html += '<section class="card crosscard"><div class="ccicon">🔁</div><div><h3>' + esc(L(A.cross.title)) + '</h3><p class="desc">' + esc(L(A.cross.text)) + "</p></div></section>";
+    html += '<section class="card latecard"><div class="ccicon">🌙</div><div><h3>' + esc(L(A.late.title)) + '</h3><p class="desc">' + esc(L(A.late.text)) + "</p></div></section>";
+
+    html += '<section class="section"><div class="section-head"><h2>' + (state.lang === "ru" ? "Не потеряться" : "Don't get caught out") + "</h2></div><div class=\"rows\">";
+    (A.tips || []).forEach(function (t) {
+      html += '<div class="row"><span class="ico">💡</span><div class="grow">' + esc(L(t)) + "</div></div>";
+    });
+    html += "</div></section>";
+    html += '<p class="notice" style="margin-top:12px">' + (state.lang === "ru"
+      ? "Цены и часы работы проверены в декабре 2026 по данным аэропортов и перевозчиков. Расписания меняются — сверяйте на стойке."
+      : "Prices and hours checked in December 2026 against airport and operator data. Schedules change — confirm at the counter.") + "</p>";
+    return html;
+  }
+
+  function transferIcon(name) {
+    if (/grab|bolt|indrive|приложен/i.test(name)) return "📱";
+    if (/taxi|такси/i.test(name)) return "🚕";
+    if (/bus|автобус|999|bell|rrc|mochit|мо чит/i.test(name)) return "🚌";
+    if (/minivan|минивэн|трансфер|transfer|private|частн/i.test(name)) return "🚐";
+    return "🚏";
+  }
+
+  function airportMap(id, hub) {
+    var ru = state.lang === "ru";
+    if (id === "bkk") {
+      var lv = [
+        { y: 10, n: "4", icon: "🛫", name: ru ? "ВЫЛЕТ" : "DEPARTURES", note: ru ? "Регистрация · безопасность · бизнес-залы" : "Check-in · security · lounges" },
+        { y: 68, n: "3", icon: "🛍", name: ru ? "МАГАЗИНЫ" : "SHOPS", note: ru ? "Кафе · магазины · место встречи" : "Cafés · shops · meeting point" },
+        { y: 126, n: "2", icon: "🛄", name: ru ? "ПРИЛЁТ" : "ARRIVALS", note: ru ? "Паспортный контроль · багаж · выход" : "Immigration · baggage · exit" },
+        { y: 184, n: "1", icon: "🚌", name: ru ? "ТРАНСПОРТ · GATE 8" : "TRANSPORT · GATE 8", note: ru ? "Автобусы в Паттайю · такси · лимузины" : "Pattaya buses · taxis · limousines", hot: true },
+        { y: 242, n: "B", icon: "🚆", name: "AIRPORT RAIL LINK", note: ru ? "Поезд до Phaya Thai · 45 THB · 30 мин" : "Train to Phaya Thai · 45 THB · 30 min" }
+      ];
+      var s = '<svg class="airmap" viewBox="0 0 360 330" role="img" aria-label="' + esc(ru ? "Схема уровней Суварнабхуми" : "Suvarnabhumi levels diagram") + '">';
+      s += '<defs><linearGradient id="hotG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb703"/><stop offset="1" stop-color="#ff6b4a"/></linearGradient></defs>';
+      lv.forEach(function (l) {
+        s += '<g class="mlv' + (l.hot ? " hot" : "") + '">';
+        s += '<rect x="12" y="' + l.y + '" width="336" height="48" rx="13" class="' + (l.hot ? "mrect hot" : "mrect") + '"/>';
+        s += '<rect x="12" y="' + l.y + '" width="44" height="48" rx="13" class="mnum"/>';
+        s += '<text x="34" y="' + (l.y + 30) + '" class="mnumtxt" text-anchor="middle">' + l.n + "</text>";
+        s += '<text x="68" y="' + (l.y + 20) + '" class="mlabel">' + l.name + "</text>";
+        s += '<text x="68" y="' + (l.y + 36) + '" class="mnote">' + esc(l.note) + "</text>";
+        s += '<text x="336" y="' + (l.y + 31) + '" class="micon" text-anchor="end">' + l.icon + "</text>";
+        s += "</g>";
+      });
+      s += '<rect x="12" y="300" width="336" height="24" rx="12" class="mroutebox"/>';
+      s += '<path d="M26 312 H334" class="mroute"/>';
+      s += '<text x="24" y="316" class="mroutetxt">🚌 GATE 8 → PATTAYA · 135–158 ฿ · ~2 ' + (ru ? "ч" : "h") + "</text>";
+      s += "</svg>";
+      return s;
+    }
+    if (id === "dmk") {
+      var t1 = ru ? "МЕЖДУНАРОДНЫЙ" : "INTERNATIONAL";
+      var t2 = ru ? "ВНУТРЕННИЙ" : "DOMESTIC";
+      var s2 = '<svg class="airmap" viewBox="0 0 360 330" role="img" aria-label="' + esc(ru ? "Схема Дон Мыанг" : "Don Mueang diagram") + '">';
+      s2 += '<defs><linearGradient id="hotG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb703"/><stop offset="1" stop-color="#ff6b4a"/></linearGradient></defs>';
+      s2 += '<rect x="12" y="10" width="160" height="66" rx="14" class="mrect"/>';
+      s2 += '<text x="26" y="36" class="mlabel">TERMINAL 1</text><text x="26" y="52" class="mnote">' + t1 + '</text><text x="26" y="66" class="mnote2">Gate 1 · Pattaya counter</text>';
+      s2 += '<rect x="188" y="10" width="160" height="66" rx="14" class="mrect"/>';
+      s2 += '<text x="202" y="36" class="mlabel">TERMINAL 2</text><text x="202" y="52" class="mnote">' + t2 + '</text><text x="202" y="66" class="mnote2">Gate 11 · Pattaya counter</text>';
+      s2 += '<path d="M172 43 H188" class="mwalk"/><text x="180" y="30" class="mwalktxt" text-anchor="middle">↔</text>';
+      s2 += '<rect x="12" y="94" width="336" height="74" rx="14" class="mrect hot"/>';
+      s2 += '<text x="26" y="120" class="mlabel">FLOOR 1 · ARRIVALS</text>';
+      s2 += '<text x="26" y="138" class="mnote">' + (ru ? "Прилёт · такси · автобусы A1–A4 · 999" : "Arrivals · taxi · A1–A4 buses · 999") + '</text>';
+      s2 += '<text x="26" y="154" class="mnote2">' + (ru ? "Стойка Transport Co. 06:30–17:30" : "Transport Co. counter 06:30–17:30") + '</text>';
+      s2 += '<rect x="12" y="182" width="160" height="44" rx="12" class="mchip"/><text x="92" y="209" class="mchiptxt" text-anchor="middle">🚕 TAXI</text>';
+      s2 += '<rect x="188" y="182" width="160" height="44" rx="12" class="mchip"/><text x="268" y="209" class="mchiptxt" text-anchor="middle">🚌 999 → PATTAYA</text>';
+      s2 += '<rect x="12" y="240" width="160" height="44" rx="12" class="mchip"/><text x="92" y="267" class="mchiptxt" text-anchor="middle">🚈 SRT RED LINE</text>';
+      s2 += '<rect x="188" y="240" width="160" height="44" rx="12" class="mchip gold"/><text x="268" y="267" class="mchiptxt" text-anchor="middle">164 ฿ · 3–3,5 ' + (ru ? "ч" : "h") + "</text>";
+      s2 += '<rect x="12" y="300" width="336" height="24" rx="12" class="mroutebox"/>';
+      s2 += '<path d="M26 312 H334" class="mroute"/>';
+      s2 += '<text x="24" y="316" class="mroutetxt">🚌 SUKHUMVIT → PATTAYA · ' + (ru ? "до 17:30" : "last 17:30") + "</text>";
+      s2 += "</svg>";
+      return s2;
+    }
+    var s3 = '<svg class="airmap" viewBox="0 0 360 240" role="img" aria-label="' + esc(ru ? "Схема У-Тапао" : "U-Tapao diagram") + '">';
+    s3 += '<defs><linearGradient id="hotG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb703"/><stop offset="1" stop-color="#ff6b4a"/></linearGradient></defs>';
+    s3 += '<rect x="12" y="12" width="336" height="76" rx="14" class="mrect hot"/>';
+    s3 += '<text x="26" y="40" class="mlabel">U-TAPAO · UTP</text>';
+    s3 += '<text x="26" y="58" class="mnote">' + (ru ? "Один терминал · прилёт и вылет" : "One terminal · arrivals and departures") + '</text>';
+    s3 += '<text x="26" y="74" class="mnote2">' + (ru ? "Багаж и касса рядом с выходом" : "Baggage and ticket desk by the exit") + '</text>';
+    s3 += '<rect x="12" y="104" width="160" height="54" rx="13" class="mchip"/><text x="92" y="128" class="mchiptxt" text-anchor="middle">🚐 MINIVAN 250 ฿</text><text x="92" y="145" class="mchiptxt2" text-anchor="middle">' + (ru ? "по заполнению" : "when full") + '</text>';
+    s3 += '<rect x="188" y="104" width="160" height="54" rx="13" class="mchip"/><text x="268" y="128" class="mchiptxt" text-anchor="middle">🚕 TAXI 800–1 000 ฿</text><text x="268" y="145" class="mchiptxt2" text-anchor="middle">40–50 ' + (ru ? "мин" : "min") + '</text>';
+    s3 += '<rect x="12" y="176" width="336" height="48" rx="14" class="mroutebox"/>';
+    s3 += '<path d="M26 200 H334" class="mroute"/>';
+    s3 += '<text x="24" y="205" class="mroutetxt">🚐 40–50 ' + (ru ? "МИНУТ ДО ПАТТАЙИ" : "MINUTES TO PATTAYA") + "</text>";
+    s3 += "</svg>";
+    return s3;
+  }
+
+  function viewMoney() {
+    var M = window.GUIDE5 && window.GUIDE5.money;
+    if (!M) return '<div class="empty">' + (state.lang === "ru" ? "Раздел наполняется" : "Coming soon") + "</div>";
+    var ru = state.lang === "ru";
+    var usd = thbPer("USD"), eur = thbPer("EUR"), rub = thbPer("RUB"), gbp = thbPer("GBP"), cny = thbPer("CNY");
+    var upd = (state.live && state.live.rates && state.live.rates.updatedAt) || (state.live && state.live.updatedAt) || "";
+    var html = bannerHtml("money", "💱",
+      ru ? "Деньги и обмен" : "Money & exchange",
+      ru ? "живой курс · обменники · банкоматы" : "live rates · booths · ATMs");
+
+    var ticks = [
+      "$1 = " + fmtNum(usd, 2) + " ฿",
+      "€1 = " + fmtNum(eur, 2) + " ฿",
+      "₽1 = " + fmtNum(rub, 3) + " ฿",
+      "£1 = " + fmtNum(gbp, 2) + " ฿",
+      "¥1 = " + fmtNum(cny, 2) + " ฿"
+    ];
+    var tickHtml = ticks.map(function (t) { return '<span class="tick"><i></i>' + t + "</span>"; }).join("");
+    html += '<div class="ticker"><div class="tk-run">' + tickHtml + "</div><div class=\"tk-run\">" + tickHtml + "</div></div>";
+
+    html += '<section class="moneyhero">';
+    html += '<div class="mh-top"><span class="mh-live"><i></i> live</span><span class="mh-upd">' + esc(upd ? fmtIso(upd) : (ru ? "встроенный курс" : "bundled rate")) + "</span></div>";
+    html += '<div class="mh-rate"><span class="mh-cur">$1</span><span class="mh-eq">=</span><b data-count="' + usd.toFixed(2) + '" data-dec="2">' + fmtNum(usd, 2) + '</b><span class="mh-unit">฿</span></div>';
+    html += '<div class="mh-sub">1 000 ฿ = <b>$' + fmtNum(1000 / usd, 1) + "</b> · <b>€" + fmtNum(1000 / eur, 1) + "</b> · <b>₽" + fmtNum(1000 * (1 / rub), 0) + "</b></div>";
+    html += '<div class="mh-note">' + (ru ? "Биржевой курс, обновляется автоматически" : "Mid-market rate, updates automatically") + "</div>";
+    html += "</section>";
+
+    html += '<div class="rate3">';
+    [
+      { k: "USD", v: usd, dec: 2, sub: ru ? "100$ = " + fmtNum(usd * 100, 0) + " ฿" : "$100 = " + fmtNum(usd * 100, 0) + " ฿" },
+      { k: "EUR", v: eur, dec: 2, sub: ru ? "100€ = " + fmtNum(eur * 100, 0) + " ฿" : "€100 = " + fmtNum(eur * 100, 0) + " ฿" },
+      { k: "RUB", v: rub, dec: 3, sub: ru ? "100₽ = " + fmtNum(rub * 100, 1) + " ฿" : "₽100 = " + fmtNum(rub * 100, 1) + " ฿" }
+    ].forEach(function (x) {
+      html += '<div class="rc"><div class="rk">' + x.k + '</div><div class="rnum"><b data-count="' + x.v.toFixed(x.dec) + '" data-dec="' + x.dec + '">' + fmtNum(x.v, x.dec) + '</b> ฿</div><div class="rs">' + esc(x.sub) + "</div></div>";
+    });
+    html += "</div>";
+
+    html += '<section class="section"><div class="section-head"><h2>' + (ru ? "1 000 $ → баты" : "$1,000 → baht") + '</h2><span class="link" style="color:var(--muted)">' + (ru ? "чем ниже, тем хуже" : "lower is worse") + "</span></div>";
+    html += '<div class="card moneycmp"><div class="cmpbase">' + (ru ? "Биржевой курс: " : "Mid-market: ") + '<b>' + fmtNum(usd * 1000, 0) + " ฿</b></div>";
+    html += '<div class="bars">';
+    (M.channels || []).forEach(function (ch) {
+      var spread = ch.id === "mid" ? 0 : (ch.spread || 0);
+      var got = usd * 1000 * (1 - spread);
+      var pct = got / (usd * 1000) * 100;
+      var loss = usd * 1000 - got;
+      html += '<div class="barrow ' + (ch.tone || "") + '">';
+      html += '<div class="bhead"><span>' + esc(L(ch.label)) + '</span><b>' + fmtNum(got, 0) + " ฿</b></div>";
+      html += '<div class="btrack"><i style="--w:' + pct.toFixed(2) + '%"></i></div>';
+      html += '<div class="bfoot"><span>' + esc(L(ch.note)) + '</span><span class="bloss">' + (loss > 1 ? "−" + fmtNum(loss, 0) + " ฿" : "—") + "</span></div>";
+      html += "</div>";
+    });
+    html += "</div>";
+    html += '<p class="cmpnote">' + (ru
+      ? "Спреды ориентировочные: лучшие обменники теряют 0,3–0,5% на долларе и евро, банки — 2–4%, аэропорт — 6–8%. Для рублей спред шире."
+      : "Spreads are indicative: the best booths lose 0.3–0.5% on dollars and euros, banks 2–4%, the airport 6–8%. Rouble spreads are wider.") + "</p>";
+    html += "</div></section>";
+
+    html += '<section class="section"><div class="section-head"><h2>' + (ru ? "Где менять" : "Where to change") + '</h2><span class="link" style="color:var(--muted)">' + (ru ? "проверено 14.12.2026" : "checked 14 Dec 2026") + "</span></div>";
+    html += '<div class="booths">';
+    (M.places || []).forEach(function (p) {
+      html += '<article class="booth">';
+      html += '<div class="bhead2"><h3>' + esc(L(p.name)) + '</h3><span class="bbadge">' + esc(L(p.badge)) + "</span></div>";
+      html += '<div class="barea">📍 ' + esc(L(p.area)) + "</div>";
+      html += '<div class="bhours">🕘 ' + esc(L(p.hours)) + "</div>";
+      html += '<p class="bnote">' + esc(L(p.note)) + "</p>";
+      if (p.map) html += '<a class="minilink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.map) + '">🗺 ' + (ru ? "открыть карту" : "open map") + "</a>";
+      html += "</article>";
+    });
+    html += "</div></section>";
+
+    html += '<section class="card"><h3 style="font-size:16px">' + (ru ? "Купюры решают больше, чем обменник" : "Notes matter more than the booth") + "</h3>";
+    html += '<div class="denoms">';
+    (M.denomination || []).forEach(function (d) {
+      html += '<div class="denom' + (d.good ? " good" : "") + '"><b>' + esc(d.note) + '</b><span>' + esc(L(d.value)) + "</span></div>";
+    });
+    html += "</div>";
+    html += '<p class="notice" style="margin-top:8px">' + (ru
+      ? "Данные октября 2026: $100 и $50 давали лучший курс, $20–$5 — примерно на 1,5% меньше, $1–$2 — на 3%. Евро почти без разницы, рубли выгоднее в T.T. Jomtien и SuperRich."
+      : "October 2026 data: $100 and $50 got the best rate, $20–$5 about 1.5% less, $1–$2 3% less. Euros were almost flat; roubles were best at T.T. Jomtien and SuperRich.") + "</p></section>";
+
+    html += '<section class="card atmcard"><div class="atmbig">220 ฿</div><div><h3 style="font-size:16px">' + (ru ? "Банкомат и карты" : "ATMs & cards") + "</h3>";
+    html += '<p class="desc">' + (ru
+      ? "Сбор за снятие фиксированный — снимайте максимум за раз (20 000–30 000 THB). На экране выбирайте списание в THB и отказывайтесь от конвертации в рубли. В ТЦ и отелях карты принимают, на рынках и в сонгтэу — нет."
+      : "The withdrawal fee is fixed — take the maximum at once (20,000–30,000 THB). Choose to be charged in THB and decline conversion into your currency. Malls and hotels take cards; markets and songthaews do not.") + "</p></div></section>";
+
+    html += '<section class="section"><div class="section-head"><h2>' + (ru ? "Правила, которые экономят" : "Rules that save money") + "</h2></div><div class=\"rows\">";
+    (M.rules || []).forEach(function (r) {
+      html += '<div class="row"><span class="ico">✓</span><div class="grow">' + esc(L(r)) + "</div></div>";
+    });
+    html += "</div></section>";
+
+    html += '<p class="notice" style="margin-top:12px">' + (ru
+      ? "Курс на экране — mid-market от open.er-api.com, он обновляется при открытии приложения. Курс в конкретном обменнике всегда отличается: смотрите колонку BUY на табло."
+      : "The on-screen rate is mid-market from open.er-api.com and refreshes when the app opens. A booth's rate always differs: read the BUY column on its board.") + "</p>";
+    return html;
+  }
+
   function viewTransport() {
     var d = D();
     var html = bannerHtml("transport", "🚐",
       state.lang === "ru" ? "Транспорт" : "Getting around",
       state.lang === "ru" ? "сонгтеу, байк, Grab, паромы" : "songthaew, bike, Grab, ferries");
     if (!d.transport.length) return html + '<div class="empty">' + (state.lang === "ru" ? "Раздел наполняется" : "Coming soon") + "</div>";
+
+    html += '<section class="quickgrid two">';
+    html += '<a class="qtile q-air" href="#/airport"><span class="qi">✈️</span><span class="qt">' + (state.lang === "ru" ? "Аэропорты Бангкока" : "Bangkok airports") + '</span><span class="qs">BKK · DMK · UTP</span><span class="qa">›</span></a>';
+    html += '<a class="qtile q-money" href="#/money"><span class="qi">💱</span><span class="qt">' + (state.lang === "ru" ? "Обмен валют" : "Currency exchange") + '</span><span class="qs">' + (state.lang === "ru" ? "курс и обменники" : "rates & booths") + '</span><span class="qa">›</span></a>';
+    html += "</section>";
 
     html += '<section class="card" style="margin-top:12px"><h3 style="font-size:16px">' + (state.lang === "ru" ? "Цены: проезд и билеты" : "Fares & tickets") + "</h3>";
     html += '<div class="priceboard" style="margin-top:8px">';
@@ -618,7 +973,7 @@
     html += '<div style="font-size:12.5px;color:var(--muted);margin-top:2px">' + (live && live.updatedAt ? (state.lang === "ru" ? "Обновлено: " : "Updated: ") + fmtIso(live.updatedAt) : (state.lang === "ru" ? "Встроенные данные" : "Bundled data")) + "</div></div>";
     html += '<span class="pill"><span class="dot ' + (state.liveStatus === "offline" ? "off" : "") + '"></span>' + (state.liveStatus === "offline" ? "offline" : "live") + "</span>";
     html += "</div>";
-    html += '<div class="actions"><button class="btn" id="refreshBtn">⟳ ' + (state.lang === "ru" ? "Обновить цены и события" : "Refresh prices & events") + "</button>";
+    html += '<div class="actions"><button class="btn" id="refreshBtn">⟳ ' + (state.lang === "ru" ? "Обновить курс и погоду" : "Refresh rates & weather") + "</button>";
     html += '<button class="btn ghost" id="hardReload">' + (state.lang === "ru" ? "Обновить приложение" : "Update app") + "</button></div>";
     html += '<p class="notice" style="margin-top:8px">' + (state.lang === "ru"
       ? "Курс валют и погода подтягиваются автоматически. Цены и события — из data/live.json, обновляются ежедневно."
@@ -627,14 +982,16 @@
 
     html += '<section class="section"><div class="rows">';
     html += moreRow("#/saved", "⭐", state.lang === "ru" ? "Избранное" : "Saved", state.fav.length ? String(state.fav.length) : "");
+    html += moreRow("#/airport", "✈️", state.lang === "ru" ? "Аэропорты Бангкока" : "Bangkok airports", "BKK · DMK · UTP");
+    html += moreRow("#/money", "💱", state.lang === "ru" ? "Деньги и обмен" : "Money & exchange", state.lang === "ru" ? "курс · обменники · банкоматы" : "rates · booths · ATMs");
     html += moreRow("#/info", "ℹ️", state.lang === "ru" ? "Полезная информация" : "Practical info", state.lang === "ru" ? "виза, деньги, связь" : "visa, money, SIM");
-    html += moreRow("#/phrases", "🗣", state.lang === "ru" ? "Фразы" : "Phrases", "สวัสดี");
+    html += moreRow("#/phrases", "🗣", state.lang === "ru" ? "Фразы" : "Phrases", (D().phrases.length) + " · สวัสดี");
     html += moreRow("#/budget", "💰", state.lang === "ru" ? "Бюджет" : "Budget", "THB");
     html += moreRow("#/prices", "💵", state.lang === "ru" ? "Актуальные цены" : "Current prices", state.lang === "ru" ? "обновляются" : "auto-updated");
     html += moreRow("#/climate", "🌤", state.lang === "ru" ? "Климат по месяцам" : "Climate by month", state.lang === "ru" ? "когда ехать" : "when to go");
-    html += moreRow("#/faq", "❓", state.lang === "ru" ? "Вопросы и ответы" : "FAQ", state.lang === "ru" ? "14 ответов" : "14 answers");
+    html += moreRow("#/faq", "❓", state.lang === "ru" ? "Вопросы и ответы" : "FAQ", ((window.GUIDE3 && window.GUIDE3.faq) || []).length + (state.lang === "ru" ? " ответов" : " answers"));
     html += moreRow("#/itinerary", "📅", state.lang === "ru" ? "Маршруты" : "Itineraries", "3 / 7");
-    html += moreRow("#/about", "⚙️", state.lang === "ru" ? "О приложении" : "About", "v1.0");
+    html += moreRow("#/about", "⚙️", state.lang === "ru" ? "О приложении" : "About", "v1.5");
     html += "</div></section>";
 
     html += '<section class="section"><div class="section-head"><h2>' + (state.lang === "ru" ? "Экстренные номера" : "Emergency") + "</h2></div><div class=\"rows\">";
@@ -694,8 +1051,12 @@
     return html;
   }
 
-  function viewPrices() {    var d = D();
-    var html = '<section class="card">';
+  function viewPrices() {
+    var d = D();
+    var html = bannerHtml("budget", "💵",
+      state.lang === "ru" ? "Цены в Паттайе" : "Prices in Pattaya",
+      state.lang === "ru" ? "транспорт · еда · билеты · сезон" : "transport · food · tickets · season");
+    html += '<section class="card">';
     html += "<h3 style='font-size:16px'>" + (state.lang === "ru" ? "Цены в Паттайе" : "Prices in Pattaya") + "</h3>";
     html += '<p class="desc" style="font-size:13px">' + (state.lang === "ru"
       ? "Ориентиры 2026–2027. Обновляются из data/live.json; в высокий сезон (ноябрь–февраль) отели и туры дороже на 20–40%, в дождливый — скидки 30–50%."
@@ -724,25 +1085,284 @@
   function viewPhrases() {
     var d = D();
     if (!d.phrases.length) return '<div class="empty">' + (state.lang === "ru" ? "Раздел наполняется" : "Coming soon") + "</div>";
-    var html = '<div class="rows">';
-    d.phrases.forEach(function (p) {
-      var label = state.lang === "ru" ? p.ru : p.en;
-      html += '<div class="phrase"><div><div class="ru">' + esc(label) + '</div><div class="pr">' + esc(p.pron || "") + "</div></div>";
-      html += '<div style="text-align:right"><div class="th">' + esc(p.thai || "") + "</div>" + (p.thai ? '<button class="speak" data-say="' + esc(p.thai) + '" aria-label="speak">🔊</button>' : "") + "</div></div>";
+    var groups = d.phraseGroups || [];
+    var byId = {};
+    groups.forEach(function (g) { byId[g.id] = g; });
+    var total = d.phrases.length;
+    var html = "";
+
+    html += '<section class="phrase-intro">';
+    html += "<div><h2>" + (state.lang === "ru" ? "Тайский на каждый день" : "Everyday Thai") + "</h2>";
+    html += '<p>' + (total + " " + (state.lang === "ru" ? "фраз в 8 темах" : "phrases in 8 topics") + " · " + (state.lang === "ru" ? "нажмите 🔊, чтобы услышать" : "tap 🔊 to hear it")) + "</p></div>";
+    html += '<span class="phrase-badge">🗣 ' + total + "</span>";
+    html += "</section>";
+
+    html += voiceBoxHtml() + voiceHelpHtml();
+
+    html += '<div class="chips phrasecats">';
+    html += '<button class="chip' + (state.phraseCat === "all" ? " on" : "") + '" data-phrase-cat="all">✨ ' + (state.lang === "ru" ? "Все" : "All") + "</button>";
+    groups.forEach(function (g) {
+      var n = d.phrases.filter(function (p) { return p.cat === g.id; }).length;
+      if (!n) return;
+      html += '<button class="chip' + (state.phraseCat === g.id ? " on" : "") + '" data-phrase-cat="' + g.id + '">' + g.icon + " " + esc(L(g.name)) + ' <span class="cn">' + n + "</span></button>";
     });
     html += "</div>";
-    html += '<p class="notice" style="margin-top:12px">' + (state.lang === "ru" ? "Кнопка 🔊 озвучивает тайскую фразу голосом iOS." : "The 🔊 button speaks the Thai phrase using iOS voice.") + "</p>";
+
+    var show = groups.filter(function (g) { return state.phraseCat === "all" || state.phraseCat === g.id; });
+    if (!show.length) show = groups;
+    html += '<div class="phrasewrap">';
+    show.forEach(function (g) {
+      var list = d.phrases.filter(function (p) { return (p.cat || "") === g.id; });
+      if (!list.length) return;
+      html += '<section class="pgroup" data-pgroup="' + g.id + '">';
+      html += '<div class="pgroup-head"><span class="pgi">' + g.icon + "</span><h3>" + esc(L(g.name)) + '</h3><span class="pgc">' + list.length + "</span></div>";
+      list.forEach(function (p) {
+        var label = state.lang === "ru" ? p.ru : p.en;
+        html += '<div class="phrase"><div class="p-main"><div class="ru">' + esc(label) + '</div><div class="pr">' + esc(p.pron || "") + "</div></div>";
+        html += '<div class="p-th"><div class="th">' + esc(p.thai || "") + "</div>" + (p.thai ? '<button class="speak" data-say="' + esc(p.thai) + '" aria-label="' + esc(state.lang === "ru" ? "Озвучить" : "Play") + '" title="' + esc(state.lang === "ru" ? "Озвучить" : "Play") + '">🔊</button>' : "") + "</div></div>";
+      });
+      html += "</section>";
+    });
+    html += "</div>";
+
+    html += '<p class="notice" style="margin-top:12px">' + (state.lang === "ru"
+      ? "Транскрипция — русскими буквами, без тонов. Тайцы поймут и так, но вежливее добавить «кхрап» (мужчина) или «кха» (женщина) в конце."
+      : "The transcription is phonetic and ignores tones. Thais will still understand, but it is politer to add «khrap» (male) or «kha» (female) at the end.") + "</p>";
     return html;
   }
+
+  function voiceBoxInner() {
+    var st = voiceStatus();
+    return '<span class="vdot ' + st.cls + '"></span>' +
+      '<div class="vgrow"><b>' + (state.lang === "ru" ? "Озвучка" : "Audio") + '</b><div class="vs">' + esc(st.text) + "</div></div>" +
+      '<button class="btn ghost" data-say="สวัสดี">▶ ' + (state.lang === "ru" ? "Тест" : "Test") + "</button>";
+  }
+
+  function voiceBoxHtml() {
+    return '<section class="voicebox" id="voiceBox">' + voiceBoxInner() + "</section>";
+  }
+
+  function voiceHelpHtml() {
+    return '<details class="voicehelp"><summary>' + (state.lang === "ru" ? "Если не слышно" : "If you hear nothing") + "</summary>" +
+      '<div class="vh-body">' +
+      (state.lang === "ru"
+        ? "<p><b>Все 110 фраз озвучены заранее</b> и работают без интернета. Если звука нет — проверьте громкость и беззвучный режим.</p><p><b>iPhone:</b> если кнопка молчит, переключите боковой рычажок «Звук» и проверьте громкость. Голос Thai нужен только для новых фраз без записи: Настройки → Универсальный доступ → Озвучивание → Голоса → Тайский.</p><p><b>Windows:</b> Параметры → Время и язык → Речь → Добавить голоса → Thai.</p><p><b>Android:</b> Настройки → Система → Языки → Синтез речи → Google → Установить голосовые данные → ไทย.</p><p>Для фраз без готовой записи приложение использует системный голос, а если его нет — онлайн-озвучку Google.</p>"
+        : "<p><b>All 110 phrases are recorded in advance</b> and work without internet. If you hear nothing, check the volume and silent mode.</p><p><b>iPhone:</b> if the button is silent, flip the side mute switch and check the volume. A Thai voice is only needed for new phrases without a recording: Settings → Accessibility → Spoken Content → Voices → Thai.</p><p><b>Windows:</b> Settings → Time & Language → Speech → Add voices → Thai.</p><p><b>Android:</b> Settings → System → Languages → Text-to-speech → Google → Install voice data → ไทย.</p><p>For phrases without a recording the app uses the system voice, then Google online speech as a last resort.</p>") +
+      "</div></details>";
+  }
+
+  /* ---------- speech ---------- */
+  function soundId(text) {
+    var h = 5381;
+    for (var i = 0; i < text.length; i++) h = ((h << 5) + h + text.charCodeAt(i)) >>> 0;
+    return "th-" + h.toString(36);
+  }
+
+  var Voice = (function () {
+    var synth = window.speechSynthesis || null;
+    var voices = [], thai = null, currentBtn = null, audio = null, timer = 0, failed = false;
+
+    function pickThai(list) {
+      var byLang = null, byName = null;
+      for (var i = 0; i < list.length; i++) {
+        var v = list[i];
+        if (!byLang && /^th([-_]|$)/i.test(v.lang || "")) byLang = v;
+        if (!byName && /thai|ไทย/i.test(v.name || "")) byName = v;
+      }
+      return byLang || byName;
+    }
+
+    function load() {
+      if (!synth) return;
+      try { voices = synth.getVoices() || []; } catch (e) { voices = []; }
+      thai = pickThai(voices);
+      refreshBox();
+    }
+
+    function status() {
+      if (typeof Audio === "undefined") {
+        return { cls: "err", text: state.lang === "ru"
+          ? "Браузер не поддерживает аудио — читайте транскрипцию."
+          : "This browser cannot play audio — use the transcription." };
+      }
+      return { cls: "ok", text: state.lang === "ru"
+        ? "Встроенная озвучка · работает офлайн"
+        : "Bundled audio · works offline" };
+    }
+
+    function refreshBox() {
+      var box = document.getElementById("voiceBox");
+      if (box && state.route.name === "phrases") box.innerHTML = voiceBoxInner();
+    }
+
+    function stopAudio() {
+      if (!audio) return;
+      try { audio.pause(); } catch (e) {}
+      audio = null;
+    }
+
+    function clearTimer() {
+      if (timer) { clearTimeout(timer); timer = 0; }
+    }
+
+    function finish() {
+      clearTimer();
+      if (currentBtn) currentBtn.classList.remove("speaking");
+      currentBtn = null;
+      audio = null;
+    }
+
+    function fail() {
+      if (failed) return;
+      failed = true;
+      finish();
+      toast(
+        state.lang === "ru" ? "Не удалось озвучить. Проверьте громкость и голос Thai." : "Could not play audio. Check volume and the Thai voice.",
+        state.lang === "ru" ? "Помощь" : "Help",
+        function () {
+          var d = document.querySelector(".voicehelp");
+          if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "center" }); }
+        }
+      );
+    }
+
+    function online(text) {
+      if (!navigator.onLine) { fail(); return; }
+      stopAudio();
+      var q = encodeURIComponent(text);
+      var urls = [
+        "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=th&total=1&idx=0&textlen=" + text.length + "&q=" + q,
+        "https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=th&total=1&idx=0&textlen=" + text.length + "&q=" + q
+      ];
+      var idx = 0;
+      function play() {
+        stopAudio();
+        audio = new Audio(urls[idx]);
+        audio.preload = "auto";
+        audio.onended = finish;
+        audio.onerror = function () {
+          if (idx < urls.length - 1) { idx += 1; play(); } else fail();
+        };
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () { if (idx < urls.length - 1) { idx += 1; play(); } else fail(); });
+      }
+      play();
+    }
+
+    function speakSystem(text) {
+      var started = false;
+      failed = false;
+      if (!synth) { online(text); return; }
+      if (!thai && voices.length) { online(text); return; }
+
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = "th-TH";
+      u.rate = 0.82;
+      u.pitch = 1;
+      u.volume = 1;
+      if (thai) u.voice = thai;
+
+      u.onstart = function () {
+        started = true;
+        clearTimer();
+        stopAudio();
+      };
+      u.onend = finish;
+      u.onerror = function () {
+        if (!started) online(text); else finish();
+      };
+
+      try { synth.speak(u); } catch (e) { online(text); return; }
+      if (synth.paused) { try { synth.resume(); } catch (e) {} }
+
+      // iOS can take a while to start or fill its voice list on the first tap
+      timer = setTimeout(function () {
+        if (!started) online(text);
+      }, thai ? 2600 : 1800);
+    }
+
+    function playLocal(text) {
+      stopAudio();
+      var fb = false;
+      function fallback() {
+        if (fb) return;
+        fb = true;
+        audio = null;
+        speakSystem(text);
+      }
+      audio = new Audio("audio/" + soundId(text) + ".mp3");
+      audio.preload = "auto";
+      audio.onended = finish;
+      audio.onerror = fallback;
+      var p = audio.play();
+      if (p && p.catch) p.catch(fallback);
+      if (synth && synth.paused) { try { synth.resume(); } catch (e) {} }
+    }
+
+    function speak(text, btn) {
+      if (!text) return;
+      failed = false;
+      clearTimer();
+      stopAudio();
+      if (synth && (synth.speaking || synth.pending)) { try { synth.cancel(); } catch (e) {} }
+      if (currentBtn) currentBtn.classList.remove("speaking");
+      currentBtn = btn || null;
+      if (btn) btn.classList.add("speaking");
+      if (typeof Audio !== "undefined") playLocal(text);
+      else speakSystem(text);
+    }
+
+    function stop() {
+      clearTimer();
+      stopAudio();
+      if (synth) { try { synth.cancel(); } catch (e) {} }
+      if (currentBtn) currentBtn.classList.remove("speaking");
+      currentBtn = null;
+    }
+
+    function init() {
+      if (!synth) { refreshBox(); return; }
+      load();
+      if (synth.addEventListener) synth.addEventListener("voiceschanged", load);
+      else synth.onvoiceschanged = load;
+    }
+
+    return { init: init, speak: speak, stop: stop, status: status, refresh: load };
+  })();
+
+  function voiceStatus() { return Voice.status(); }
+  function stopSpeech() { try { Voice.stop(); } catch (e) {} }
 
   function viewBudget() {
     var d = D();
     if (!d.budget.length) return '<div class="empty">' + (state.lang === "ru" ? "Раздел наполняется" : "Coming soon") + "</div>";
-    var html = '<div class="budgets">';
-    d.budget.forEach(function (b) {
-      html += '<div class="budget"><h4>' + esc(L(b.name)) + '</h4><div class="p">' + esc(L(b.perDay)) + '</div><div class="i">' + esc(L(b.includes)) + "</div></div>";
+    var icons = ["🎒", "🏨", "✨"];
+    function weekTotal(s) {
+      var nums = (String(s).match(/\d[\d\s,]*/g) || [])
+        .map(function (x) { return Number(x.replace(/[^\d]/g, "")); })
+        .filter(function (n) { return n > 0; });
+      if (nums.length < 2) return "";
+      return fmtNum(nums[0] * 7, 0) + "–" + fmtNum(nums[1] * 7, 0) + " ฿";
+    }
+    var html = bannerHtml("itinerary", "💰",
+      state.lang === "ru" ? "Бюджет поездки" : "Trip budget",
+      state.lang === "ru" ? "эконом · комфорт · премиум" : "budget · comfort · premium");
+    html += '<section class="card"><p class="desc" style="font-size:13px">' + (state.lang === "ru"
+      ? "Сколько стоит день в Паттайе без перелёта. В высокий сезон добавляйте 20–40%, в дождливый — минус 30–50%. Не входят: перелёт, виза, страховка и крупный шопинг."
+      : "What a day in Pattaya costs, excluding flights. Add 20–40% in high season, subtract 30–50% in the rainy season. Flights, visa, insurance and big shopping are not included.") + "</p></section>";
+    html += '<div class="budgets">';
+    d.budget.forEach(function (b, i) {
+      var week = weekTotal(L(b.perDay));
+      html += '<div class="budget tier' + (i + 1) + '">';
+      html += '<div class="bl"><span class="bi">' + icons[i % 3] + '</span><h4>' + esc(L(b.name)) + '</h4></div>';
+      html += '<div class="p">' + esc(L(b.perDay)) + "</div>";
+      if (week) html += '<div class="week">' + (state.lang === "ru" ? "≈ " : "≈ ") + week + (state.lang === "ru" ? " за 7 дней" : " for 7 days") + "</div>";
+      html += '<div class="i">' + esc(L(b.includes)) + "</div></div>";
     });
     html += "</div>";
+    html += '<p class="notice" style="margin-top:12px">' + (state.lang === "ru"
+      ? "Сонгтэу по городу — 10–20 THB, обед на рынке — 60–100 THB, пиво в баре — 90–120 THB. Точные цены — в разделе «Цены»."
+      : "A songthaew around town is 10–20 THB, lunch at a market 60–100 THB, a beer in a bar 90–120 THB. See “Prices” for details.") + "</p>";
     return html;
   }
 
@@ -793,10 +1413,10 @@
     var html = '<section class="card">';
     html += "<h3>" + (state.lang === "ru" ? "Паттайя · путеводитель" : "Pattaya · guide") + "</h3>";
     html += '<p class="desc">' + (state.lang === "ru"
-      ? "Офлайн-приложение для iPhone: круглогодичный путеводитель по Паттайе — события, рынки, пляжи, острова, транспорт, цены, климат по месяцам и практическая информация. Работает без интернета после первого открытия."
-      : "An offline iPhone app: a year-round Pattaya guide — events, markets, beaches, islands, transport, prices, climate by month and practical info. Works offline after the first load.") + "</p>";
+      ? "Офлайн-приложение для iPhone: круглогодичный путеводитель по Паттайе — события, рынки, пляжи, острова, транспорт, аэропорты Бангкока, обмен валют, 110 озвученных фраз, цены и климат по месяцам. Работает без интернета после первого открытия."
+      : "An offline iPhone app: a year-round Pattaya guide — events, markets, beaches, islands, transport, Bangkok airports, currency exchange, 110 recorded phrases, prices and climate by month. Works offline after the first load.") + "</p>";
     html += '<div class="meta" style="margin-top:10px">';
-    html += '<div class="row"><span class="l">' + (state.lang === "ru" ? "Версия" : "Version") + '</span><span class="v">1.2 · 2026</span></div>';
+    html += '<div class="row"><span class="l">' + (state.lang === "ru" ? "Версия" : "Version") + '</span><span class="v">1.5 · 2026</span></div>';
     html += '<div class="row"><span class="l">' + (state.lang === "ru" ? "Данные" : "Data") + '</span><span class="v">' + (state.live && state.live.updatedAt ? fmtIso(state.live.updatedAt) : "—") + "</span></div>";
     html += "</div></section>";
 
@@ -862,6 +1482,8 @@
     if (r.name === "budget") return state.lang === "ru" ? "Бюджет" : "Budget";
     if (r.name === "prices") return state.lang === "ru" ? "Цены" : "Prices";
     if (r.name === "climate") return state.lang === "ru" ? "Климат" : "Climate";
+    if (r.name === "airport") return state.lang === "ru" ? "Аэропорты" : "Airports";
+    if (r.name === "money") return state.lang === "ru" ? "Деньги" : "Money";
     if (r.name === "faq") return state.lang === "ru" ? "Вопросы" : "FAQ";
     if (r.name === "itinerary") return state.lang === "ru" ? "Маршруты" : "Itineraries";
     if (r.name === "about") return state.lang === "ru" ? "О приложении" : "About";
@@ -896,7 +1518,8 @@
     var r = state.route;
     var active = r.name;
     if (r.name === "places" || r.name === "item") active = "places";
-    if (["info", "phrases", "budget", "prices", "faq", "itinerary", "about", "saved", "more"].indexOf(r.name) !== -1) active = "more";
+    if (r.name === "airport" || r.name === "money" || r.name === "transport") active = "transport";
+    if (["info", "phrases", "budget", "prices", "faq", "itinerary", "climate", "about", "saved", "more"].indexOf(r.name) !== -1) active = "more";
     $$("#tabbar .tab").forEach(function (b) {
       b.classList.toggle("on", b.getAttribute("data-tab") === active);
     });
@@ -923,6 +1546,8 @@
       case "budget": html = viewBudget(); break;
       case "prices": html = viewPrices(); break;
       case "climate": html = viewClimate(); break;
+      case "airport": html = viewAirport(); break;
+      case "money": html = viewMoney(); break;
       case "faq": html = viewFaq(); break;
       case "itinerary": html = viewItinerary(); break;
       case "saved": html = viewSaved(); break;
@@ -940,9 +1565,21 @@
 
   /* ---------- photos, reveal & parallax ---------- */
   var io = null;
+  var revealEls = [];
+  function revealNow() {
+    var vh = window.innerHeight || 800;
+    revealEls.forEach(function (el) {
+      if (el.classList.contains("in")) return;
+      var r = el.getBoundingClientRect();
+      if (r.top < vh * 0.98 && r.bottom > -60) el.classList.add("in");
+    });
+  }
+  window.addEventListener("scroll", function () { revealNow(); }, { passive: true });
+
   function decorate() {
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    var els = $$("#view > section, #view > .card, #view > .rows, #view > details, #view > .budgets, #view > .faq > details, #view > .chips");
+    var els = $$("#view > section, #view > .card, #view > .rows, #view > details, #view > .budgets, #view > .faq > details, #view > .chips, #view > .quickgrid, #view > .rate3");
+    revealEls = els;
     els.forEach(function (el, i) {
       el.classList.add("rv");
       el.style.setProperty("--i", String(Math.min(i, 8)));
@@ -957,7 +1594,35 @@
         });
       }, { rootMargin: "0px 0px -6% 0px", threshold: 0.04 });
       els.forEach(function (el) { io.observe(el); });
+      // safety net: IntersectionObserver can be throttled in background tabs
+      setTimeout(revealNow, 700);
+      setTimeout(revealNow, 2200);
     }
+    // animated numbers (rates, counters)
+    $$("[data-count]").forEach(function (el) {
+      var target = parseFloat(el.getAttribute("data-count"));
+      var dec = parseInt(el.getAttribute("data-dec") || "0", 10);
+      if (!Number.isFinite(target)) return;
+      if (reduce || document.visibilityState === "hidden") { el.textContent = fmtNum(target, dec); return; }
+      var start = null, dur = 760, done = false;
+      function finalize() {
+        if (done) return;
+        done = true;
+        el.textContent = fmtNum(target, dec);
+      }
+      function step(ts) {
+        if (!start) start = ts;
+        var p = Math.min(1, (ts - start) / dur);
+        var e = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmtNum(target * e, dec);
+        if (p < 1) requestAnimationFrame(step);
+        else finalize();
+      }
+      requestAnimationFrame(step);
+      // rAF pauses in background tabs — never leave a zero on screen
+      setTimeout(finalize, dur + 400);
+    });
+
     // hero images: warm the cache so the slideshow never flashes empty
     ["images/hero.jpg", "images/koh-larn.jpg", "images/walking.jpg", "images/skyline.jpg"].forEach(function (src) {
       var im = new Image(); im.src = src;
@@ -1002,10 +1667,25 @@
       b.addEventListener("click", function () { state.eventMonth = b.getAttribute("data-month"); render(); });
     });
     $$('[data-say]').forEach(function (b) {
+      b.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        Voice.speak(b.getAttribute("data-say"), b);
+      });
+    });
+
+    $$("[data-phrase-cat]").forEach(function (b) {
       b.addEventListener("click", function () {
-        var u = new SpeechSynthesisUtterance(b.getAttribute("data-say"));
-        u.lang = "th-TH";
-        speechSynthesis.speak(u);
+        state.phraseCat = b.getAttribute("data-phrase-cat");
+        stopSpeech();
+        render();
+      });
+    });
+
+    $$("[data-airhub]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        state.airHub = b.getAttribute("data-airhub");
+        render();
       });
     });
 
@@ -1120,7 +1800,8 @@
   /* ---------- boot ---------- */
   function boot() {
     document.documentElement.lang = state.lang;
-    window.addEventListener("hashchange", render);
+    Voice.init();
+    window.addEventListener("hashchange", function () { stopSpeech(); render(); });
     window.addEventListener("online", function () { toast(state.lang === "ru" ? "Онлайн" : "Online"); loadLive(false); });
     window.addEventListener("offline", function () { toast(state.lang === "ru" ? "Офлайн — данные сохранены" : "Offline — data saved"); });
 
@@ -1145,6 +1826,18 @@
       var a = e.target.closest ? e.target.closest("[data-close-search]") : null;
       if (a) closeSearch();
     });
+
+    var bar = $("#scrollbar i");
+    if (bar) {
+      var onScroll = function () {
+        var h = document.documentElement;
+        var max = h.scrollHeight - h.clientHeight;
+        bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, (window.scrollY || 0) / max) : 0) + ")";
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", onScroll);
+      onScroll();
+    }
 
     render();
     loadLive(false);
