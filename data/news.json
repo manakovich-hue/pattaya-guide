@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-15T16:32:57.428Z",
+  "version": 11,
+  "updatedAt": "2026-12-16T10:08:47.003Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -226,32 +226,6 @@
       }
     },
     {
-      "id": "2026-12-15-f0-9f-8d-a2-f0-9f-8e-a8-e0-b9-80-e0-b",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "event"
-      ],
-      "date": "2026-12-15T01:48:33.000Z",
-      "link": "https://pattaya.go.th/2026/12/15/%f0%9f%8d%a2%f0%9f%8e%a8%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%8a%e0%b8%a7%e0%b8%99%e0%b8%9b%e0%b8%b1%e0%b8%81%e0%b8%ab%e0%b8%a1%e0%b8%b8/",
-      "image": "images/news/8bdc31ff8a8c.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยาชวนปักหมุดเที่ยว! “เดินกินถิ่นนาเกลือ ปีที่ 18” สัมผัสเสน่ห์ย่านเก่า ชิม-ช้อปอาหารพื้นถิ่นกว่า 180 ร้านค้า 26 ธ.ค. 2026 – 31 ม.ค. 2027!!",
-        "en": "เมืองพัทยาชวนปักหมุดเที่ยว! “เดินกินถิ่นนาเกลือ ปีที่ 18” สัมผัสเสน่ห์ย่านเก่า ชิม-ช้อปอาหารพื้นถิ่นกว่า 180 ร้านค้า 26 ธ.ค. 2026 – 31 ม.ค. 2027!!"
-      },
-      "summary": {
-        "ru": "(14 ธ.ค. 2026) เวลา 10.00 น. นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา เป็นประธานการประชุมเตรียมความพร้อมการจัดงานโครงการ “เดินกินถิ่นนาเกลือ ปีที่ 18” โดยมีนายณฐาภพ ยมจินดา ปลัดอำเภอบางละมุง สมาชิกสภาเมืองพัทยา หัวหน้าส่วนราชการ ผู้แทนหน่วยงานต่าง ๆ…",
-        "en": "(14 ธ.ค. 2026) เวลา 10.00 น. นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา เป็นประธานการประชุมเตรียมความพร้อมการจัดงานโครงการ “เดินกินถิ่นนาเกลือ ปีที่ 18” โดยมีนายณฐาภพ ยมจินดา ปลัดอำเภอบางละมุง สมาชิกสภาเมืองพัทยา หัวหน้าส่วนราชการ ผู้แทนหน่วยงานต่าง ๆ…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยาชวนปักหมุดเที่ยว! “เดินกินถิ่นนาเกลือ ปีที่ 18” สัมผัสเสน่ห์ย่านเก่า ชิม-ช้อปอาหารพื้นถิ่นกว่า 180 ร้านค้า 26 ธ.ค.69 – 31 ม.ค.70!!"
-      }
-    },
-    {
       "id": "2026-12-tomorrowland-thailand-2026-generates-ove",
       "source": "tat",
       "official": true,
@@ -305,6 +279,31 @@
       "original": {
         "lang": "en",
         "title": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
+      }
+    },
+    {
+      "id": "2026-12-16-e0-b8-9e-e0-b8-aa-e0-b8-81-e0-b8-99-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya"
+      ],
+      "date": "2026-12-16T05:05:38.000Z",
+      "link": "https://pattaya.go.th/2026/12/16/%e0%b8%9e%e0%b8%aa%e0%b8%81%e0%b8%99%e0%b8%b4%e0%b8%81%e0%b8%a3%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%a5%e0%b8%b0%e0%b8%a1%e0%b8%b8%e0%b8%87-%e0%b8%99%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%aa%e0%b8%b3%e0%b8%99/",
+      "image": "",
+      "lang": "th",
+      "title": {
+        "ru": "Жители Банг-Ламунга кланяются в знак благодарности за милость Его Величества. Готов присоединиться к церемонии подношения цветов сандалового дерева «Королевская кремация Его Величества Короля».",
+        "en": "พสกนิกรบางละมุง น้อมสำนึกในพระมหากรุณาธิคุณ พร้อมใจร่วมพิธีถวายดอกไม้จันทน์ “พระบรมศพพระพันปีหลวง”"
+      },
+      "summary": {
+        "ru": "(16 декабря 2026 г.) в Ват Чай Монгкол (Пхра Арам Луанг), район Банг Ламунг. Провинция Чонбури, г-н Анусак Фирияморн, глава округа Банг Ламунг, председательствует на первом этапе публичной церемонии подношения цветов сандалового дерева на королевской церемонии кремации Ее Величества королевы Сирикит. Ее Величество Королева…",
+        "en": "(16 ธันวาคม 2026) ณ วัดชัยมงคล (พระอารามหลวง) อำเภอบางละมุง จังหวัดชลบุรี นายอนุศักดิ์ พิริยอมร นายอำเภอบางละมุง เป็นประธานในพิธีถวายดอกไม้จันทน์ภาคประชาชน รอบที่ 1 ในงานพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "พสกนิกรบางละมุง น้อมสำนึกในพระมหากรุณาธิคุณ พร้อมใจร่วมพิธีถวายดอกไม้จันทน์ “พระบรมศพพระพันปีหลวง”"
       }
     },
     {
@@ -475,29 +474,56 @@
       }
     },
     {
-      "id": "thailand-general-3372920-cabinet-approves-b450-t",
-      "source": "bangkokpost",
+      "id": "news-2026-12-16-six-hour-suvarnabhumi-immigratio",
+      "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
         "tourism",
-        "money"
+        "visa",
+        "transport"
       ],
-      "date": "2026-12-15T09:03:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3372920/cabinet-approves-b450-tourist-arrival-fee-for-foreigners",
-      "image": "",
+      "date": "2026-12-16T09:41:09.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/16/six-hour-suvarnabhumi-immigration-wait-cctv-shows-japanese-traveller-queued-for-13-minutes/",
+      "image": "images/news/65b7294e9b84.jpg",
       "lang": "en",
       "title": {
-        "ru": "Cabinet approves B450 tourist arrival fee for foreigners",
-        "en": "Cabinet approves B450 tourist arrival fee for foreigners"
+        "ru": "«Шестичасовое» иммиграционное ожидание в Суварнабхуми? Видеонаблюдение показало, что японский путешественник простоял в очереди 13 минут",
+        "en": "‘Six-hour’ Suvarnabhumi immigration wait? CCTV shows Japanese traveller queued for 13 minutes"
       },
       "summary": {
-        "ru": "The cabinet on Tuesday approved a revised draft regulation imposing a 450-baht tourism fee on foreign visitors entering Thailand through all channels, with the measure expected to generate around 14.9 billion baht annually.",
-        "en": "The cabinet on Tuesday approved a revised draft regulation imposing a 450-baht tourism fee on foreign visitors entering Thailand through all channels, with the measure expected to generate around 14.9 billion baht annually."
+        "ru": "БАНГКОК – Заявление японского путешественника о том, что он провел шесть часов в ожидании прохождения иммиграционного контроля в аэропорту Суварнабхуми, опровергается кадрами с камер видеонаблюдения, опубликованными сотрудниками иммиграционной службы Таиланда. На видео видно, что он простоял в очереди 13 минут.",
+        "en": "BANGKOK — A Japanese traveller’s claim that he spent six hours waiting to clear immigration at Suvarnabhumi Airport has been contradicted by CCTV footage released by Thai immigration officials. The video shows he queued for 13 minutes."
       },
       "original": {
         "lang": "en",
-        "title": "Cabinet approves B450 tourist arrival fee for foreigners"
+        "title": "‘Six-hour’ Suvarnabhumi immigration wait? CCTV shows Japanese traveller queued for 13 minutes"
+      }
+    },
+    {
+      "id": "news-pattaya-pattaya-foreigner-songthaew-driver-",
+      "source": "thaiger-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "weather",
+        "safety"
+      ],
+      "date": "2026-12-16T07:50:36.000Z",
+      "link": "https://thethaiger.com/news/pattaya/pattaya-foreigner-songthaew-driver-chase",
+      "image": "images/news/12655301f483.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Иностранца преследовали в Паттайе после того, как машина затащила водителя сонгтеу",
+        "en": "Foreigner chased in Pattaya after car drags songthaew driver"
+      },
+      "summary": {
+        "ru": "Иностранец преследуется в Паттайе после того, как машина затащила водителя сонгтеу Legacy Видео, на котором более 10 мотоциклистов преследуют иностранного водителя по Паттайе после столкновения и физической ссоры с водителем сонгтеу, вызвало широкую критику в Интернете…",
+        "en": "Foreigner chased in Pattaya after car drags songthaew driver Legacy A video showing more than 10 motorcyclists chasing a foreign driver through Pattaya following a collision and physical altercation with a songthaew driver drew widespread criticism online…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Foreigner chased in Pattaya after car drags songthaew driver"
       }
     },
     {
@@ -557,28 +583,54 @@
       }
     },
     {
-      "id": "thailand-general-3372855-transport-minister-defe",
-      "source": "bangkokpost",
+      "id": "life-2026-12-16-nursing-students-pay-final-respe",
+      "source": "khaosod",
       "official": false,
       "tags": [
-        "transport",
+        "thailand",
+        "tourism",
         "leisure"
       ],
-      "date": "2026-12-15T08:09:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3372855/transport-minister-defends-airport-fee-hike-after-backlash-over-remarks",
-      "image": "",
+      "date": "2026-12-16T07:53:26.000Z",
+      "link": "https://www.khaosodenglish.com/life/2026/12/16/nursing-students-pay-final-respects-to-queen-sirikit-at-sanam-luang/",
+      "image": "images/news/e52533c3e9cc.jpg",
       "lang": "en",
       "title": {
-        "ru": "Transport Minister defends airport fee hike after backlash over remarks",
-        "en": "Transport Minister defends airport fee hike after backlash over remarks"
+        "ru": "Студенты-медсестры отдают последнее дань уважения королеве Сирикит в Санам Луанге",
+        "en": "Nursing students pay final respects to Queen Sirikit at Sanam Luang"
       },
       "summary": {
-        "ru": "Transport Minister Phiphat Ratchakitprakarn has defended this year's huge hike in international airport passenger charges after a backlash over his assertion during last week's censure debate that Thais who could afford go overseas should be willing to pay…",
-        "en": "Transport Minister Phiphat Ratchakitprakarn has defended this year's huge hike in international airport passenger charges after a backlash over his assertion during last week's censure debate that Thais who could afford go overseas should be willing to pay…"
+        "ru": "БАНГКОК — 16 декабря 2026 года. Трое студентов-медсестер Университета Махидол прибыли в Санам Луанг перед рассветом в среду, чтобы отдать последнее дань уважения королеве Сирикит, королеве-матери, и посмотреть королевскую похоронную процессию.",
+        "en": "BANGKOK — 16 December 2026, Three Mahidol University nursing students arrived at Sanam Luang before dawn on Wednesday to pay their final respects to Queen Sirikit the Queen Mother and watch the royal funeral procession."
       },
       "original": {
         "lang": "en",
-        "title": "Transport Minister defends airport fee hike after backlash over remarks"
+        "title": "Nursing students pay final respects to Queen Sirikit at Sanam Luang"
+      }
+    },
+    {
+      "id": "thailand-general-3373135-visafree-biz-stays-exte",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "visa"
+      ],
+      "date": "2026-12-15T18:00:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3373135/visafree-biz-stays-extended",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Безвизовый режим продлевается",
+        "en": "Visa-free biz stays extended"
+      },
+      "summary": {
+        "ru": "Вчера кабинет министров одобрил продление на один год безвизового режима для японских бизнесменов, посещающих Таиланд по краткосрочным делам, разрешая пребывание в Таиланде на срок до 30 дней до 31 декабря 2027 года.",
+        "en": "The cabinet yesterday approved a one-year extension of a visa exemption for Japanese businesspeople visiting Thailand on short-term business, allowing stays of up to 30 days until Dec 31, 2027."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Visa-free biz stays extended"
       }
     },
     {
@@ -607,29 +659,28 @@
       }
     },
     {
-      "id": "life-2026-12-15-cyanobacteria-found-among-trang-",
+      "id": "news-bangkok-2026-12-16-three-women-injured-in-c",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
-        "leisure",
         "safety"
       ],
-      "date": "2026-12-15T10:34:24.000Z",
-      "link": "https://www.khaosodenglish.com/life/2026/12/15/cyanobacteria-found-among-trang-seagrass-raises-concerns-for-dugongs/",
-      "image": "images/news/b391344e7b01.jpg",
+      "date": "2026-12-16T05:35:58.000Z",
+      "link": "https://www.khaosodenglish.com/news/bangkok/2026/12/16/three-women-injured-in-crane-collapse-at-bangkok-construction-site/",
+      "image": "images/news/d28d01da3a25.jpg",
       "lang": "en",
       "title": {
-        "ru": "Cyanobacteria found among Trang seagrass raises concerns for dugongs",
-        "en": "Cyanobacteria found among Trang seagrass raises concerns for dugongs"
+        "ru": "Три женщины пострадали в результате обрушения крана на стройке в Бангкоке",
+        "en": "Three women injured in crane collapse at Bangkok construction site"
       },
       "summary": {
-        "ru": "TRANG — 15 December 2026, cyanobacteria reported to be spreading among seagrass beds off Trang has raised concerns that dugongs could accidentally consume it while feeding.",
-        "en": "TRANG — 15 December 2026, cyanobacteria reported to be spreading among seagrass beds off Trang has raised concerns that dugongs could accidentally consume it while feeding."
+        "ru": "БАНГКОК — 16 декабря 2026 г. Три женщины получили ранения в результате обрушения крана на строительной площадке на улице Пахон Йотин-роуд в районе Бангкхен в Бангкоке в среду.",
+        "en": "BANGKOK — 16 December 2026, Three women were injured when a crane collapsed at a construction site on Phahon Yothin Road in Bangkok’s Bang Khen district on Wednesday."
       },
       "original": {
         "lang": "en",
-        "title": "Cyanobacteria found among Trang seagrass raises concerns for dugongs"
+        "title": "Three women injured in crane collapse at Bangkok construction site"
       }
     },
     {
@@ -687,30 +738,6 @@
       "original": {
         "lang": "en",
         "title": "Bangkok man held after stabbing Australian man outside Pattaya bar"
-      }
-    },
-    {
-      "id": "thailand-general-3372950-khmer-artefacts-unearth",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "leisure"
-      ],
-      "date": "2026-12-15T11:29:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3372950/khmer-artefacts-unearthed-in-korat",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Khmer artefacts unearthed in Korat",
-        "en": "Khmer artefacts unearthed in Korat"
-      },
-      "summary": {
-        "ru": "Archaeologists have unearthed a sandstone sculpture of a female figure and a religious pedestal dating back more than 900 years at an ancient Khmer temple site in Nakhon Ratchasima.",
-        "en": "Archaeologists have unearthed a sandstone sculpture of a female figure and a religious pedestal dating back more than 900 years at an ancient Khmer temple site in Nakhon Ratchasima."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Khmer artefacts unearthed in Korat"
       }
     }
   ]
