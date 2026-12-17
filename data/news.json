@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-16T10:08:47.003Z",
+  "version": 12,
+  "updatedAt": "2026-12-17T03:06:38.280Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -291,7 +291,7 @@
       ],
       "date": "2026-12-16T05:05:38.000Z",
       "link": "https://pattaya.go.th/2026/12/16/%e0%b8%9e%e0%b8%aa%e0%b8%81%e0%b8%99%e0%b8%b4%e0%b8%81%e0%b8%a3%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%a5%e0%b8%b0%e0%b8%a1%e0%b8%b8%e0%b8%87-%e0%b8%99%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%aa%e0%b8%b3%e0%b8%99/",
-      "image": "",
+      "image": "images/news/5934b8bd7181.jpg",
       "lang": "th",
       "title": {
         "ru": "Жители Банг-Ламунга кланяются в знак благодарности за милость Его Величества. Готов присоединиться к церемонии подношения цветов сандалового дерева «Королевская кремация Его Величества Короля».",
@@ -501,6 +501,37 @@
       }
     },
     {
+      "id": "news-pattaya-pattaya-chinese-men-mystery-passpor",
+      "source": "thaiger-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "visa",
+        "transport",
+        "money",
+        "leisure",
+        "safety"
+      ],
+      "date": "2026-12-17T02:25:00.000Z",
+      "link": "https://thethaiger.com/news/pattaya/pattaya-chinese-men-mystery-passports",
+      "image": "images/news/95bf4a5831d1.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "В ходе рейда в Паттайе удалось поймать двух китайцев и четыре загадочных паспорта",
+        "en": "Pattaya raid nets two Chinese men, four mystery passports"
+      },
+      "summary": {
+        "ru": "В ходе рейда в Паттайе были обнаружены двое китайцев и четыре загадочных паспорта. Иммиграционная полиция Legacy Chon Buri вчера, 16 декабря, арестовала двух китайцев в роскошном кондоминиуме в Паттайе, обнаружив четыре паспорта, что повлекло за собой дальнейшее расследование.",
+        "en": "Pattaya raid nets two Chinese men, four mystery passports Legacy Chon Buri immigration police arrested two Chinese men at a luxury condominium in Pattaya yesterday, December 16, uncovering four passports that have prompted a further investigation."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Pattaya raid nets two Chinese men, four mystery passports"
+      }
+    },
+    {
       "id": "news-pattaya-pattaya-foreigner-songthaew-driver-",
       "source": "thaiger-pattaya",
       "official": false,
@@ -583,57 +614,6 @@
       }
     },
     {
-      "id": "life-2026-12-16-nursing-students-pay-final-respe",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "leisure"
-      ],
-      "date": "2026-12-16T07:53:26.000Z",
-      "link": "https://www.khaosodenglish.com/life/2026/12/16/nursing-students-pay-final-respects-to-queen-sirikit-at-sanam-luang/",
-      "image": "images/news/e52533c3e9cc.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Студенты-медсестры отдают последнее дань уважения королеве Сирикит в Санам Луанге",
-        "en": "Nursing students pay final respects to Queen Sirikit at Sanam Luang"
-      },
-      "summary": {
-        "ru": "БАНГКОК — 16 декабря 2026 года. Трое студентов-медсестер Университета Махидол прибыли в Санам Луанг перед рассветом в среду, чтобы отдать последнее дань уважения королеве Сирикит, королеве-матери, и посмотреть королевскую похоронную процессию.",
-        "en": "BANGKOK — 16 December 2026, Three Mahidol University nursing students arrived at Sanam Luang before dawn on Wednesday to pay their final respects to Queen Sirikit the Queen Mother and watch the royal funeral procession."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Nursing students pay final respects to Queen Sirikit at Sanam Luang"
-      }
-    },
-    {
-      "id": "thailand-general-3373135-visafree-biz-stays-exte",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "thailand",
-        "visa"
-      ],
-      "date": "2026-12-15T18:00:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3373135/visafree-biz-stays-extended",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Безвизовый режим продлевается",
-        "en": "Visa-free biz stays extended"
-      },
-      "summary": {
-        "ru": "Вчера кабинет министров одобрил продление на один год безвизового режима для японских бизнесменов, посещающих Таиланд по краткосрочным делам, разрешая пребывание в Таиланде на срок до 30 дней до 31 декабря 2027 года.",
-        "en": "The cabinet yesterday approved a one-year extension of a visa exemption for Japanese businesspeople visiting Thailand on short-term business, allowing stays of up to 30 days until Dec 31, 2027."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Visa-free biz stays extended"
-      }
-    },
-    {
       "id": "news-crimecourtscalamity-2026-12-11-korean-man-d",
       "source": "khaosod-pattaya",
       "official": false,
@@ -659,28 +639,27 @@
       }
     },
     {
-      "id": "news-bangkok-2026-12-16-three-women-injured-in-c",
-      "source": "khaosod",
+      "id": "thailand-politics-3373791-prachachat-in-turmoil-",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
-        "thailand",
-        "safety"
+        "visa"
       ],
-      "date": "2026-12-16T05:35:58.000Z",
-      "link": "https://www.khaosodenglish.com/news/bangkok/2026/12/16/three-women-injured-in-crane-collapse-at-bangkok-construction-site/",
-      "image": "images/news/d28d01da3a25.jpg",
+      "date": "2026-12-16T22:35:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/politics/3373791/prachachat-in-turmoil-after-govt-exit",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Три женщины пострадали в результате обрушения крана на стройке в Бангкоке",
-        "en": "Three women injured in crane collapse at Bangkok construction site"
+        "ru": "Прачачат в смятении после ухода правительства",
+        "en": "Prachachat in turmoil after govt exit"
       },
       "summary": {
-        "ru": "БАНГКОК — 16 декабря 2026 г. Три женщины получили ранения в результате обрушения крана на строительной площадке на улице Пахон Йотин-роуд в районе Бангкхен в Бангкоке в среду.",
-        "en": "BANGKOK — 16 December 2026, Three women were injured when a crane collapsed at a construction site on Phahon Yothin Road in Bangkok’s Bang Khen district on Wednesday."
+        "ru": "Партия Прачачат погрузилась в хаос после того, как высокопоставленный деятель Ван Мухамад Нур Матха объявил о своей отставке из-за решения выйти из коалиционного правительства, обнажив углубляющийся раскол по поводу политического направления партии и ее будущего...",
+        "en": "The Prachachat Party has been thrown into turmoil after senior figure Wan Muhamad Noor Matha announced his resignation over its decision to withdraw from the coalition government, exposing a deepening rift over the party's political direction and its future…"
       },
       "original": {
         "lang": "en",
-        "title": "Three women injured in crane collapse at Bangkok construction site"
+        "title": "Prachachat in turmoil after govt exit"
       }
     },
     {
@@ -738,6 +717,30 @@
       "original": {
         "lang": "en",
         "title": "Bangkok man held after stabbing Australian man outside Pattaya bar"
+      }
+    },
+    {
+      "id": "life-2026-12-17-rescue-volunteers-hunt-for-escap",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "leisure"
+      ],
+      "date": "2026-12-17T02:39:50.000Z",
+      "link": "https://www.khaosodenglish.com/life/2026/12/17/rescue-volunteers-hunt-for-escaped-capybaras-in-pai/",
+      "image": "images/news/c4d986e09326.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Волонтеры-спасатели охотятся за сбежавшими капибарами в Пае",
+        "en": "Rescue volunteers hunt for escaped capybaras in Pai"
+      },
+      "summary": {
+        "ru": "МАЭ ХОНСОН — 16 декабря 2026 г. Добровольцы-спасатели в районе Пай начали поиск двух капибар, сбежавших из вольера, успешно поймав одну, в то время как другая осталась на свободе.",
+        "en": "MAE HONG SON — 16 December 2026, Rescue volunteers in Pai district launched a search for two capybaras that escaped from their enclosure, successfully capturing one while the other remained on the loose."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Rescue volunteers hunt for escaped capybaras in Pai"
       }
     }
   ]
