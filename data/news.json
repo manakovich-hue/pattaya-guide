@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-17T03:06:38.280Z",
+  "version": 13,
+  "updatedAt": "2026-12-18T01:59:51.784Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -96,353 +96,30 @@
   ],
   "items": [
     {
-      "id": "2026-12-15-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "event"
-      ],
-      "date": "2026-12-15T09:38:46.000Z",
-      "link": "https://pattaya.go.th/2026/12/15/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2-%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b9%81%e0%b8%99%e0%b8%a7%e0%b8%97%e0%b8%b2%e0%b8%87/",
-      "image": "images/news/b878ccfe50b2.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยา รับฟังแนวทางใช้ AI ช่วยรับเรื่องร้องเรียน 24 ชั่วโมง เสริมระบบความปลอดภัยไซเบอร์",
-        "en": "เมืองพัทยา รับฟังแนวทางใช้ AI ช่วยรับเรื่องร้องเรียน 24 ชั่วโมง เสริมระบบความปลอดภัยไซเบอร์"
-      },
-      "summary": {
-        "ru": "(15 ธันวาคม 2026) ณ ห้องประชุม 242 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา มอบหมายนายบัญชา กุลละวณิชย์ เลขานุการนายกเมืองพัทยา พร้อมด้วยนายณัฐพล ธีรวุฒิวรเวทย์ ผู้อำนวยการสำนักยุทธศาสตร์และงบประมาณ และเจ้าหน้าที่ที่เกี่ยวข้อง…",
-        "en": "(15 ธันวาคม 2026) ณ ห้องประชุม 242 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา มอบหมายนายบัญชา กุลละวณิชย์ เลขานุการนายกเมืองพัทยา พร้อมด้วยนายณัฐพล ธีรวุฒิวรเวทย์ ผู้อำนวยการสำนักยุทธศาสตร์และงบประมาณ และเจ้าหน้าที่ที่เกี่ยวข้อง…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยา รับฟังแนวทางใช้ AI ช่วยรับเรื่องร้องเรียน 24 ชั่วโมง เสริมระบบความปลอดภัยไซเบอร์"
-      }
-    },
-    {
-      "id": "2026-12-15-f0-9f-91-a8-f0-9f-8f-bb-f0-9f-8d-b3-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "event"
-      ],
-      "date": "2026-12-15T09:31:19.000Z",
-      "link": "https://pattaya.go.th/2026/12/15/%f0%9f%91%a8%f0%9f%8f%bb%f0%9f%8d%b3%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%95%e0%b8%b4%e0%b8%a7%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%a1/",
-      "image": "images/news/fd19364e805c.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยาติวเข้มผู้ค้า “เดินกินถิ่นนาเกลือ” ปีที่ 18 ยกระดับสุขอนามัย ซ้อมดับเพลิงเข้ม สร้างความมั่นใจนักท่องเที่ยว",
-        "en": "เมืองพัทยาติวเข้มผู้ค้า “เดินกินถิ่นนาเกลือ” ปีที่ 18 ยกระดับสุขอนามัย ซ้อมดับเพลิงเข้ม สร้างความมั่นใจนักท่องเที่ยว"
-      },
-      "summary": {
-        "ru": "(15 ธ.ค. 2026) เวลา 09.00 น. นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา เป็นประธานการประชุมซักซ้อมความเข้าใจผู้ประกอบการค้า ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 โดยมีนายณฐาภพ ยมจินดา ปลัดอำเภอบางละมุง ผู้ช่วยเลขานุการนายกเมืองพัทยา…",
-        "en": "(15 ธ.ค. 2026) เวลา 09.00 น. นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา เป็นประธานการประชุมซักซ้อมความเข้าใจผู้ประกอบการค้า ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 โดยมีนายณฐาภพ ยมจินดา ปลัดอำเภอบางละมุง ผู้ช่วยเลขานุการนายกเมืองพัทยา…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยาติวเข้มผู้ค้า “เดินกินถิ่นนาเกลือ” ปีที่ 18 ยกระดับสุขอนามัย ซ้อมดับเพลิงเข้ม สร้างความมั่นใจนักท่องเที่ยว"
-      }
-    },
-    {
-      "id": "2026-12-15-e0-b8-ab-e0-b9-89-e0-b8-b2-e0-b8-a1-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "event"
-      ],
-      "date": "2026-12-15T03:57:45.000Z",
-      "link": "https://pattaya.go.th/2026/12/15/%e0%b8%ab%e0%b9%89%e0%b8%b2%e0%b8%a1%e0%b8%88%e0%b8%b3%e0%b8%ab%e0%b8%99%e0%b9%88%e0%b8%b2%e0%b8%a2%e0%b8%aa%e0%b8%b4%e0%b8%99%e0%b8%84%e0%b9%89%e0%b8%b2%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b9%80%e0%b8%a7/",
-      "image": "images/news/d61091639dc8.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "ห้ามจำหน่ายสินค้าบริเวณพื้นที่จัดงาน Pattaya Countdown",
-        "en": "ห้ามจำหน่ายสินค้าบริเวณพื้นที่จัดงาน Pattaya Countdown"
-      },
-      "summary": {
-        "ru": "ห้ามจำหน่ายสินค้าบริเวณพื้นที่จัดงาน Pattaya Countdown เมืองพัทยา ประกาศห้ามขายของบนถนน-ที่สาธารณะ รอบพื้นที่จัดงานปีใหม่ 29–31 ธ.ค. นี้ เพื่อให้บ้านเมืองสะอาดและเป็นระเบียบเรียบร้อยในช่วงเทศกาลส่งท้ายปีเก่าต้อนรับปีใหม่…",
-        "en": "ห้ามจำหน่ายสินค้าบริเวณพื้นที่จัดงาน Pattaya Countdown เมืองพัทยา ประกาศห้ามขายของบนถนน-ที่สาธารณะ รอบพื้นที่จัดงานปีใหม่ 29–31 ธ.ค. นี้ เพื่อให้บ้านเมืองสะอาดและเป็นระเบียบเรียบร้อยในช่วงเทศกาลส่งท้ายปีเก่าต้อนรับปีใหม่…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "ห้ามจำหน่ายสินค้าบริเวณพื้นที่จัดงาน Pattaya Countdown"
-      }
-    },
-    {
-      "id": "2026-12-15-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "event"
-      ],
-      "date": "2026-12-15T03:50:03.000Z",
-      "link": "https://pattaya.go.th/2026/12/15/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2-%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%aa%e0%b8%b3%e0%b8%a3%e0%b8%a7/",
-      "image": "images/news/b54860ae7e0c.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยา เดินหน้าสำรวจ (RE-X-RAY) โครงการถังขยะเปียก ลดโลกร้อน มุ่งสู่เป้า Net Zero",
-        "en": "เมืองพัทยา เดินหน้าสำรวจ (RE-X-RAY) โครงการถังขยะเปียก ลดโลกร้อน มุ่งสู่เป้า Net Zero"
-      },
-      "summary": {
-        "ru": "เมืองพัทยา โดยฝ่ายควบคุมการกำจัดมูลฝอยและสิ่งปฏิกูล ส่วนควบคุมมลพิษ สำนักทรัพยากรธรรมชาติและสิ่งแวดล้อม ขับเคลื่อนแผนปฏิบัติการเชิงกลยุทธ์แนวใหม่ RE-X-RAY โครงการถังขยะเปียก ลดโลกร้อน ประจำปีงบประมาณ 2027 เพื่อลงพื้นที่สำรวจการจัดทำถังขยะเปียกในระดับครัวเรือน…",
-        "en": "เมืองพัทยา โดยฝ่ายควบคุมการกำจัดมูลฝอยและสิ่งปฏิกูล ส่วนควบคุมมลพิษ สำนักทรัพยากรธรรมชาติและสิ่งแวดล้อม ขับเคลื่อนแผนปฏิบัติการเชิงกลยุทธ์แนวใหม่ RE-X-RAY โครงการถังขยะเปียก ลดโลกร้อน ประจำปีงบประมาณ 2027 เพื่อลงพื้นที่สำรวจการจัดทำถังขยะเปียกในระดับครัวเรือน…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยา เดินหน้าสำรวจ (RE-X-RAY) โครงการถังขยะเปียก ลดโลกร้อน มุ่งสู่เป้า Net Zero"
-      }
-    },
-    {
-      "id": "2026-12-15-e0-b8-82-e0-b8-b1-e0-b8-9a-e0-b8-a3-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "event"
-      ],
-      "date": "2026-12-15T03:48:36.000Z",
-      "link": "https://pattaya.go.th/2026/12/15/%e0%b8%82%e0%b8%b1%e0%b8%9a%e0%b8%a3%e0%b8%96%e0%b8%94%e0%b8%b5-%e0%b8%a1%e0%b8%b5%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b9%83%e0%b8%88-%e0%b8%a3%e0%b8%b1%e0%b8%81%e0%b8%a9%e0%b8%b2%e0%b8%a7%e0%b8%b4%e0%b8%99/",
-      "image": "images/news/c512cf704485.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "ขับรถดี มีน้ำใจ รักษาวินัยจราจร ปลอดภัยรับปีใหม่ 2027",
-        "en": "ขับรถดี มีน้ำใจ รักษาวินัยจราจร ปลอดภัยรับปีใหม่ 2027"
-      },
-      "summary": {
-        "ru": "เมืองพัทยาเชิญชวนประชาชน ชุมชน และนักท่องเที่ยว ร่วมรณรงค์ป้องกันและลดอุบัติเหตุทางถนนช่วงเทศกาลปีใหม่ 2027 ตั้งแต่วันที่ 15 ธันวาคม 2026 – 5 มกราคม 2027 เพื่อเดินทางท่องเที่ยวและกลับบ้านอย่างปลอดภัยไร้อุบัติเหตุ 8 ข้อปฏิบัติง่ายๆ ช่วยลดอุบัติเหตุบนท้องถนน…",
-        "en": "เมืองพัทยาเชิญชวนประชาชน ชุมชน และนักท่องเที่ยว ร่วมรณรงค์ป้องกันและลดอุบัติเหตุทางถนนช่วงเทศกาลปีใหม่ 2027 ตั้งแต่วันที่ 15 ธันวาคม 2026 – 5 มกราคม 2027 เพื่อเดินทางท่องเที่ยวและกลับบ้านอย่างปลอดภัยไร้อุบัติเหตุ 8 ข้อปฏิบัติง่ายๆ ช่วยลดอุบัติเหตุบนท้องถนน…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "ขับรถดี มีน้ำใจ รักษาวินัยจราจร ปลอดภัยรับปีใหม่ พ.ศ. 2570"
-      }
-    },
-    {
-      "id": "2026-12-tomorrowland-thailand-2026-generates-ove",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "thailand",
-        "event",
-        "money"
-      ],
-      "date": "2026-12-15T09:35:00.000Z",
-      "link": "https://www.tatnews.org/2026/12/tomorrowland-thailand-2026-generates-over-5-billion-baht-in-economic-impact/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact",
-        "en": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact"
-      },
-      "summary": {
-        "ru": "Tomorrowland Thailand 2026 generated more than 5 billion Baht in economic impact and recorded over 200,000 attendances at Wisdom Valley, Pattaya.",
-        "en": "Tomorrowland Thailand 2026 generated more than 5 billion Baht in economic impact and recorded over 200,000 attendances at Wisdom Valley, Pattaya."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact"
-      }
-    },
-    {
-      "id": "2026-12-thailand-makes-history-with-the-debut-of",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "thailand",
-        "event",
-        "money"
-      ],
-      "date": "2026-12-12T05:47:57.000Z",
-      "link": "https://www.tatnews.org/2026/12/thailand-makes-history-with-the-debut-of-tomorrowland-thailand-2026/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Таиланд входит в историю с дебютом Tomorrowland Thailand 2026.",
-        "en": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
-      },
-      "summary": {
-        "ru": "Tomorrowland Thai 2026 станет первым в Азии полномасштабным фестивалем электронной танцевальной музыки. Аншлаговое мероприятие в Паттайе демонстрирует отличительные тайские культурные впечатления посредством мероприятий ТАТ «Удивительный Таиланд» и поддерживает…",
-        "en": "Tomorrowland Thailand 2026 marks Asia’s first full-scale edition of the world-renowned electronic dance music festival. The sold-out event in Pattaya showcases distinctive Thai cultural experiences through TAT’s Amazing Thailand activities and supports the…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
-      }
-    },
-    {
-      "id": "2026-12-16-e0-b8-9e-e0-b8-aa-e0-b8-81-e0-b8-99-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya"
-      ],
-      "date": "2026-12-16T05:05:38.000Z",
-      "link": "https://pattaya.go.th/2026/12/16/%e0%b8%9e%e0%b8%aa%e0%b8%81%e0%b8%99%e0%b8%b4%e0%b8%81%e0%b8%a3%e0%b8%9a%e0%b8%b2%e0%b8%87%e0%b8%a5%e0%b8%b0%e0%b8%a1%e0%b8%b8%e0%b8%87-%e0%b8%99%e0%b9%89%e0%b8%ad%e0%b8%a1%e0%b8%aa%e0%b8%b3%e0%b8%99/",
-      "image": "images/news/5934b8bd7181.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "Жители Банг-Ламунга кланяются в знак благодарности за милость Его Величества. Готов присоединиться к церемонии подношения цветов сандалового дерева «Королевская кремация Его Величества Короля».",
-        "en": "พสกนิกรบางละมุง น้อมสำนึกในพระมหากรุณาธิคุณ พร้อมใจร่วมพิธีถวายดอกไม้จันทน์ “พระบรมศพพระพันปีหลวง”"
-      },
-      "summary": {
-        "ru": "(16 декабря 2026 г.) в Ват Чай Монгкол (Пхра Арам Луанг), район Банг Ламунг. Провинция Чонбури, г-н Анусак Фирияморн, глава округа Банг Ламунг, председательствует на первом этапе публичной церемонии подношения цветов сандалового дерева на королевской церемонии кремации Ее Величества королевы Сирикит. Ее Величество Королева…",
-        "en": "(16 ธันวาคม 2026) ณ วัดชัยมงคล (พระอารามหลวง) อำเภอบางละมุง จังหวัดชลบุรี นายอนุศักดิ์ พิริยอมร นายอำเภอบางละมุง เป็นประธานในพิธีถวายดอกไม้จันทน์ภาคประชาชน รอบที่ 1 ในงานพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "พสกนิกรบางละมุง น้อมสำนึกในพระมหากรุณาธิคุณ พร้อมใจร่วมพิธีถวายดอกไม้จันทน์ “พระบรมศพพระพันปีหลวง”"
-      }
-    },
-    {
-      "id": "2026-12-tat-welcomes-launch-of-sass-first-ever-d",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "thailand",
-        "tourism",
-        "transport",
-        "leisure"
-      ],
-      "date": "2026-12-11T07:15:26.000Z",
-      "link": "https://www.tatnews.org/2026/12/tat-welcomes-launch-of-sass-first-ever-direct-flights-to-krabi-and-phuket/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "ТАТ приветствует запуск первых прямых рейсов SAS в Краби и Пхукет",
-        "en": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
-      },
-      "summary": {
-        "ru": "TAT приветствует первые прямые рейсы SAS из Копенгагена в Краби и Пхукет, что позволит этой зимой добавить до 1500 прибывающих мест в неделю. Ознакомительная поездка для руководителей демонстрирует оздоровительный отдых, природу и уникальные впечатления от скандинавских путешествий…",
-        "en": "TAT welcomes SAS’s first direct flights from Copenhagen to Krabi and Phuket, adding up to 1,500 inbound seats weekly this winter. An executive familiarisation trip showcases wellness, nature and distinctive community experiences to Scandinavian travel…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
-      }
-    },
-    {
-      "id": "2026-12-vijit-chao-phraya-2026-delivers-5-44-bil",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "thailand",
-        "event",
-        "money",
-        "leisure"
-      ],
-      "date": "2026-12-15T08:32:00.000Z",
-      "link": "https://www.tatnews.org/2026/12/vijit-chao-phraya-2026-delivers-5-44-billion-baht-boost-to-the-thai-economy/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy",
-        "en": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy"
-      },
-      "summary": {
-        "ru": "Vijit Chao Phraya 2026 drew over 2.46 million attendees and generated an estimated 5.44 billion Baht in economic impact. The 31-day Bangkok festival combined riverside light art, cultural performances and technology, driving spending on hotels, dining…",
-        "en": "Vijit Chao Phraya 2026 drew over 2.46 million attendees and generated an estimated 5.44 billion Baht in economic impact. The 31-day Bangkok festival combined riverside light art, cultural performances and technology, driving spending on hotels, dining…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy"
-      }
-    },
-    {
-      "id": "2026-12-tat-launches-100-baht-travel-across-thai",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "thailand",
-        "tourism",
-        "money"
-      ],
-      "date": "2026-12-04T08:00:26.000Z",
-      "link": "https://www.tatnews.org/2026/12/tat-launches-100-baht-travel-across-thailand-campaign-with-travel-deals-for-thais-and-expats/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "ТАТ запускает кампанию «100 бат, путешествие по Таиланду» с туристическими предложениями для тайцев и эмигрантов",
-        "en": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
-      },
-      "summary": {
-        "ru": "Кампания TAT «Путешествие по Таиланду за 100 бат» приглашает граждан Таиланда и иностранцев воспользоваться эксклюзивными предложениями путешествий в будние дни от более чем 700 туристических компаний по всей стране.",
-        "en": "TAT’s 100 Baht Travel Across Thailand campaign invites Thai nationals and expatriates to enjoy exclusive weekday travel offers from over 700 tourism businesses nationwide."
-      },
-      "original": {
-        "lang": "en",
-        "title": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
-      }
-    },
-    {
-      "id": "2026-12-tat-welcomes-star-voyager-cruise-to-krab",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "thailand",
-        "tourism",
-        "leisure"
-      ],
-      "date": "2026-12-07T04:26:25.000Z",
-      "link": "https://www.tatnews.org/2026/12/tat-welcomes-star-voyager-cruise-to-krabi-as-malaysia-charter-programme-targets-18000-visitors/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "ТАТ приветствует круиз Star Voyager в Краби, поскольку чартерная программа Малайзии рассчитана на 18 000 посетителей",
-        "en": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
-      },
-      "summary": {
-        "ru": "ТАТ приветствовала 2000 посетителей из Малайзии на борту Star Voyager в Краби, поскольку чартерная программа из девяти судов рассчитана на 18 000 прибытий на Пхукет и Краби к 22 декабря 2026 года.",
-        "en": "TAT welcomed 2,000 Malaysian visitors aboard Star Voyager in Krabi as a nine-sailing charter programme targets 18,000 arrivals to Phuket and Krabi by 22 December 2026."
-      },
-      "original": {
-        "lang": "en",
-        "title": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
-      }
-    },
-    {
-      "id": "featured-2026-12-11-tomorrowland-boosts-pattaya-",
-      "source": "khaosod-pattaya",
+      "id": "news-pattaya-elderly-french-man-drowns-pattaya-p",
+      "source": "thaiger-pattaya",
       "official": false,
       "tags": [
         "pattaya",
         "thailand",
-        "tourism",
-        "event",
-        "money",
-        "leisure"
+        "leisure",
+        "safety"
       ],
-      "date": "2026-12-11T13:07:06.000Z",
-      "link": "https://www.khaosodenglish.com/featured/2026/12/11/tomorrowland-boosts-pattaya-hotel-occupancy-to-90-with-6-billion-baht-in-economic-impact-forecast/",
-      "image": "images/news/ebb7f322898a.jpg",
+      "date": "2026-12-17T06:30:38.000Z",
+      "link": "https://thethaiger.com/news/pattaya/elderly-french-man-drowns-pattaya-pool",
+      "image": "images/news/289046309f7f.jpg",
       "lang": "en",
       "title": {
-        "ru": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast",
-        "en": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast"
+        "ru": "Elderly French man dies after drowning in Pattaya swimming pool",
+        "en": "Elderly French man dies after drowning in Pattaya swimming pool"
       },
       "summary": {
-        "ru": "Festivalgoers filled roads around Wisdom Valley on opening day, as Thai and international fans arrived for the first full-scale Tomorrowland festival in Asia.",
-        "en": "Festivalgoers filled roads around Wisdom Valley on opening day, as Thai and international fans arrived for the first full-scale Tomorrowland festival in Asia."
+        "ru": "Elderly French man dies after drowning in Pattaya swimming pool Legacy An elderly French man died after drowning in a Pattaya swimming pool on December 15, despite several hours of efforts by rescuers and doctors to revive him.",
+        "en": "Elderly French man dies after drowning in Pattaya swimming pool Legacy An elderly French man died after drowning in a Pattaya swimming pool on December 15, despite several hours of efforts by rescuers and doctors to revive him."
       },
       "original": {
         "lang": "en",
-        "title": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast"
+        "title": "Elderly French man dies after drowning in Pattaya swimming pool"
       }
     },
     {
@@ -471,33 +148,6 @@
       "original": {
         "lang": "en",
         "title": "Tomorrowland taxi fares face backlash over steep prices"
-      }
-    },
-    {
-      "id": "news-2026-12-16-six-hour-suvarnabhumi-immigratio",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "visa",
-        "transport"
-      ],
-      "date": "2026-12-16T09:41:09.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/16/six-hour-suvarnabhumi-immigration-wait-cctv-shows-japanese-traveller-queued-for-13-minutes/",
-      "image": "images/news/65b7294e9b84.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "«Шестичасовое» иммиграционное ожидание в Суварнабхуми? Видеонаблюдение показало, что японский путешественник простоял в очереди 13 минут",
-        "en": "‘Six-hour’ Suvarnabhumi immigration wait? CCTV shows Japanese traveller queued for 13 minutes"
-      },
-      "summary": {
-        "ru": "БАНГКОК – Заявление японского путешественника о том, что он провел шесть часов в ожидании прохождения иммиграционного контроля в аэропорту Суварнабхуми, опровергается кадрами с камер видеонаблюдения, опубликованными сотрудниками иммиграционной службы Таиланда. На видео видно, что он простоял в очереди 13 минут.",
-        "en": "BANGKOK — A Japanese traveller’s claim that he spent six hours waiting to clear immigration at Suvarnabhumi Airport has been contradicted by CCTV footage released by Thai immigration officials. The video shows he queued for 13 minutes."
-      },
-      "original": {
-        "lang": "en",
-        "title": "‘Six-hour’ Suvarnabhumi immigration wait? CCTV shows Japanese traveller queued for 13 minutes"
       }
     },
     {
@@ -558,111 +208,6 @@
       }
     },
     {
-      "id": "news-2026-12-15-bangkok-man-arrested-for-stabbin",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "weather",
-        "leisure",
-        "safety"
-      ],
-      "date": "2026-12-15T03:58:23.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/15/bangkok-man-arrested-for-stabbing-ex-girlfriends-australian-boyfriend-in-pattaya/",
-      "image": "images/news/70432461107c.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya",
-        "en": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya"
-      },
-      "summary": {
-        "ru": "CHONBURI — 14 December 2026, A 26-year-old Bangkok man was arrested after allegedly stabbing his ex-girlfriend’s Australian boyfriend during a confrontation in Pattaya, claiming he had been challenged to settle their dispute in person.",
-        "en": "CHONBURI — 14 December 2026, A 26-year-old Bangkok man was arrested after allegedly stabbing his ex-girlfriend’s Australian boyfriend during a confrontation in Pattaya, claiming he had been challenged to settle their dispute in person."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya"
-      }
-    },
-    {
-      "id": "news-crimecourtscalamity-2026-12-09-dutch-touris",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "tourism",
-        "leisure",
-        "safety"
-      ],
-      "date": "2026-12-09T07:09:52.000Z",
-      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/09/dutch-tourist-punches-swedish-man-in-dispute-over-boxing-machine-in-pattaya/",
-      "image": "images/news/558e7af56ba8.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Dutch tourist punches Swedish man in dispute over boxing machine in Pattaya",
-        "en": "Dutch tourist punches Swedish man in dispute over boxing machine in Pattaya"
-      },
-      "summary": {
-        "ru": "A Dutch tourist punched a Swedish man during a dispute over a coin-operated boxing machine at a Pattaya bar early on Wednesday, leaving him with a head injury, police said.",
-        "en": "A Dutch tourist punched a Swedish man during a dispute over a coin-operated boxing machine at a Pattaya bar early on Wednesday, leaving him with a head injury, police said."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Dutch tourist punches Swedish man in dispute over boxing machine in Pattaya"
-      }
-    },
-    {
-      "id": "news-crimecourtscalamity-2026-12-11-korean-man-d",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "safety"
-      ],
-      "date": "2026-12-11T13:41:07.000Z",
-      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/11/korean-man-detained-after-womans-body-found-in-pattaya-condo/",
-      "image": "images/news/fc2b72718fd5.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Korean man detained after woman’s body found in Pattaya condo",
-        "en": "Korean man detained after woman’s body found in Pattaya condo"
-      },
-      "summary": {
-        "ru": "Police are investigating a suspected homicide after a woman’s body was discovered in a 30th-floor apartment on Phra Tamnak Hill. The suspect allegedly fled in a BMW and rammed a police vehicle before being detained.",
-        "en": "Police are investigating a suspected homicide after a woman’s body was discovered in a 30th-floor apartment on Phra Tamnak Hill. The suspect allegedly fled in a BMW and rammed a police vehicle before being detained."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Korean man detained after woman’s body found in Pattaya condo"
-      }
-    },
-    {
-      "id": "thailand-politics-3373791-prachachat-in-turmoil-",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "visa"
-      ],
-      "date": "2026-12-16T22:35:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/politics/3373791/prachachat-in-turmoil-after-govt-exit",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Прачачат в смятении после ухода правительства",
-        "en": "Prachachat in turmoil after govt exit"
-      },
-      "summary": {
-        "ru": "Партия Прачачат погрузилась в хаос после того, как высокопоставленный деятель Ван Мухамад Нур Матха объявил о своей отставке из-за решения выйти из коалиционного правительства, обнажив углубляющийся раскол по поводу политического направления партии и ее будущего...",
-        "en": "The Prachachat Party has been thrown into turmoil after senior figure Wan Muhamad Noor Matha announced his resignation over its decision to withdraw from the coalition government, exposing a deepening rift over the party's political direction and its future…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Prachachat in turmoil after govt exit"
-      }
-    },
-    {
       "id": "news-pattaya-tomorrowland-motorcycle-crash-patta",
       "source": "thaiger-pattaya",
       "official": false,
@@ -688,59 +233,6 @@
       "original": {
         "lang": "en",
         "title": "Four injured in motorcycle crash near Tomorrowland entrance"
-      }
-    },
-    {
-      "id": "news-pattaya-bangkok-man-held-australian-stabbed",
-      "source": "thaiger-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "event",
-        "leisure",
-        "safety"
-      ],
-      "date": "2026-12-15T07:07:44.000Z",
-      "link": "https://thethaiger.com/news/pattaya/bangkok-man-held-australian-stabbed-pattaya-jomtien-bar",
-      "image": "images/news/50cf5fafc186.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Bangkok man held after stabbing Australian man outside Pattaya bar",
-        "en": "Bangkok man held after stabbing Australian man outside Pattaya bar"
-      },
-      "summary": {
-        "ru": "Bangkok man held after stabbing Australian man outside Pattaya bar Legacy Police detained a 26 year old Thai man for stabbing an Australian man during a confrontation on a road outside a bar in Pattaya on December 14.",
-        "en": "Bangkok man held after stabbing Australian man outside Pattaya bar Legacy Police detained a 26 year old Thai man for stabbing an Australian man during a confrontation on a road outside a bar in Pattaya on December 14."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Bangkok man held after stabbing Australian man outside Pattaya bar"
-      }
-    },
-    {
-      "id": "life-2026-12-17-rescue-volunteers-hunt-for-escap",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "leisure"
-      ],
-      "date": "2026-12-17T02:39:50.000Z",
-      "link": "https://www.khaosodenglish.com/life/2026/12/17/rescue-volunteers-hunt-for-escaped-capybaras-in-pai/",
-      "image": "images/news/c4d986e09326.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Волонтеры-спасатели охотятся за сбежавшими капибарами в Пае",
-        "en": "Rescue volunteers hunt for escaped capybaras in Pai"
-      },
-      "summary": {
-        "ru": "МАЭ ХОНСОН — 16 декабря 2026 г. Добровольцы-спасатели в районе Пай начали поиск двух капибар, сбежавших из вольера, успешно поймав одну, в то время как другая осталась на свободе.",
-        "en": "MAE HONG SON — 16 December 2026, Rescue volunteers in Pai district launched a search for two capybaras that escaped from their enclosure, successfully capturing one while the other remained on the loose."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Rescue volunteers hunt for escaped capybaras in Pai"
       }
     }
   ]
