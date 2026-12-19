@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-18T01:59:51.784Z",
+  "version": 14,
+  "updatedAt": "2026-12-19T01:57:28.733Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -96,6 +96,353 @@
   ],
   "items": [
     {
+      "id": "2026-12-18-f0-9f-8f-ab-f0-9f-93-9a-e0-b8-84-e0-b",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "tourism"
+      ],
+      "date": "2026-12-18T10:00:14.000Z",
+      "link": "https://pattaya.go.th/2026/12/18/%f0%9f%8f%ab%f0%9f%93%9a%e0%b8%84%e0%b8%81%e0%b8%81-%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a8%e0%b8%b6%e0%b8%81%e0%b8%a9%e0%b8%b2%e0%b8%aa%e0%b8%a0%e0%b8%b2%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87/",
+      "image": "images/news/d09f19e4ef13.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "คกก.การศึกษาสภาเมืองพัทยา เดินหน้ายกระดับวิชาการ-สืบสานประเพณีไทย เตรียมพร้อมเจ้าภาพทักษะวิชาการ ปี 72",
+        "en": "คกก.การศึกษาสภาเมืองพัทยา เดินหน้ายกระดับวิชาการ-สืบสานประเพณีไทย เตรียมพร้อมเจ้าภาพทักษะวิชาการ ปี 72"
+      },
+      "summary": {
+        "ru": "(18 ธ.ค. 2026) เวลา 13.30 น. นายบรรจง บัณฑูรประยุกต์ ประธานคณะกรรมการการศึกษาสภาเมืองพัทยา เป็นประธานการประชุมคณะกรรมการการศึกษาสภาเมืองพัทยา ครั้งที่ 5/2026 โดยมีสมาชิกสภาเมืองพัทยาในคณะกรรมการฯ และหัวหน้าส่วนราชการที่เกี่ยวข้องเข้าร่วมประชุมอย่างพร้อมเพรียง…",
+        "en": "(18 ธ.ค. 2026) เวลา 13.30 น. นายบรรจง บัณฑูรประยุกต์ ประธานคณะกรรมการการศึกษาสภาเมืองพัทยา เป็นประธานการประชุมคณะกรรมการการศึกษาสภาเมืองพัทยา ครั้งที่ 5/2026 โดยมีสมาชิกสภาเมืองพัทยาในคณะกรรมการฯ และหัวหน้าส่วนราชการที่เกี่ยวข้องเข้าร่วมประชุมอย่างพร้อมเพรียง…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "คกก.การศึกษาสภาเมืองพัทยา เดินหน้ายกระดับวิชาการ-สืบสานประเพณีไทย เตรียมพร้อมเจ้าภาพทักษะวิชาการ ปี 72"
+      }
+    },
+    {
+      "id": "2026-12-18-f0-9f-91-a8-f0-9f-8f-bb-f0-9f-92-bc-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "weather"
+      ],
+      "date": "2026-12-18T09:43:28.000Z",
+      "link": "https://pattaya.go.th/2026/12/18/%f0%9f%91%a8%f0%9f%8f%bb%f0%9f%92%bc%e2%9c%92%ef%b8%8f%e0%b8%99%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9e/",
+      "image": "images/news/5b1615af5698.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "นายกเมืองพัทยาพร้อมขานรับนโยบายมหาดไทย เดินหน้าแก้ปัญหาฝุ่น PM 2.5 ขยะพิษ และคุมเข้มความปลอดภัยรับเทศกาลปีใหม่ 2027",
+        "en": "นายกเมืองพัทยาพร้อมขานรับนโยบายมหาดไทย เดินหน้าแก้ปัญหาฝุ่น PM 2.5 ขยะพิษ และคุมเข้มความปลอดภัยรับเทศกาลปีใหม่ 2027"
+      },
+      "summary": {
+        "ru": "(18 ธ.ค. 2026) เวลา 09.00 น. ที่ห้องประชุม 132 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายเกียรติศักดิ์ ศรีวงษ์ชัย ปลัดเมืองพัทยา เข้าร่วมการประชุมขับเคลื่อนภารกิจสำคัญของกระทรวงมหาดไทย ผ่านระบบวีดิทัศน์ทางไกล (VCS) โดยมีนายอนุทิน…",
+        "en": "(18 ธ.ค. 2026) เวลา 09.00 น. ที่ห้องประชุม 132 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายเกียรติศักดิ์ ศรีวงษ์ชัย ปลัดเมืองพัทยา เข้าร่วมการประชุมขับเคลื่อนภารกิจสำคัญของกระทรวงมหาดไทย ผ่านระบบวีดิทัศน์ทางไกล (VCS) โดยมีนายอนุทิน…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "นายกเมืองพัทยาพร้อมขานรับนโยบายมหาดไทย เดินหน้าแก้ปัญหาฝุ่น PM 2.5 ขยะพิษ และคุมเข้มความปลอดภัยรับเทศกาลปีใหม่ 2570"
+      }
+    },
+    {
+      "id": "2026-12-tomorrowland-thailand-2026-generates-ove",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "thailand",
+        "event",
+        "money"
+      ],
+      "date": "2026-12-15T09:35:00.000Z",
+      "link": "https://www.tatnews.org/2026/12/tomorrowland-thailand-2026-generates-over-5-billion-baht-in-economic-impact/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact",
+        "en": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact"
+      },
+      "summary": {
+        "ru": "Tomorrowland Thailand 2026 generated more than 5 billion Baht in economic impact and recorded over 200,000 attendances at Wisdom Valley, Pattaya.",
+        "en": "Tomorrowland Thailand 2026 generated more than 5 billion Baht in economic impact and recorded over 200,000 attendances at Wisdom Valley, Pattaya."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Tomorrowland Thailand 2026 generates over 5 billion Baht in economic impact"
+      }
+    },
+    {
+      "id": "2026-12-thailand-makes-history-with-the-debut-of",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "thailand",
+        "event",
+        "money"
+      ],
+      "date": "2026-12-12T05:47:57.000Z",
+      "link": "https://www.tatnews.org/2026/12/thailand-makes-history-with-the-debut-of-tomorrowland-thailand-2026/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Thailand makes history with the debut of Tomorrowland Thailand 2026",
+        "en": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
+      },
+      "summary": {
+        "ru": "Tomorrowland Thailand 2026 marks Asia’s first full-scale edition of the world-renowned electronic dance music festival. The sold-out event in Pattaya showcases distinctive Thai cultural experiences through TAT’s Amazing Thailand activities and supports the…",
+        "en": "Tomorrowland Thailand 2026 marks Asia’s first full-scale edition of the world-renowned electronic dance music festival. The sold-out event in Pattaya showcases distinctive Thai cultural experiences through TAT’s Amazing Thailand activities and supports the…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
+      }
+    },
+    {
+      "id": "2026-12-18-f0-9f-91-a8-f0-9f-8f-bb-f0-9f-92-bc-f",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya"
+      ],
+      "date": "2026-12-18T09:53:44.000Z",
+      "link": "https://pattaya.go.th/2026/12/18/%f0%9f%91%a8%f0%9f%8f%bb%f0%9f%92%bc%f0%9f%a6%bd%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%a1%e0%b8%ad/",
+      "image": "images/news/dad78da43742.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "เมืองพัทยารับมอบรถเข็นวีลแชร์ 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด ส่งต่อความช่วยเหลือสู่ผู้ป่วย ผู้พิการ และผู้สูงอายุในพื้นที่",
+        "en": "เมืองพัทยารับมอบรถเข็นวีลแชร์ 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด ส่งต่อความช่วยเหลือสู่ผู้ป่วย ผู้พิการ และผู้สูงอายุในพื้นที่"
+      },
+      "summary": {
+        "ru": "(18 ธ.ค. 2026) เวลา 11.00 น. ที่บริเวณชั้น 1 อาคารศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานในการรับมอบรถเข็นวีลแชร์ จำนวน 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด โดยมีนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา…",
+        "en": "(18 ธ.ค. 2026) เวลา 11.00 น. ที่บริเวณชั้น 1 อาคารศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานในการรับมอบรถเข็นวีลแชร์ จำนวน 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด โดยมีนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "เมืองพัทยารับมอบรถเข็นวีลแชร์ 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด ส่งต่อความช่วยเหลือสู่ผู้ป่วย ผู้พิการ และผู้สูงอายุในพื้นที่"
+      }
+    },
+    {
+      "id": "2026-12-18-e0-b8-99-e0-b8-b2-e0-b8-a2-e0-b8-81-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya"
+      ],
+      "date": "2026-12-18T06:48:40.000Z",
+      "link": "https://pattaya.go.th/2026/12/18/%e0%b8%99%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b8%9c%e0%b8%a5/",
+      "image": "images/news/37a1ec33a122.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "นายกเมืองพัทยารับฟังผลสำเร็จ “พัทยามาราธอน” เดินหน้าพัฒนาสู่มาตรฐานระดับสากล",
+        "en": "นายกเมืองพัทยารับฟังผลสำเร็จ “พัทยามาราธอน” เดินหน้าพัฒนาสู่มาตรฐานระดับสากล"
+      },
+      "summary": {
+        "ru": "(17 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ นายกฤษณะ บุญสวัสดิ์ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้องให้การต้อนรับนายกอบเกียรติ…",
+        "en": "(17 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ นายกฤษณะ บุญสวัสดิ์ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้องให้การต้อนรับนายกอบเกียรติ…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "นายกเมืองพัทยารับฟังผลสำเร็จ “พัทยามาราธอน” เดินหน้าพัฒนาสู่มาตรฐานระดับสากล"
+      }
+    },
+    {
+      "id": "2026-12-tat-welcomes-launch-of-sass-first-ever-d",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "transport",
+        "leisure"
+      ],
+      "date": "2026-12-11T07:15:26.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-welcomes-launch-of-sass-first-ever-direct-flights-to-krabi-and-phuket/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket",
+        "en": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
+      },
+      "summary": {
+        "ru": "TAT welcomes SAS’s first direct flights from Copenhagen to Krabi and Phuket, adding up to 1,500 inbound seats weekly this winter. An executive familiarisation trip showcases wellness, nature and distinctive community experiences to Scandinavian travel…",
+        "en": "TAT welcomes SAS’s first direct flights from Copenhagen to Krabi and Phuket, adding up to 1,500 inbound seats weekly this winter. An executive familiarisation trip showcases wellness, nature and distinctive community experiences to Scandinavian travel…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
+      }
+    },
+    {
+      "id": "2026-12-vijit-chao-phraya-2026-delivers-5-44-bil",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "event",
+        "money",
+        "leisure"
+      ],
+      "date": "2026-12-15T08:32:00.000Z",
+      "link": "https://www.tatnews.org/2026/12/vijit-chao-phraya-2026-delivers-5-44-billion-baht-boost-to-the-thai-economy/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy",
+        "en": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy"
+      },
+      "summary": {
+        "ru": "Vijit Chao Phraya 2026 drew over 2.46 million attendees and generated an estimated 5.44 billion Baht in economic impact. The 31-day Bangkok festival combined riverside light art, cultural performances and technology, driving spending on hotels, dining…",
+        "en": "Vijit Chao Phraya 2026 drew over 2.46 million attendees and generated an estimated 5.44 billion Baht in economic impact. The 31-day Bangkok festival combined riverside light art, cultural performances and technology, driving spending on hotels, dining…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy"
+      }
+    },
+    {
+      "id": "2026-12-tat-launches-100-baht-travel-across-thai",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "money"
+      ],
+      "date": "2026-12-04T08:00:26.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-launches-100-baht-travel-across-thailand-campaign-with-travel-deals-for-thais-and-expats/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats",
+        "en": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
+      },
+      "summary": {
+        "ru": "TAT’s 100 Baht Travel Across Thailand campaign invites Thai nationals and expatriates to enjoy exclusive weekday travel offers from over 700 tourism businesses nationwide.",
+        "en": "TAT’s 100 Baht Travel Across Thailand campaign invites Thai nationals and expatriates to enjoy exclusive weekday travel offers from over 700 tourism businesses nationwide."
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
+      }
+    },
+    {
+      "id": "2026-12-tat-welcomes-star-voyager-cruise-to-krab",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "leisure"
+      ],
+      "date": "2026-12-07T04:26:25.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-welcomes-star-voyager-cruise-to-krabi-as-malaysia-charter-programme-targets-18000-visitors/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors",
+        "en": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
+      },
+      "summary": {
+        "ru": "TAT welcomed 2,000 Malaysian visitors aboard Star Voyager in Krabi as a nine-sailing charter programme targets 18,000 arrivals to Phuket and Krabi by 22 December 2026.",
+        "en": "TAT welcomed 2,000 Malaysian visitors aboard Star Voyager in Krabi as a nine-sailing charter programme targets 18,000 arrivals to Phuket and Krabi by 22 December 2026."
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
+      }
+    },
+    {
+      "id": "2026-12-18-e0-b8-9e-e0-b8-b1-e0-b8-97-e0-b8-a2-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "tourism"
+      ],
+      "date": "2026-12-18T09:55:30.000Z",
+      "link": "https://pattaya.go.th/2026/12/18/%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%84%e0%b8%a1%e0%b9%88%e0%b8%ab%e0%b8%a2%e0%b8%b8%e0%b8%94%e0%b8%9e%e0%b8%b1%e0%b8%92%e0%b8%99%e0%b8%b2-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%97/",
+      "image": "images/news/24a19376e633.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "พัทยาไม่หยุดพัฒนา! เปิดทางเทคโนโลยี Cloud – AI ยกระดับเมืองท่องเที่ยวอัจฉริยะ",
+        "en": "พัทยาไม่หยุดพัฒนา! เปิดทางเทคโนโลยี Cloud – AI ยกระดับเมืองท่องเที่ยวอัจฉริยะ"
+      },
+      "summary": {
+        "ru": "(18 ธันวาคม 2026) นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานรับฟังการนำเสนอแนวทางการนำเทคโนโลยีคลาวด์ (Cloud) ปัญญาประดิษฐ์ (AI) และข้อมูลเชิงพื้นที่ (Geospatial) มาประยุกต์ใช้เพื่อเพิ่มประสิทธิภาพการบริหารจัดการภาครัฐและพัฒนาเมืองอัจฉริยะ (Smart City)…",
+        "en": "(18 ธันวาคม 2026) นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานรับฟังการนำเสนอแนวทางการนำเทคโนโลยีคลาวด์ (Cloud) ปัญญาประดิษฐ์ (AI) และข้อมูลเชิงพื้นที่ (Geospatial) มาประยุกต์ใช้เพื่อเพิ่มประสิทธิภาพการบริหารจัดการภาครัฐและพัฒนาเมืองอัจฉริยะ (Smart City)…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "พัทยาไม่หยุดพัฒนา! เปิดทางเทคโนโลยี Cloud – AI ยกระดับเมืองท่องเที่ยวอัจฉริยะ"
+      }
+    },
+    {
+      "id": "news-pattaya-tomorrowland-thailand-organiser-awa",
+      "source": "thaiger-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "event",
+        "money",
+        "leisure"
+      ],
+      "date": "2026-12-18T09:18:56.000Z",
+      "link": "https://thethaiger.com/news/pattaya/tomorrowland-thailand-organiser-awaits-payment-from-tat",
+      "image": "images/news/991814397882.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT",
+        "en": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT"
+      },
+      "summary": {
+        "ru": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT Legacy The organiser of Tomorrowland Thailand reportedly has yet to receive confirmation from the Tourism Authority of Thailand (TAT) regarding a second payment of 158 million baht…",
+        "en": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT Legacy The organiser of Tomorrowland Thailand reportedly has yet to receive confirmation from the Tourism Authority of Thailand (TAT) regarding a second payment of 158 million baht…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT"
+      }
+    },
+    {
+      "id": "2026-12-18-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "weather"
+      ],
+      "date": "2026-12-18T08:50:16.000Z",
+      "link": "https://pattaya.go.th/2026/12/18/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b8%a2%e0%b8%87%e0%b8%aa/",
+      "image": "images/news/6ad02211cea6.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "เมืองพัทยารับฟังเสียงสภา วางทิศทางสิ่งแวดล้อม2027–2031 ชูจัดการขยะเป็นวาระสำคัญ",
+        "en": "เมืองพัทยารับฟังเสียงสภา วางทิศทางสิ่งแวดล้อม2027–2031 ชูจัดการขยะเป็นวาระสำคัญ"
+      },
+      "summary": {
+        "ru": "(18 ธันวาคม 2026) นายไพรวัลย์ อารมณ์ชื่น ประธานสภาเมืองพัทยา พร้อมด้วยสมาชิกสภาเมืองพัทยา ในฐานะคณะกรรมการการรักษาความสะอาดและสิ่งแวดล้อม ร่วมให้สัมภาษณ์แก่ที่ปรึกษาโครงการจัดทำแผนแม่บทการจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมเมืองพัทยา (2027–2031)…",
+        "en": "(18 ธันวาคม 2026) นายไพรวัลย์ อารมณ์ชื่น ประธานสภาเมืองพัทยา พร้อมด้วยสมาชิกสภาเมืองพัทยา ในฐานะคณะกรรมการการรักษาความสะอาดและสิ่งแวดล้อม ร่วมให้สัมภาษณ์แก่ที่ปรึกษาโครงการจัดทำแผนแม่บทการจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมเมืองพัทยา (2027–2031)…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "เมืองพัทยารับฟังเสียงสภา วางทิศทางสิ่งแวดล้อมปี 2570–2574 ชูจัดการขยะเป็นวาระสำคัญ"
+      }
+    },
+    {
       "id": "news-pattaya-elderly-french-man-drowns-pattaya-p",
       "source": "thaiger-pattaya",
       "official": false,
@@ -123,31 +470,113 @@
       }
     },
     {
-      "id": "news-pattaya-tomorrowland-taxi-fares-pattaya-bac",
-      "source": "thaiger-pattaya",
+      "id": "featured-2026-12-11-tomorrowland-boosts-pattaya-",
+      "source": "khaosod-pattaya",
       "official": false,
       "tags": [
         "pattaya",
         "thailand",
-        "transport",
+        "tourism",
         "event",
-        "money"
+        "money",
+        "leisure"
       ],
-      "date": "2026-12-11T02:21:28.000Z",
-      "link": "https://thethaiger.com/news/pattaya/tomorrowland-taxi-fares-pattaya-backlash",
-      "image": "images/news/74a66a634f46.jpg",
+      "date": "2026-12-11T13:07:06.000Z",
+      "link": "https://www.khaosodenglish.com/featured/2026/12/11/tomorrowland-boosts-pattaya-hotel-occupancy-to-90-with-6-billion-baht-in-economic-impact-forecast/",
+      "image": "images/news/ebb7f322898a.jpg",
       "lang": "en",
       "title": {
-        "ru": "Тарифы на такси в «Tomorrowland» вызвали волну критики из-за высоких цен",
-        "en": "Tomorrowland taxi fares face backlash over steep prices"
+        "ru": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast",
+        "en": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast"
       },
       "summary": {
-        "ru": "Тарифы на такси в Tomorrowland столкнулись с негативной реакцией из-за высоких цен. Наследие Табличка с тарифами на такси, по сообщениям, установленная возле места проведения Tomorrowland в Таиланде, вызвала критику в Интернете за рекламу поездок в центральную Паттайю по цене 1200 бат и в аэропорт Дон Муанг по цене 4000 бат.",
-        "en": "Tomorrowland taxi fares face backlash over steep prices Legacy A taxi fare sign reportedly displayed near the Tomorrowland Thailand venue has drawn criticism online for advertising trips to central Pattaya at 1,200 baht and Don Mueang Airport at 4,000 baht."
+        "ru": "Festivalgoers filled roads around Wisdom Valley on opening day, as Thai and international fans arrived for the first full-scale Tomorrowland festival in Asia.",
+        "en": "Festivalgoers filled roads around Wisdom Valley on opening day, as Thai and international fans arrived for the first full-scale Tomorrowland festival in Asia."
       },
       "original": {
         "lang": "en",
-        "title": "Tomorrowland taxi fares face backlash over steep prices"
+        "title": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast"
+      }
+    },
+    {
+      "id": "tourism-2026-12-18-tat-clarifies-tomorrowland-fu",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "event",
+        "money",
+        "leisure"
+      ],
+      "date": "2026-12-18T10:52:56.000Z",
+      "link": "https://www.khaosodenglish.com/tourism/2026/12/18/tat-clarifies-tomorrowland-funding-says-remaining-40-million-baht-pending/",
+      "image": "images/news/a693065a1335.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "TAT clarifies Tomorrowland funding, says remaining 40 million baht pending",
+        "en": "TAT clarifies Tomorrowland funding, says remaining 40 million baht pending"
+      },
+      "summary": {
+        "ru": "BANGKOK — 18 December 2026, The Tourism Authority of Thailand (TAT) has issued a statement clarifying its financial support for Tomorrowland Thailand 2026, confirming that 160 million baht was paid before the festival, while the remaining 40 million baht is…",
+        "en": "BANGKOK — 18 December 2026, The Tourism Authority of Thailand (TAT) has issued a statement clarifying its financial support for Tomorrowland Thailand 2026, confirming that 160 million baht was paid before the festival, while the remaining 40 million baht is…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT clarifies Tomorrowland funding, says remaining 40 million baht pending"
+      }
+    },
+    {
+      "id": "tourism-2026-12-18-airasia-and-transport-co-laun",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "transport",
+        "money"
+      ],
+      "date": "2026-12-18T10:20:53.000Z",
+      "link": "https://www.khaosodenglish.com/tourism/2026/12/18/airasia-and-transport-co-launch-bus-to-air-don-mueang-laos-service-starting-at-2500-baht/",
+      "image": "images/news/d83914dc222c.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "AirAsia and Transport Co. launch Bus to Air Don Mueang-Laos service starting at 2,500 baht",
+        "en": "AirAsia and Transport Co. launch Bus to Air Don Mueang-Laos service starting at 2,500 baht"
+      },
+      "summary": {
+        "ru": "BANGKOK — 18 December 2026, AirAsia teams up with BKS to launch Bus to Air connecting flights to buses from Isan to Laos starting at 2,500 baht from 1 February 2027. Thai AirAsia and Transport Co.",
+        "en": "BANGKOK — 18 December 2026, AirAsia teams up with BKS to launch Bus to Air connecting flights to buses from Isan to Laos starting at 2,500 baht from 1 February 2027. Thai AirAsia and Transport Co."
+      },
+      "original": {
+        "lang": "en",
+        "title": "AirAsia and Transport Co. launch Bus to Air Don Mueang-Laos service starting at 2,500 baht"
+      }
+    },
+    {
+      "id": "news-transpo-2026-12-18-thailand-to-launch-onlin",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "weather"
+      ],
+      "date": "2026-12-18T08:59:26.000Z",
+      "link": "https://www.khaosodenglish.com/news/transpo/2026/12/18/thailand-to-launch-online-driving-licence-renewal-on-30-december/",
+      "image": "images/news/5923a2d6c6ec.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Thailand to launch online driving licence renewal on 30 December",
+        "en": "Thailand to launch online driving licence renewal on 30 December"
+      },
+      "summary": {
+        "ru": "BANGKOK — 17 December 2026, Eligible drivers will be able to renew their Thai driving licences online from 30 December and have the new cards delivered to their homes, the government says.",
+        "en": "BANGKOK — 17 December 2026, Eligible drivers will be able to renew their Thai driving licences online from 30 December and have the new cards delivered to their homes, the government says."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thailand to launch online driving licence renewal on 30 December"
       }
     },
     {
@@ -208,31 +637,111 @@
       }
     },
     {
-      "id": "news-pattaya-tomorrowland-motorcycle-crash-patta",
-      "source": "thaiger-pattaya",
+      "id": "news-2026-12-15-bangkok-man-arrested-for-stabbin",
+      "source": "khaosod-pattaya",
       "official": false,
       "tags": [
         "pattaya",
         "thailand",
         "tourism",
-        "event",
+        "weather",
+        "leisure",
         "safety"
       ],
-      "date": "2026-12-15T08:23:50.000Z",
-      "link": "https://thethaiger.com/news/pattaya/tomorrowland-motorcycle-crash-pattaya",
-      "image": "images/news/03437c7e6232.jpg",
+      "date": "2026-12-15T03:58:23.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/15/bangkok-man-arrested-for-stabbing-ex-girlfriends-australian-boyfriend-in-pattaya/",
+      "image": "images/news/70432461107c.jpg",
       "lang": "en",
       "title": {
-        "ru": "Four injured in motorcycle crash near Tomorrowland entrance",
-        "en": "Four injured in motorcycle crash near Tomorrowland entrance"
+        "ru": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya",
+        "en": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya"
       },
       "summary": {
-        "ru": "Four injured in motorcycle crash near Tomorrowland entrance Legacy Four people, including a pregnant Taiwanese woman and a Thai motorcycle taxi driver, were injured in a motorcycle crash near the entrance to Tomorrowland outside Pattaya on December 13.",
-        "en": "Four injured in motorcycle crash near Tomorrowland entrance Legacy Four people, including a pregnant Taiwanese woman and a Thai motorcycle taxi driver, were injured in a motorcycle crash near the entrance to Tomorrowland outside Pattaya on December 13."
+        "ru": "CHONBURI — 14 December 2026, A 26-year-old Bangkok man was arrested after allegedly stabbing his ex-girlfriend’s Australian boyfriend during a confrontation in Pattaya, claiming he had been challenged to settle their dispute in person.",
+        "en": "CHONBURI — 14 December 2026, A 26-year-old Bangkok man was arrested after allegedly stabbing his ex-girlfriend’s Australian boyfriend during a confrontation in Pattaya, claiming he had been challenged to settle their dispute in person."
       },
       "original": {
         "lang": "en",
-        "title": "Four injured in motorcycle crash near Tomorrowland entrance"
+        "title": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya"
+      }
+    },
+    {
+      "id": "news-crimecourtscalamity-2026-12-11-korean-man-d",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "safety"
+      ],
+      "date": "2026-12-11T13:41:07.000Z",
+      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/11/korean-man-detained-after-womans-body-found-in-pattaya-condo/",
+      "image": "images/news/fc2b72718fd5.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Korean man detained after woman’s body found in Pattaya condo",
+        "en": "Korean man detained after woman’s body found in Pattaya condo"
+      },
+      "summary": {
+        "ru": "Police are investigating a suspected homicide after a woman’s body was discovered in a 30th-floor apartment on Phra Tamnak Hill. The suspect allegedly fled in a BMW and rammed a police vehicle before being detained.",
+        "en": "Police are investigating a suspected homicide after a woman’s body was discovered in a 30th-floor apartment on Phra Tamnak Hill. The suspect allegedly fled in a BMW and rammed a police vehicle before being detained."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Korean man detained after woman’s body found in Pattaya condo"
+      }
+    },
+    {
+      "id": "news-2026-12-17-russian-streamer-arrested-after-",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "visa",
+        "transport",
+        "leisure",
+        "safety"
+      ],
+      "date": "2026-12-17T03:57:50.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/17/russian-streamer-arrested-after-throwing-bottle-at-woman-during-pattaya-livestream/",
+      "image": "images/news/ca170c09ea95.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream",
+        "en": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
+      },
+      "summary": {
+        "ru": "SAMUT PRAKAN — 17 December 2026, A Russian streamer known as Big Boy has been arrested after a video showed him throwing a liquor bottle at a woman during a livestream at a Pattaya pool villa.",
+        "en": "SAMUT PRAKAN — 17 December 2026, A Russian streamer known as Big Boy has been arrested after a video showed him throwing a liquor bottle at a woman during a livestream at a Pattaya pool villa."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
+      }
+    },
+    {
+      "id": "thailand-general-3375000-6000-approved-for-jobs-",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "weather"
+      ],
+      "date": "2026-12-19T00:10:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3375000/6000-approved-for-jobs-after-govt-exam-scandal",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "6,000 approved for jobs after govt exam scandal",
+        "en": "6,000 approved for jobs after govt exam scandal"
+      },
+      "summary": {
+        "ru": "Nearly 6,000 candidates who passed local government recruitment examinations without cheating have secured civil service positions in the fifth round of appointments following a cheating scandal, Deputy Interior Minister Worasit Liangprasit said.",
+        "en": "Nearly 6,000 candidates who passed local government recruitment examinations without cheating have secured civil service positions in the fifth round of appointments following a cheating scandal, Deputy Interior Minister Worasit Liangprasit said."
+      },
+      "original": {
+        "lang": "en",
+        "title": "6,000 approved for jobs after govt exam scandal"
       }
     }
   ]
