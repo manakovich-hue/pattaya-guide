@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-19T01:57:28.733Z",
+  "version": 15,
+  "updatedAt": "2026-12-20T01:44:28.823Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -499,84 +499,58 @@
       }
     },
     {
-      "id": "tourism-2026-12-18-tat-clarifies-tomorrowland-fu",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "event",
-        "money",
-        "leisure"
-      ],
-      "date": "2026-12-18T10:52:56.000Z",
-      "link": "https://www.khaosodenglish.com/tourism/2026/12/18/tat-clarifies-tomorrowland-funding-says-remaining-40-million-baht-pending/",
-      "image": "images/news/a693065a1335.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "TAT clarifies Tomorrowland funding, says remaining 40 million baht pending",
-        "en": "TAT clarifies Tomorrowland funding, says remaining 40 million baht pending"
-      },
-      "summary": {
-        "ru": "BANGKOK — 18 December 2026, The Tourism Authority of Thailand (TAT) has issued a statement clarifying its financial support for Tomorrowland Thailand 2026, confirming that 160 million baht was paid before the festival, while the remaining 40 million baht is…",
-        "en": "BANGKOK — 18 December 2026, The Tourism Authority of Thailand (TAT) has issued a statement clarifying its financial support for Tomorrowland Thailand 2026, confirming that 160 million baht was paid before the festival, while the remaining 40 million baht is…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "TAT clarifies Tomorrowland funding, says remaining 40 million baht pending"
-      }
-    },
-    {
-      "id": "tourism-2026-12-18-airasia-and-transport-co-laun",
+      "id": "life-arts-2026-12-19-chinese-sea-goddess-mazu-fl",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
         "tourism",
         "transport",
-        "money"
+        "event",
+        "leisure"
       ],
-      "date": "2026-12-18T10:20:53.000Z",
-      "link": "https://www.khaosodenglish.com/tourism/2026/12/18/airasia-and-transport-co-launch-bus-to-air-don-mueang-laos-service-starting-at-2500-baht/",
-      "image": "images/news/d83914dc222c.jpg",
+      "date": "2026-12-19T09:16:39.000Z",
+      "link": "https://www.khaosodenglish.com/life/arts/2026/12/19/chinese-sea-goddess-mazu-flies-to-thailand-with-her-own-boarding-pass-and-vip-treatment/",
+      "image": "images/news/ef7ceb2332d7.jpg",
       "lang": "en",
       "title": {
-        "ru": "AirAsia and Transport Co. launch Bus to Air Don Mueang-Laos service starting at 2,500 baht",
-        "en": "AirAsia and Transport Co. launch Bus to Air Don Mueang-Laos service starting at 2,500 baht"
+        "ru": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment",
+        "en": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment"
       },
       "summary": {
-        "ru": "BANGKOK — 18 December 2026, AirAsia teams up with BKS to launch Bus to Air connecting flights to buses from Isan to Laos starting at 2,500 baht from 1 February 2027. Thai AirAsia and Transport Co.",
-        "en": "BANGKOK — 18 December 2026, AirAsia teams up with BKS to launch Bus to Air connecting flights to buses from Isan to Laos starting at 2,500 baht from 1 February 2027. Thai AirAsia and Transport Co."
+        "ru": "BANGKOK — A statue of Mazu, the Chinese goddess of the sea, from her original shrine on Meizhou Island in China’s Fujian province arrived in Thailand on Friday, travelling aboard a commercial flight with her own boarding pass, designated seat and special…",
+        "en": "BANGKOK — A statue of Mazu, the Chinese goddess of the sea, from her original shrine on Meizhou Island in China’s Fujian province arrived in Thailand on Friday, travelling aboard a commercial flight with her own boarding pass, designated seat and special…"
       },
       "original": {
         "lang": "en",
-        "title": "AirAsia and Transport Co. launch Bus to Air Don Mueang-Laos service starting at 2,500 baht"
+        "title": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment"
       }
     },
     {
-      "id": "news-transpo-2026-12-18-thailand-to-launch-onlin",
+      "id": "life-animal-2026-12-19-leatherback-turtle-nest-w",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
         "tourism",
-        "weather"
+        "weather",
+        "leisure"
       ],
-      "date": "2026-12-18T08:59:26.000Z",
-      "link": "https://www.khaosodenglish.com/news/transpo/2026/12/18/thailand-to-launch-online-driving-licence-renewal-on-30-december/",
-      "image": "images/news/5923a2d6c6ec.jpg",
+      "date": "2026-12-19T09:58:25.000Z",
+      "link": "https://www.khaosodenglish.com/life/animal/2026/12/19/leatherback-turtle-nest-with-126-eggs-found-on-phang-nga-beach/",
+      "image": "images/news/7d4ec6dc2042.jpg",
       "lang": "en",
       "title": {
-        "ru": "Thailand to launch online driving licence renewal on 30 December",
-        "en": "Thailand to launch online driving licence renewal on 30 December"
+        "ru": "Leatherback turtle nest with 126 eggs found on Phang Nga beach",
+        "en": "Leatherback turtle nest with 126 eggs found on Phang Nga beach"
       },
       "summary": {
-        "ru": "BANGKOK — 17 December 2026, Eligible drivers will be able to renew their Thai driving licences online from 30 December and have the new cards delivered to their homes, the government says.",
-        "en": "BANGKOK — 17 December 2026, Eligible drivers will be able to renew their Thai driving licences online from 30 December and have the new cards delivered to their homes, the government says."
+        "ru": "PHANG NGA — 19 December 2026, a leatherback turtle nest containing 126 eggs has been discovered on Bo Dan Beach in Thai Mueang district, marking the third nest of the season.",
+        "en": "PHANG NGA — 19 December 2026, a leatherback turtle nest containing 126 eggs has been discovered on Bo Dan Beach in Thai Mueang district, marking the third nest of the season."
       },
       "original": {
         "lang": "en",
-        "title": "Thailand to launch online driving licence renewal on 30 December"
+        "title": "Leatherback turtle nest with 126 eggs found on Phang Nga beach"
       }
     },
     {
@@ -666,6 +640,31 @@
       }
     },
     {
+      "id": "thailand-general-3375534-thailand-pushes-for-new",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "visa"
+      ],
+      "date": "2026-12-19T22:19:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3375534/thailand-pushes-for-new-nong-khailaos-railway-bridge-by-2030",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Thailand pushes for new Nong Khai-Laos railway bridge by 2030",
+        "en": "Thailand pushes for new Nong Khai-Laos railway bridge by 2030"
+      },
+      "summary": {
+        "ru": "Thailand is pushing for a new Nong Khai-Vientiane railway bridge by 2030 to expand cross-border rail capacity and boost trade links with Laos and China.",
+        "en": "Thailand is pushing for a new Nong Khai-Vientiane railway bridge by 2030 to expand cross-border rail capacity and boost trade links with Laos and China."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thailand pushes for new Nong Khai-Laos railway bridge by 2030"
+      }
+    },
+    {
       "id": "news-crimecourtscalamity-2026-12-11-korean-man-d",
       "source": "khaosod-pattaya",
       "official": false,
@@ -721,27 +720,31 @@
       }
     },
     {
-      "id": "thailand-general-3375000-6000-approved-for-jobs-",
-      "source": "bangkokpost",
+      "id": "news-pattaya-tomorrowland-motorcycle-crash-patta",
+      "source": "thaiger-pattaya",
       "official": false,
       "tags": [
-        "weather"
+        "pattaya",
+        "thailand",
+        "tourism",
+        "event",
+        "safety"
       ],
-      "date": "2026-12-19T00:10:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3375000/6000-approved-for-jobs-after-govt-exam-scandal",
-      "image": "",
+      "date": "2026-12-15T08:23:50.000Z",
+      "link": "https://thethaiger.com/news/pattaya/tomorrowland-motorcycle-crash-pattaya",
+      "image": "images/news/03437c7e6232.jpg",
       "lang": "en",
       "title": {
-        "ru": "6,000 approved for jobs after govt exam scandal",
-        "en": "6,000 approved for jobs after govt exam scandal"
+        "ru": "Four injured in motorcycle crash near Tomorrowland entrance",
+        "en": "Four injured in motorcycle crash near Tomorrowland entrance"
       },
       "summary": {
-        "ru": "Nearly 6,000 candidates who passed local government recruitment examinations without cheating have secured civil service positions in the fifth round of appointments following a cheating scandal, Deputy Interior Minister Worasit Liangprasit said.",
-        "en": "Nearly 6,000 candidates who passed local government recruitment examinations without cheating have secured civil service positions in the fifth round of appointments following a cheating scandal, Deputy Interior Minister Worasit Liangprasit said."
+        "ru": "Four injured in motorcycle crash near Tomorrowland entrance Legacy Four people, including a pregnant Taiwanese woman and a Thai motorcycle taxi driver, were injured in a motorcycle crash near the entrance to Tomorrowland outside Pattaya on December 13.",
+        "en": "Four injured in motorcycle crash near Tomorrowland entrance Legacy Four people, including a pregnant Taiwanese woman and a Thai motorcycle taxi driver, were injured in a motorcycle crash near the entrance to Tomorrowland outside Pattaya on December 13."
       },
       "original": {
         "lang": "en",
-        "title": "6,000 approved for jobs after govt exam scandal"
+        "title": "Four injured in motorcycle crash near Tomorrowland entrance"
       }
     }
   ]
