@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updatedAt": "2026-12-20T01:44:28.823Z",
+  "version": 16,
+  "updatedAt": "2026-12-21T01:55:43.841Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -499,58 +499,31 @@
       }
     },
     {
-      "id": "life-arts-2026-12-19-chinese-sea-goddess-mazu-fl",
-      "source": "khaosod",
+      "id": "thailand-general-3375945-phuket-eyes-6-billion-b",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
         "thailand",
         "tourism",
-        "transport",
         "event",
+        "money",
         "leisure"
       ],
-      "date": "2026-12-19T09:16:39.000Z",
-      "link": "https://www.khaosodenglish.com/life/arts/2026/12/19/chinese-sea-goddess-mazu-flies-to-thailand-with-her-own-boarding-pass-and-vip-treatment/",
-      "image": "images/news/ef7ceb2332d7.jpg",
+      "date": "2026-12-20T22:14:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3375945/phuket-eyes-6-billion-baht-new-year-tourism-windfall",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment",
-        "en": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment"
+        "ru": "Phuket eyes 6 billion baht New Year tourism windfall",
+        "en": "Phuket eyes 6 billion baht New Year tourism windfall"
       },
       "summary": {
-        "ru": "BANGKOK — A statue of Mazu, the Chinese goddess of the sea, from her original shrine on Meizhou Island in China’s Fujian province arrived in Thailand on Friday, travelling aboard a commercial flight with her own boarding pass, designated seat and special…",
-        "en": "BANGKOK — A statue of Mazu, the Chinese goddess of the sea, from her original shrine on Meizhou Island in China’s Fujian province arrived in Thailand on Friday, travelling aboard a commercial flight with her own boarding pass, designated seat and special…"
+        "ru": "Phuket expects to welcome more than 286,000 visitors and generate 6.13 billion baht in tourism revenue over the New Year holiday, buoyed by strong hotel bookings and countdown events.",
+        "en": "Phuket expects to welcome more than 286,000 visitors and generate 6.13 billion baht in tourism revenue over the New Year holiday, buoyed by strong hotel bookings and countdown events."
       },
       "original": {
         "lang": "en",
-        "title": "Chinese sea goddess Mazu flies to Thailand with her own boarding pass and VIP treatment"
-      }
-    },
-    {
-      "id": "life-animal-2026-12-19-leatherback-turtle-nest-w",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "weather",
-        "leisure"
-      ],
-      "date": "2026-12-19T09:58:25.000Z",
-      "link": "https://www.khaosodenglish.com/life/animal/2026/12/19/leatherback-turtle-nest-with-126-eggs-found-on-phang-nga-beach/",
-      "image": "images/news/7d4ec6dc2042.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Leatherback turtle nest with 126 eggs found on Phang Nga beach",
-        "en": "Leatherback turtle nest with 126 eggs found on Phang Nga beach"
-      },
-      "summary": {
-        "ru": "PHANG NGA — 19 December 2026, a leatherback turtle nest containing 126 eggs has been discovered on Bo Dan Beach in Thai Mueang district, marking the third nest of the season.",
-        "en": "PHANG NGA — 19 December 2026, a leatherback turtle nest containing 126 eggs has been discovered on Bo Dan Beach in Thai Mueang district, marking the third nest of the season."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Leatherback turtle nest with 126 eggs found on Phang Nga beach"
+        "title": "Phuket eyes 6 billion baht New Year tourism windfall"
       }
     },
     {
@@ -640,28 +613,29 @@
       }
     },
     {
-      "id": "thailand-general-3375534-thailand-pushes-for-new",
+      "id": "thailand-general-3375930-fire-watch-steps-up-as-",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "thailand",
-        "visa"
+        "weather",
+        "leisure",
+        "safety"
       ],
-      "date": "2026-12-19T22:19:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3375534/thailand-pushes-for-new-nong-khailaos-railway-bridge-by-2030",
+      "date": "2026-12-20T22:11:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3375930/fire-watch-steps-up-as-dry-season-nears",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Thailand pushes for new Nong Khai-Laos railway bridge by 2030",
-        "en": "Thailand pushes for new Nong Khai-Laos railway bridge by 2030"
+        "ru": "Fire watch steps up as dry season nears",
+        "en": "Fire watch steps up as dry season nears"
       },
       "summary": {
-        "ru": "Thailand is pushing for a new Nong Khai-Vientiane railway bridge by 2030 to expand cross-border rail capacity and boost trade links with Laos and China.",
-        "en": "Thailand is pushing for a new Nong Khai-Vientiane railway bridge by 2030 to expand cross-border rail capacity and boost trade links with Laos and China."
+        "ru": "The government is stepping up wildfire monitoring and prevention efforts ahead of the 2027 dry season amid forecasts of a severe drought linked to a Super El Ni&ntilde;o, which could increase the risk of fires and worsen PM2.5 pollution.",
+        "en": "The government is stepping up wildfire monitoring and prevention efforts ahead of the 2027 dry season amid forecasts of a severe drought linked to a Super El Ni&ntilde;o, which could increase the risk of fires and worsen PM2.5 pollution."
       },
       "original": {
         "lang": "en",
-        "title": "Thailand pushes for new Nong Khai-Laos railway bridge by 2030"
+        "title": "Fire watch steps up as dry season nears"
       }
     },
     {
@@ -687,6 +661,33 @@
       "original": {
         "lang": "en",
         "title": "Korean man detained after woman’s body found in Pattaya condo"
+      }
+    },
+    {
+      "id": "news-2026-12-20-police-open-two-investigations-o",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "transport",
+        "money",
+        "safety"
+      ],
+      "date": "2026-12-20T09:46:25.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/20/police-open-two-investigations-over-alleged-2-million-baht-demand-in-kan-jom-palang-foundation-case/",
+      "image": "images/news/3cc581091079.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Police open two investigations over alleged 2-million-baht demand in Kan Jom Palang foundation case",
+        "en": "Police open two investigations over alleged 2-million-baht demand in Kan Jom Palang foundation case"
+      },
+      "summary": {
+        "ru": "BANGKOK — 20 December 2026, Thung Song Hong police have formed an investigation team to handle two separate cases arising from an alleged demand for 2 million baht in exchange for help clearing a woman and her husband of involvement in a case concerning the…",
+        "en": "BANGKOK — 20 December 2026, Thung Song Hong police have formed an investigation team to handle two separate cases arising from an alleged demand for 2 million baht in exchange for help clearing a woman and her husband of involvement in a case concerning the…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Police open two investigations over alleged 2-million-baht demand in Kan Jom Palang foundation case"
       }
     },
     {
