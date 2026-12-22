@@ -1,69 +1,69 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-21T01:55:29.863Z",
+  "version": 11,
+  "updatedAt": "2026-12-22T03:43:54.836Z",
   "rates": {
     "base": "THB",
     "RUB": 2.423,
-    "USD": 0.02921,
-    "EUR": 0.02734,
-    "GBP": 0.02285,
-    "CNY": 0.1966,
-    "ILS": 0.09699,
-    "AUD": 0.04517,
-    "JPY": 4.722,
-    "KRW": 39.33,
-    "updatedAt": "2026-12-21T01:55:29.694Z"
+    "USD": 0.02926,
+    "EUR": 0.02735,
+    "GBP": 0.0229,
+    "CNY": 0.1964,
+    "ILS": 0.09728,
+    "AUD": 0.04512,
+    "JPY": 4.731,
+    "KRW": 39.02,
+    "updatedAt": "2026-12-22T03:43:54.613Z"
   },
   "weather": {
     "lat": 12.9236,
     "lon": 100.8825,
     "daily": [
       {
-        "date": "2026-12-21",
-        "code": 2,
-        "tmax": 29,
-        "tmin": 23,
-        "rain": 0
-      },
-      {
         "date": "2026-12-22",
         "code": 3,
         "tmax": 30,
-        "tmin": 21,
+        "tmin": 22,
         "rain": 0
       },
       {
         "date": "2026-12-23",
         "code": 3,
-        "tmax": 32,
+        "tmax": 31,
         "tmin": 23,
         "rain": 0
       },
       {
         "date": "2026-12-24",
         "code": 3,
-        "tmax": 32,
+        "tmax": 31,
         "tmin": 23,
         "rain": 0
       },
       {
         "date": "2026-12-25",
-        "code": 1,
-        "tmax": 33,
-        "tmin": 25,
-        "rain": 0
+        "code": 51,
+        "tmax": 32,
+        "tmin": 24,
+        "rain": 1
       },
       {
         "date": "2026-12-26",
         "code": 3,
-        "tmax": 31,
-        "tmin": 24,
+        "tmax": 30,
+        "tmin": 25,
         "rain": 0
       },
       {
         "date": "2026-12-27",
-        "code": 1,
+        "code": 3,
         "tmax": 29,
+        "tmin": 22,
+        "rain": 0
+      },
+      {
+        "date": "2026-12-28",
+        "code": 1,
+        "tmax": 30,
         "tmin": 21,
         "rain": 0
       }

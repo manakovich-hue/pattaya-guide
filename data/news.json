@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-21T01:55:43.841Z",
+  "version": 17,
+  "updatedAt": "2026-12-22T03:44:34.357Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -96,6 +96,85 @@
   ],
   "items": [
     {
+      "id": "2026-12-22-e2-9b-85-ef-b8-8f-e0-b8-a3-e0-b8-b2-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "weather"
+      ],
+      "date": "2026-12-22T02:25:49.000Z",
+      "link": "https://pattaya.go.th/2026/12/22/%e2%9b%85%ef%b8%8f%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%a0%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b9%83%e0%b8%99-67/",
+      "image": "images/news/be80227be66d.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น.",
+        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น."
+      },
+      "summary": {
+        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 9.09 ไมโครกรัม/ลบ.ม.",
+        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 9.09 ไมโครกรัม/ลบ.ม."
+      },
+      "original": {
+        "lang": "th",
+        "title": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2569 เมื่อเวลา 06.00 น."
+      }
+    },
+    {
+      "id": "2026-12-21-f0-9f-93-a2-e2-9b-91-ef-b8-8f-e0-b9-8",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "tourism",
+        "leisure"
+      ],
+      "date": "2026-12-21T08:33:30.000Z",
+      "link": "https://pattaya.go.th/2026/12/21/%f0%9f%93%a2%e2%9b%91%ef%b8%8f%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9c%e0%b8%99%e0%b8%b6%e0%b8%81%e0%b8%81%e0%b8%b3%e0%b8%a5%e0%b8%b1/",
+      "image": "images/news/7871ea95fb50.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "เมืองพัทยาผนึกกำลัง 5 ภาคีเครือข่าย ชวนร่วมฝึกทักษะช่วยชีวิต ในโครงการ “CPR on the Beach 2026” 23 ธ.ค.นี้ ณ แหลมบาลีฮาย",
+        "en": "เมืองพัทยาผนึกกำลัง 5 ภาคีเครือข่าย ชวนร่วมฝึกทักษะช่วยชีวิต ในโครงการ “CPR on the Beach 2026” 23 ธ.ค.นี้ ณ แหลมบาลีฮาย"
+      },
+      "summary": {
+        "ru": "เมืองพัทยา ร่วมกับองค์การบริหารส่วนจังหวัดชลบุรี, สถาบันการแพทย์ฉุกเฉินแห่งชาติ (สพฉ.), รพ.กรุงเทพพัทยา และมูลนิธิสว่างบริบูรณ์ฯ ขอเชิญชวนประชาชนและนักท่องเที่ยวสมัครเข้าร่วมโครงการ “CPR on the Beach 2026” ปีที่ 2…",
+        "en": "เมืองพัทยา ร่วมกับองค์การบริหารส่วนจังหวัดชลบุรี, สถาบันการแพทย์ฉุกเฉินแห่งชาติ (สพฉ.), รพ.กรุงเทพพัทยา และมูลนิธิสว่างบริบูรณ์ฯ ขอเชิญชวนประชาชนและนักท่องเที่ยวสมัครเข้าร่วมโครงการ “CPR on the Beach 2026” ปีที่ 2…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "เมืองพัทยาผนึกกำลัง 5 ภาคีเครือข่าย ชวนร่วมฝึกทักษะช่วยชีวิต ในโครงการ “CPR on the Beach 2026” 23 ธ.ค.นี้ ณ แหลมบาลีฮาย"
+      }
+    },
+    {
+      "id": "2026-12-21-f0-9f-a4-9c-f0-9f-8f-bb-f0-9f-a4-9b-f",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "tourism"
+      ],
+      "date": "2026-12-21T06:14:49.000Z",
+      "link": "https://pattaya.go.th/2026/12/21/%f0%9f%a4%9c%f0%9f%8f%bb%f0%9f%a4%9b%f0%9f%8f%bb%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1-2/",
+      "image": "images/news/4025e9b929fc.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "เมืองพัทยาเตรียมทัพนักกีฬา! ลุยศึกกีฬานักเรียน อปท. ครั้งที่ 41 ชิงชัยระดับประเทศ “แม่ระมิงค์เกมส์” จ.เชียงใหม่",
+        "en": "เมืองพัทยาเตรียมทัพนักกีฬา! ลุยศึกกีฬานักเรียน อปท. ครั้งที่ 41 ชิงชัยระดับประเทศ “แม่ระมิงค์เกมส์” จ.เชียงใหม่"
+      },
+      "summary": {
+        "ru": "(21 ธ.ค. 2026) เวลา 09.30 น. นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา มอบหมาย ดร.สุรีย์ วรรณา ผู้อำนวยการสำนักการศึกษา เป็นประธานในการประชุมเตรียมความพร้อมการส่งนักกีฬาเข้าร่วมการแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่นแห่งประเทศไทย ครั้งที่ 41…",
+        "en": "(21 ธ.ค. 2026) เวลา 09.30 น. นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา มอบหมาย ดร.สุรีย์ วรรณา ผู้อำนวยการสำนักการศึกษา เป็นประธานในการประชุมเตรียมความพร้อมการส่งนักกีฬาเข้าร่วมการแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่นแห่งประเทศไทย ครั้งที่ 41…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "เมืองพัทยาเตรียมทัพนักกีฬา! ลุยศึกกีฬานักเรียน อปท. ครั้งที่ 41 ชิงชัยระดับประเทศ “แม่ระมิงค์เกมส์” จ.เชียงใหม่"
+      }
+    },
+    {
       "id": "2026-12-18-f0-9f-8f-ab-f0-9f-93-9a-e0-b8-84-e0-b",
       "source": "pattaya-city",
       "official": true,
@@ -122,29 +201,86 @@
       }
     },
     {
-      "id": "2026-12-18-f0-9f-91-a8-f0-9f-8f-bb-f0-9f-92-bc-e",
+      "id": "2026-12-21-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
       "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
         "pattaya",
-        "weather"
+        "leisure"
       ],
-      "date": "2026-12-18T09:43:28.000Z",
-      "link": "https://pattaya.go.th/2026/12/18/%f0%9f%91%a8%f0%9f%8f%bb%f0%9f%92%bc%e2%9c%92%ef%b8%8f%e0%b8%99%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9e/",
-      "image": "images/news/5b1615af5698.jpg",
+      "date": "2026-12-21T07:21:08.000Z",
+      "link": "https://pattaya.go.th/2026/12/21/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%aa%e0%b8%b9%e0%b9%88-smart-city/",
+      "image": "images/news/406308138509.jpg",
       "lang": "th",
       "title": {
-        "ru": "นายกเมืองพัทยาพร้อมขานรับนโยบายมหาดไทย เดินหน้าแก้ปัญหาฝุ่น PM 2.5 ขยะพิษ และคุมเข้มความปลอดภัยรับเทศกาลปีใหม่ 2027",
-        "en": "นายกเมืองพัทยาพร้อมขานรับนโยบายมหาดไทย เดินหน้าแก้ปัญหาฝุ่น PM 2.5 ขยะพิษ และคุมเข้มความปลอดภัยรับเทศกาลปีใหม่ 2027"
+        "ru": "เมืองพัทยาเดินหน้าสู่ Smart City! บริษัท SeatOS เสนอแนวคิด Smart Pier ยกระดับท่าเรือแหลมบาลีฮาย",
+        "en": "เมืองพัทยาเดินหน้าสู่ Smart City! บริษัท SeatOS เสนอแนวคิด Smart Pier ยกระดับท่าเรือแหลมบาลีฮาย"
       },
       "summary": {
-        "ru": "(18 ธ.ค. 2026) เวลา 09.00 น. ที่ห้องประชุม 132 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายเกียรติศักดิ์ ศรีวงษ์ชัย ปลัดเมืองพัทยา เข้าร่วมการประชุมขับเคลื่อนภารกิจสำคัญของกระทรวงมหาดไทย ผ่านระบบวีดิทัศน์ทางไกล (VCS) โดยมีนายอนุทิน…",
-        "en": "(18 ธ.ค. 2026) เวลา 09.00 น. ที่ห้องประชุม 132 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายเกียรติศักดิ์ ศรีวงษ์ชัย ปลัดเมืองพัทยา เข้าร่วมการประชุมขับเคลื่อนภารกิจสำคัญของกระทรวงมหาดไทย ผ่านระบบวีดิทัศน์ทางไกล (VCS) โดยมีนายอนุทิน…"
+        "ru": "(21 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา คณะทำงานนายกเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้อง ให้การต้อนรับผู้แทนบริษัท…",
+        "en": "(21 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา คณะทำงานนายกเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้อง ให้การต้อนรับผู้แทนบริษัท…"
       },
       "original": {
         "lang": "th",
-        "title": "นายกเมืองพัทยาพร้อมขานรับนโยบายมหาดไทย เดินหน้าแก้ปัญหาฝุ่น PM 2.5 ขยะพิษ และคุมเข้มความปลอดภัยรับเทศกาลปีใหม่ 2570"
+        "title": "เมืองพัทยาเดินหน้าสู่ Smart City! บริษัท SeatOS เสนอแนวคิด Smart Pier ยกระดับท่าเรือแหลมบาลีฮาย"
+      }
+    },
+    {
+      "id": "2026-12-thailands-automated-border-control-avail",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "visa",
+        "transport"
+      ],
+      "date": "2026-12-21T06:06:00.000Z",
+      "link": "https://www.tatnews.org/2026/12/thailands-automated-border-control-available-at-three-international-airports-for-eligible-travellers-from-33-countries-and-territories/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Thailand’s Automated Border Control available at three international airports for eligible travellers from 33 countries and territories",
+        "en": "Thailand’s Automated Border Control available at three international airports for eligible travellers from 33 countries and territories"
+      },
+      "summary": {
+        "ru": "Eligible travellers from 33 countries and territories can use Automated Border Control at Suvarnabhumi, Don Mueang and Phuket airports. They must qualify for visa exemption, complete the Thailand Digital Arrival Card and have biometrics registered on their…",
+        "en": "Eligible travellers from 33 countries and territories can use Automated Border Control at Suvarnabhumi, Don Mueang and Phuket airports. They must qualify for visa exemption, complete the Thailand Digital Arrival Card and have biometrics registered on their…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thailand’s Automated Border Control available at three international airports for eligible travellers from 33 countries and territories"
+      }
+    },
+    {
+      "id": "2026-12-thailand-countdown-2027-lights-up-cities",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "thailand",
+        "event",
+        "leisure",
+        "safety"
+      ],
+      "date": "2026-12-21T03:42:32.000Z",
+      "link": "https://www.tatnews.org/2026/12/thailand-countdown-2027-lights-up-cities-and-coastlines-nationwide/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Thailand Countdown 2027 lights up cities and coastlines nationwide",
+        "en": "Thailand Countdown 2027 lights up cities and coastlines nationwide"
+      },
+      "summary": {
+        "ru": "Explore Thailand’s Countdown 2027 celebrations across Bangkok and the five regions. Discover riverside fireworks at ICONSIAM, live entertainment at One Bangkok, beach festivities in Pattaya, highland celebrations in Khao Kho and community gatherings from…",
+        "en": "Explore Thailand’s Countdown 2027 celebrations across Bangkok and the five regions. Discover riverside fireworks at ICONSIAM, live entertainment at One Bangkok, beach festivities in Pattaya, highland celebrations in Khao Kho and community gatherings from…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thailand Countdown 2027 lights up cities and coastlines nationwide"
       }
     },
     {
@@ -204,53 +340,28 @@
       }
     },
     {
-      "id": "2026-12-18-f0-9f-91-a8-f0-9f-8f-bb-f0-9f-92-bc-f",
+      "id": "2026-12-21-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
       "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
         "pattaya"
       ],
-      "date": "2026-12-18T09:53:44.000Z",
-      "link": "https://pattaya.go.th/2026/12/18/%f0%9f%91%a8%f0%9f%8f%bb%f0%9f%92%bc%f0%9f%a6%bd%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%a1%e0%b8%ad/",
-      "image": "images/news/dad78da43742.jpg",
+      "date": "2026-12-21T08:58:51.000Z",
+      "link": "https://pattaya.go.th/2026/12/21/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%ab%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b9%83%e0%b8%a2%e0%b8%aa%e0%b8%b8%e0%b8%82%e0%b8%a0%e0%b8%b2%e0%b8%9e-2/",
+      "image": "images/news/1281c1789eb1.jpg",
       "lang": "th",
       "title": {
-        "ru": "เมืองพัทยารับมอบรถเข็นวีลแชร์ 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด ส่งต่อความช่วยเหลือสู่ผู้ป่วย ผู้พิการ และผู้สูงอายุในพื้นที่",
-        "en": "เมืองพัทยารับมอบรถเข็นวีลแชร์ 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด ส่งต่อความช่วยเหลือสู่ผู้ป่วย ผู้พิการ และผู้สูงอายุในพื้นที่"
+        "ru": "เมืองพัทยาห่วงใยสุขภาพประชาชน! ส่งทีมสาธารณสุขฉีดวัคซีนไข้หวัดใหญ่ฟรีถึงชุมชน",
+        "en": "เมืองพัทยาห่วงใยสุขภาพประชาชน! ส่งทีมสาธารณสุขฉีดวัคซีนไข้หวัดใหญ่ฟรีถึงชุมชน"
       },
       "summary": {
-        "ru": "(18 ธ.ค. 2026) เวลา 11.00 น. ที่บริเวณชั้น 1 อาคารศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานในการรับมอบรถเข็นวีลแชร์ จำนวน 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด โดยมีนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา…",
-        "en": "(18 ธ.ค. 2026) เวลา 11.00 น. ที่บริเวณชั้น 1 อาคารศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานในการรับมอบรถเข็นวีลแชร์ จำนวน 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด โดยมีนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา…"
+        "ru": "(21 ธันวาคม 2026) ณ บริเวณซอยอรุโณทัย 11 ตึกสีเทา (น้าปัญญา) นายสัณณย์ชัย ผลลูกอินทร์ สมาชิกสภาเมืองพัทยา ลงพื้นที่ตรวจเยี่ยมและให้กำลังใจเจ้าหน้าที่ในการออกหน่วยให้บริการฉีดวัคซีนป้องกันโรคไข้หวัดใหญ่ฟรีแก่ประชาชนในชุมชน…",
+        "en": "(21 ธันวาคม 2026) ณ บริเวณซอยอรุโณทัย 11 ตึกสีเทา (น้าปัญญา) นายสัณณย์ชัย ผลลูกอินทร์ สมาชิกสภาเมืองพัทยา ลงพื้นที่ตรวจเยี่ยมและให้กำลังใจเจ้าหน้าที่ในการออกหน่วยให้บริการฉีดวัคซีนป้องกันโรคไข้หวัดใหญ่ฟรีแก่ประชาชนในชุมชน…"
       },
       "original": {
         "lang": "th",
-        "title": "เมืองพัทยารับมอบรถเข็นวีลแชร์ 100 คัน จากบริษัท โคปาคาบาน่า จอมเทียน จำกัด ส่งต่อความช่วยเหลือสู่ผู้ป่วย ผู้พิการ และผู้สูงอายุในพื้นที่"
-      }
-    },
-    {
-      "id": "2026-12-18-e0-b8-99-e0-b8-b2-e0-b8-a2-e0-b8-81-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya"
-      ],
-      "date": "2026-12-18T06:48:40.000Z",
-      "link": "https://pattaya.go.th/2026/12/18/%e0%b8%99%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b8%9c%e0%b8%a5/",
-      "image": "images/news/37a1ec33a122.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "นายกเมืองพัทยารับฟังผลสำเร็จ “พัทยามาราธอน” เดินหน้าพัฒนาสู่มาตรฐานระดับสากล",
-        "en": "นายกเมืองพัทยารับฟังผลสำเร็จ “พัทยามาราธอน” เดินหน้าพัฒนาสู่มาตรฐานระดับสากล"
-      },
-      "summary": {
-        "ru": "(17 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ นายกฤษณะ บุญสวัสดิ์ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้องให้การต้อนรับนายกอบเกียรติ…",
-        "en": "(17 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ นายกฤษณะ บุญสวัสดิ์ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้องให้การต้อนรับนายกอบเกียรติ…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "นายกเมืองพัทยารับฟังผลสำเร็จ “พัทยามาราธอน” เดินหน้าพัฒนาสู่มาตรฐานระดับสากล"
+        "title": "เมืองพัทยาห่วงใยสุขภาพประชาชน! ส่งทีมสาธารณสุขฉีดวัคซีนไข้หวัดใหญ่ฟรีถึงชุมชน"
       }
     },
     {
@@ -310,85 +421,6 @@
       }
     },
     {
-      "id": "2026-12-tat-launches-100-baht-travel-across-thai",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "thailand",
-        "tourism",
-        "money"
-      ],
-      "date": "2026-12-04T08:00:26.000Z",
-      "link": "https://www.tatnews.org/2026/12/tat-launches-100-baht-travel-across-thailand-campaign-with-travel-deals-for-thais-and-expats/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats",
-        "en": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
-      },
-      "summary": {
-        "ru": "TAT’s 100 Baht Travel Across Thailand campaign invites Thai nationals and expatriates to enjoy exclusive weekday travel offers from over 700 tourism businesses nationwide.",
-        "en": "TAT’s 100 Baht Travel Across Thailand campaign invites Thai nationals and expatriates to enjoy exclusive weekday travel offers from over 700 tourism businesses nationwide."
-      },
-      "original": {
-        "lang": "en",
-        "title": "TAT launches 100 Baht, Travel Across Thailand campaign with travel deals for Thais and expats"
-      }
-    },
-    {
-      "id": "2026-12-tat-welcomes-star-voyager-cruise-to-krab",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "thailand",
-        "tourism",
-        "leisure"
-      ],
-      "date": "2026-12-07T04:26:25.000Z",
-      "link": "https://www.tatnews.org/2026/12/tat-welcomes-star-voyager-cruise-to-krabi-as-malaysia-charter-programme-targets-18000-visitors/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors",
-        "en": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
-      },
-      "summary": {
-        "ru": "TAT welcomed 2,000 Malaysian visitors aboard Star Voyager in Krabi as a nine-sailing charter programme targets 18,000 arrivals to Phuket and Krabi by 22 December 2026.",
-        "en": "TAT welcomed 2,000 Malaysian visitors aboard Star Voyager in Krabi as a nine-sailing charter programme targets 18,000 arrivals to Phuket and Krabi by 22 December 2026."
-      },
-      "original": {
-        "lang": "en",
-        "title": "TAT welcomes Star Voyager cruise to Krabi as Malaysia charter programme targets 18,000 visitors"
-      }
-    },
-    {
-      "id": "2026-12-18-e0-b8-9e-e0-b8-b1-e0-b8-97-e0-b8-a2-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "tourism"
-      ],
-      "date": "2026-12-18T09:55:30.000Z",
-      "link": "https://pattaya.go.th/2026/12/18/%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%84%e0%b8%a1%e0%b9%88%e0%b8%ab%e0%b8%a2%e0%b8%b8%e0%b8%94%e0%b8%9e%e0%b8%b1%e0%b8%92%e0%b8%99%e0%b8%b2-%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%97/",
-      "image": "images/news/24a19376e633.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "พัทยาไม่หยุดพัฒนา! เปิดทางเทคโนโลยี Cloud – AI ยกระดับเมืองท่องเที่ยวอัจฉริยะ",
-        "en": "พัทยาไม่หยุดพัฒนา! เปิดทางเทคโนโลยี Cloud – AI ยกระดับเมืองท่องเที่ยวอัจฉริยะ"
-      },
-      "summary": {
-        "ru": "(18 ธันวาคม 2026) นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานรับฟังการนำเสนอแนวทางการนำเทคโนโลยีคลาวด์ (Cloud) ปัญญาประดิษฐ์ (AI) และข้อมูลเชิงพื้นที่ (Geospatial) มาประยุกต์ใช้เพื่อเพิ่มประสิทธิภาพการบริหารจัดการภาครัฐและพัฒนาเมืองอัจฉริยะ (Smart City)…",
-        "en": "(18 ธันวาคม 2026) นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานรับฟังการนำเสนอแนวทางการนำเทคโนโลยีคลาวด์ (Cloud) ปัญญาประดิษฐ์ (AI) และข้อมูลเชิงพื้นที่ (Geospatial) มาประยุกต์ใช้เพื่อเพิ่มประสิทธิภาพการบริหารจัดการภาครัฐและพัฒนาเมืองอัจฉริยะ (Smart City)…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "พัทยาไม่หยุดพัฒนา! เปิดทางเทคโนโลยี Cloud – AI ยกระดับเมืองท่องเที่ยวอัจฉริยะ"
-      }
-    },
-    {
       "id": "news-pattaya-tomorrowland-thailand-organiser-awa",
       "source": "thaiger-pattaya",
       "official": false,
@@ -415,31 +447,6 @@
       "original": {
         "lang": "en",
         "title": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT"
-      }
-    },
-    {
-      "id": "2026-12-18-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "weather"
-      ],
-      "date": "2026-12-18T08:50:16.000Z",
-      "link": "https://pattaya.go.th/2026/12/18/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9f%e0%b8%b1%e0%b8%87%e0%b9%80%e0%b8%aa%e0%b8%b5%e0%b8%a2%e0%b8%87%e0%b8%aa/",
-      "image": "images/news/6ad02211cea6.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยารับฟังเสียงสภา วางทิศทางสิ่งแวดล้อม2027–2031 ชูจัดการขยะเป็นวาระสำคัญ",
-        "en": "เมืองพัทยารับฟังเสียงสภา วางทิศทางสิ่งแวดล้อม2027–2031 ชูจัดการขยะเป็นวาระสำคัญ"
-      },
-      "summary": {
-        "ru": "(18 ธันวาคม 2026) นายไพรวัลย์ อารมณ์ชื่น ประธานสภาเมืองพัทยา พร้อมด้วยสมาชิกสภาเมืองพัทยา ในฐานะคณะกรรมการการรักษาความสะอาดและสิ่งแวดล้อม ร่วมให้สัมภาษณ์แก่ที่ปรึกษาโครงการจัดทำแผนแม่บทการจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมเมืองพัทยา (2027–2031)…",
-        "en": "(18 ธันวาคม 2026) นายไพรวัลย์ อารมณ์ชื่น ประธานสภาเมืองพัทยา พร้อมด้วยสมาชิกสภาเมืองพัทยา ในฐานะคณะกรรมการการรักษาความสะอาดและสิ่งแวดล้อม ร่วมให้สัมภาษณ์แก่ที่ปรึกษาโครงการจัดทำแผนแม่บทการจัดการทรัพยากรธรรมชาติและสิ่งแวดล้อมเมืองพัทยา (2027–2031)…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยารับฟังเสียงสภา วางทิศทางสิ่งแวดล้อมปี 2570–2574 ชูจัดการขยะเป็นวาระสำคัญ"
       }
     },
     {
@@ -499,31 +506,32 @@
       }
     },
     {
-      "id": "thailand-general-3375945-phuket-eyes-6-billion-b",
-      "source": "bangkokpost",
+      "id": "news-pattaya-indian-tourist-missing-scuba-dive-k",
+      "source": "thaiger-pattaya",
       "official": false,
       "tags": [
+        "pattaya",
         "thailand",
         "tourism",
-        "event",
-        "money",
-        "leisure"
+        "transport",
+        "leisure",
+        "safety"
       ],
-      "date": "2026-12-20T22:14:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3375945/phuket-eyes-6-billion-baht-new-year-tourism-windfall",
-      "image": "",
+      "date": "2026-12-21T07:02:30.000Z",
+      "link": "https://thethaiger.com/news/pattaya/indian-tourist-missing-scuba-dive-koh-larn-pattaya",
+      "image": "images/news/c1dbab5f20e1.jpg",
       "lang": "en",
       "title": {
-        "ru": "Phuket eyes 6 billion baht New Year tourism windfall",
-        "en": "Phuket eyes 6 billion baht New Year tourism windfall"
+        "ru": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn",
+        "en": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn"
       },
       "summary": {
-        "ru": "Phuket expects to welcome more than 286,000 visitors and generate 6.13 billion baht in tourism revenue over the New Year holiday, buoyed by strong hotel bookings and countdown events.",
-        "en": "Phuket expects to welcome more than 286,000 visitors and generate 6.13 billion baht in tourism revenue over the New Year holiday, buoyed by strong hotel bookings and countdown events."
+        "ru": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn Legacy A 31 year old Indian woman went missing during a scuba diving trip off Koh Larn near Pattaya on December 20 after the Thai staff member assigned to dive with her resurfaced alone.",
+        "en": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn Legacy A 31 year old Indian woman went missing during a scuba diving trip off Koh Larn near Pattaya on December 20 after the Thai staff member assigned to dive with her resurfaced alone."
       },
       "original": {
         "lang": "en",
-        "title": "Phuket eyes 6 billion baht New Year tourism windfall"
+        "title": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn"
       }
     },
     {
@@ -613,29 +621,30 @@
       }
     },
     {
-      "id": "thailand-general-3375930-fire-watch-steps-up-as-",
-      "source": "bangkokpost",
+      "id": "life-arts-2026-12-22-vietnamese-first-lady-visit",
+      "source": "khaosod",
       "official": false,
       "tags": [
-        "weather",
-        "leisure",
-        "safety"
+        "thailand",
+        "tourism",
+        "event",
+        "weather"
       ],
-      "date": "2026-12-20T22:11:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3375930/fire-watch-steps-up-as-dry-season-nears",
-      "image": "",
+      "date": "2026-12-22T00:21:27.000Z",
+      "link": "https://www.khaosodenglish.com/life/arts/2026/12/22/vietnamese-first-lady-visits-bangkok-to-mark-50-years-of-diplomatic-ties/",
+      "image": "images/news/1b19dd61d74d.jpg",
       "lang": "en",
       "title": {
-        "ru": "Fire watch steps up as dry season nears",
-        "en": "Fire watch steps up as dry season nears"
+        "ru": "Vietnamese first lady visits Bangkok to mark 50 years of diplomatic ties",
+        "en": "Vietnamese first lady visits Bangkok to mark 50 years of diplomatic ties"
       },
       "summary": {
-        "ru": "The government is stepping up wildfire monitoring and prevention efforts ahead of the 2027 dry season amid forecasts of a severe drought linked to a Super El Ni&ntilde;o, which could increase the risk of fires and worsen PM2.5 pollution.",
-        "en": "The government is stepping up wildfire monitoring and prevention efforts ahead of the 2027 dry season amid forecasts of a severe drought linked to a Super El Ni&ntilde;o, which could increase the risk of fires and worsen PM2.5 pollution."
+        "ru": "BANGKOK — Thananon Charnvirakul, wife of Thai Prime Minister Anutin Charnvirakul, welcomed Vietnamese first lady Ngo Phuong Ly to Bangkok for a cultural exchange event marking the 50th anniversary of diplomatic relations between Thailand and Vietnam.",
+        "en": "BANGKOK — Thananon Charnvirakul, wife of Thai Prime Minister Anutin Charnvirakul, welcomed Vietnamese first lady Ngo Phuong Ly to Bangkok for a cultural exchange event marking the 50th anniversary of diplomatic relations between Thailand and Vietnam."
       },
       "original": {
         "lang": "en",
-        "title": "Fire watch steps up as dry season nears"
+        "title": "Vietnamese first lady visits Bangkok to mark 50 years of diplomatic ties"
       }
     },
     {
@@ -664,30 +673,28 @@
       }
     },
     {
-      "id": "news-2026-12-20-police-open-two-investigations-o",
-      "source": "khaosod",
+      "id": "thailand-general-3376379-ministry-keeps-13-infla",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
         "thailand",
-        "transport",
-        "money",
-        "safety"
+        "money"
       ],
-      "date": "2026-12-20T09:46:25.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/20/police-open-two-investigations-over-alleged-2-million-baht-demand-in-kan-jom-palang-foundation-case/",
-      "image": "images/news/3cc581091079.jpg",
+      "date": "2026-12-21T21:41:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3376379/ministry-keeps-13-inflation-target",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Police open two investigations over alleged 2-million-baht demand in Kan Jom Palang foundation case",
-        "en": "Police open two investigations over alleged 2-million-baht demand in Kan Jom Palang foundation case"
+        "ru": "Ministry keeps 1-3% inflation target",
+        "en": "Ministry keeps 1-3% inflation target"
       },
       "summary": {
-        "ru": "BANGKOK — 20 December 2026, Thung Song Hong police have formed an investigation team to handle two separate cases arising from an alleged demand for 2 million baht in exchange for help clearing a woman and her husband of involvement in a case concerning the…",
-        "en": "BANGKOK — 20 December 2026, Thung Song Hong police have formed an investigation team to handle two separate cases arising from an alleged demand for 2 million baht in exchange for help clearing a woman and her husband of involvement in a case concerning the…"
+        "ru": "The Finance Ministry will ask the cabinet to acknowledge an unchanged inflation target of 1-3% for 2027 after agreeing on the range with the Bank of Thailand (BoT), Finance Minister Ekniti Nitithanprapas said.",
+        "en": "The Finance Ministry will ask the cabinet to acknowledge an unchanged inflation target of 1-3% for 2027 after agreeing on the range with the Bank of Thailand (BoT), Finance Minister Ekniti Nitithanprapas said."
       },
       "original": {
         "lang": "en",
-        "title": "Police open two investigations over alleged 2-million-baht demand in Kan Jom Palang foundation case"
+        "title": "Ministry keeps 1-3% inflation target"
       }
     },
     {
@@ -721,31 +728,27 @@
       }
     },
     {
-      "id": "news-pattaya-tomorrowland-motorcycle-crash-patta",
-      "source": "thaiger-pattaya",
+      "id": "thailand-general-3376494-smog-threat-up-as-winds",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "event",
-        "safety"
+        "weather"
       ],
-      "date": "2026-12-15T08:23:50.000Z",
-      "link": "https://thethaiger.com/news/pattaya/tomorrowland-motorcycle-crash-pattaya",
-      "image": "images/news/03437c7e6232.jpg",
+      "date": "2026-12-21T22:45:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3376494/smog-threat-up-as-winds-get-weaker",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Four injured in motorcycle crash near Tomorrowland entrance",
-        "en": "Four injured in motorcycle crash near Tomorrowland entrance"
+        "ru": "Smog threat up as winds get weaker",
+        "en": "Smog threat up as winds get weaker"
       },
       "summary": {
-        "ru": "Four injured in motorcycle crash near Tomorrowland entrance Legacy Four people, including a pregnant Taiwanese woman and a Thai motorcycle taxi driver, were injured in a motorcycle crash near the entrance to Tomorrowland outside Pattaya on December 13.",
-        "en": "Four injured in motorcycle crash near Tomorrowland entrance Legacy Four people, including a pregnant Taiwanese woman and a Thai motorcycle taxi driver, were injured in a motorcycle crash near the entrance to Tomorrowland outside Pattaya on December 13."
+        "ru": "The Pollution Control Department says PM2.5 levels remain within acceptable limits thanks to favourable winds, but warns that weaker air circulation will require renewed monitoring from Wednesday until Friday.",
+        "en": "The Pollution Control Department says PM2.5 levels remain within acceptable limits thanks to favourable winds, but warns that weaker air circulation will require renewed monitoring from Wednesday until Friday."
       },
       "original": {
         "lang": "en",
-        "title": "Four injured in motorcycle crash near Tomorrowland entrance"
+        "title": "Smog threat up as winds get weaker"
       }
     }
   ]
