@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-22T03:44:34.357Z",
+  "version": 18,
+  "updatedAt": "2026-12-23T03:11:15.762Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -96,6 +96,32 @@
   ],
   "items": [
     {
+      "id": "2026-12-22-f0-9f-a4-9d-f0-9f-8f-ab-e0-b9-80-e0-b",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "tourism"
+      ],
+      "date": "2026-12-22T08:04:48.000Z",
+      "link": "https://pattaya.go.th/2026/12/22/%f0%9f%a4%9d%f0%9f%8f%ab%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9c%e0%b8%99%e0%b8%b6%e0%b8%81%e0%b8%81%e0%b8%b3%e0%b8%a5%e0%b8%b1/",
+      "image": "images/news/0385484e2bae.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "​เมืองพัทยาผนึกกำลังวิทยาลัยเทคโนโลยีพระมหาไถ่ฯ หนุนงบ 1 ล้านบาท สร้างโอกาสทางการศึกษาและอาชีพที่มั่นคงแก่คนพิการ",
+        "en": "​เมืองพัทยาผนึกกำลังวิทยาลัยเทคโนโลยีพระมหาไถ่ฯ หนุนงบ 1 ล้านบาท สร้างโอกาสทางการศึกษาและอาชีพที่มั่นคงแก่คนพิการ"
+      },
+      "summary": {
+        "ru": "​(22 ธ.ค. 2026) เวลา 10.30 น. นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนายบรรลือ กุลละวณิชย์ สมาชิกสภาเมืองพัทยา และเจ้าหน้าที่สำนักสวัสดิการสังคม พร้อมด้วยหน่วยงานที่เกี่ยวข้อง เข้าร่วมประชุมคณะกรรมการบริหารสถานศึกษา ครั้งที่ 1 ภาคเรียนที่ 2…",
+        "en": "​(22 ธ.ค. 2026) เวลา 10.30 น. นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนายบรรลือ กุลละวณิชย์ สมาชิกสภาเมืองพัทยา และเจ้าหน้าที่สำนักสวัสดิการสังคม พร้อมด้วยหน่วยงานที่เกี่ยวข้อง เข้าร่วมประชุมคณะกรรมการบริหารสถานศึกษา ครั้งที่ 1 ภาคเรียนที่ 2…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "​เมืองพัทยาผนึกกำลังวิทยาลัยเทคโนโลยีพระมหาไถ่ฯ หนุนงบ 1 ล้านบาท สร้างโอกาสทางการศึกษาและอาชีพที่มั่นคงแก่คนพิการ"
+      }
+    },
+    {
       "id": "2026-12-22-e2-9b-85-ef-b8-8f-e0-b8-a3-e0-b8-b2-e",
       "source": "pattaya-city",
       "official": true,
@@ -172,32 +198,6 @@
       "original": {
         "lang": "th",
         "title": "เมืองพัทยาเตรียมทัพนักกีฬา! ลุยศึกกีฬานักเรียน อปท. ครั้งที่ 41 ชิงชัยระดับประเทศ “แม่ระมิงค์เกมส์” จ.เชียงใหม่"
-      }
-    },
-    {
-      "id": "2026-12-18-f0-9f-8f-ab-f0-9f-93-9a-e0-b8-84-e0-b",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "tourism"
-      ],
-      "date": "2026-12-18T10:00:14.000Z",
-      "link": "https://pattaya.go.th/2026/12/18/%f0%9f%8f%ab%f0%9f%93%9a%e0%b8%84%e0%b8%81%e0%b8%81-%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%a8%e0%b8%b6%e0%b8%81%e0%b8%a9%e0%b8%b2%e0%b8%aa%e0%b8%a0%e0%b8%b2%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87/",
-      "image": "images/news/d09f19e4ef13.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "คกก.การศึกษาสภาเมืองพัทยา เดินหน้ายกระดับวิชาการ-สืบสานประเพณีไทย เตรียมพร้อมเจ้าภาพทักษะวิชาการ ปี 72",
-        "en": "คกก.การศึกษาสภาเมืองพัทยา เดินหน้ายกระดับวิชาการ-สืบสานประเพณีไทย เตรียมพร้อมเจ้าภาพทักษะวิชาการ ปี 72"
-      },
-      "summary": {
-        "ru": "(18 ธ.ค. 2026) เวลา 13.30 น. นายบรรจง บัณฑูรประยุกต์ ประธานคณะกรรมการการศึกษาสภาเมืองพัทยา เป็นประธานการประชุมคณะกรรมการการศึกษาสภาเมืองพัทยา ครั้งที่ 5/2026 โดยมีสมาชิกสภาเมืองพัทยาในคณะกรรมการฯ และหัวหน้าส่วนราชการที่เกี่ยวข้องเข้าร่วมประชุมอย่างพร้อมเพรียง…",
-        "en": "(18 ธ.ค. 2026) เวลา 13.30 น. นายบรรจง บัณฑูรประยุกต์ ประธานคณะกรรมการการศึกษาสภาเมืองพัทยา เป็นประธานการประชุมคณะกรรมการการศึกษาสภาเมืองพัทยา ครั้งที่ 5/2026 โดยมีสมาชิกสภาเมืองพัทยาในคณะกรรมการฯ และหัวหน้าส่วนราชการที่เกี่ยวข้องเข้าร่วมประชุมอย่างพร้อมเพรียง…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "คกก.การศึกษาสภาเมืองพัทยา เดินหน้ายกระดับวิชาการ-สืบสานประเพณีไทย เตรียมพร้อมเจ้าภาพทักษะวิชาการ ปี 72"
       }
     },
     {
@@ -340,28 +340,28 @@
       }
     },
     {
-      "id": "2026-12-21-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
+      "id": "2026-12-22-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
       "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
         "pattaya"
       ],
-      "date": "2026-12-21T08:58:51.000Z",
-      "link": "https://pattaya.go.th/2026/12/21/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%ab%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b9%83%e0%b8%a2%e0%b8%aa%e0%b8%b8%e0%b8%82%e0%b8%a0%e0%b8%b2%e0%b8%9e-2/",
-      "image": "images/news/1281c1789eb1.jpg",
+      "date": "2026-12-22T07:36:24.000Z",
+      "link": "https://pattaya.go.th/2026/12/22/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9c%e0%b8%99%e0%b8%b6%e0%b8%81%e0%b8%81%e0%b8%b3%e0%b8%a5%e0%b8%b1%e0%b8%87%e0%b8%ab%e0%b8%99%e0%b9%88/",
+      "image": "images/news/2a1ed889206c.jpg",
       "lang": "th",
       "title": {
-        "ru": "เมืองพัทยาห่วงใยสุขภาพประชาชน! ส่งทีมสาธารณสุขฉีดวัคซีนไข้หวัดใหญ่ฟรีถึงชุมชน",
-        "en": "เมืองพัทยาห่วงใยสุขภาพประชาชน! ส่งทีมสาธารณสุขฉีดวัคซีนไข้หวัดใหญ่ฟรีถึงชุมชน"
+        "ru": "เมืองพัทยาผนึกกำลังหน่วยงานภาครัฐ คุมเข้มตรวจสอบกระเช้าของขวัญปีใหม่ ยกระดับมาตรฐานสินค้า สร้างความมั่นใจผู้บริโภค",
+        "en": "เมืองพัทยาผนึกกำลังหน่วยงานภาครัฐ คุมเข้มตรวจสอบกระเช้าของขวัญปีใหม่ ยกระดับมาตรฐานสินค้า สร้างความมั่นใจผู้บริโภค"
       },
       "summary": {
-        "ru": "(21 ธันวาคม 2026) ณ บริเวณซอยอรุโณทัย 11 ตึกสีเทา (น้าปัญญา) นายสัณณย์ชัย ผลลูกอินทร์ สมาชิกสภาเมืองพัทยา ลงพื้นที่ตรวจเยี่ยมและให้กำลังใจเจ้าหน้าที่ในการออกหน่วยให้บริการฉีดวัคซีนป้องกันโรคไข้หวัดใหญ่ฟรีแก่ประชาชนในชุมชน…",
-        "en": "(21 ธันวาคม 2026) ณ บริเวณซอยอรุโณทัย 11 ตึกสีเทา (น้าปัญญา) นายสัณณย์ชัย ผลลูกอินทร์ สมาชิกสภาเมืองพัทยา ลงพื้นที่ตรวจเยี่ยมและให้กำลังใจเจ้าหน้าที่ในการออกหน่วยให้บริการฉีดวัคซีนป้องกันโรคไข้หวัดใหญ่ฟรีแก่ประชาชนในชุมชน…"
+        "ru": "(22 ธันวาคม 2026) นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา ลงพื้นที่ตรวจสอบผู้ประกอบการจำหน่ายกระเช้าของขวัญ ณ ท็อปส์ สาขาอเวนิว พัทยา เพื่อกำกับดูแลมาตรฐานสินค้าและคุ้มครองสิทธิผู้บริโภคในช่วงเทศกาลปีใหม่…",
+        "en": "(22 ธันวาคม 2026) นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา ลงพื้นที่ตรวจสอบผู้ประกอบการจำหน่ายกระเช้าของขวัญ ณ ท็อปส์ สาขาอเวนิว พัทยา เพื่อกำกับดูแลมาตรฐานสินค้าและคุ้มครองสิทธิผู้บริโภคในช่วงเทศกาลปีใหม่…"
       },
       "original": {
         "lang": "th",
-        "title": "เมืองพัทยาห่วงใยสุขภาพประชาชน! ส่งทีมสาธารณสุขฉีดวัคซีนไข้หวัดใหญ่ฟรีถึงชุมชน"
+        "title": "เมืองพัทยาผนึกกำลังหน่วยงานภาครัฐ คุมเข้มตรวจสอบกระเช้าของขวัญปีใหม่ ยกระดับมาตรฐานสินค้า สร้างความมั่นใจผู้บริโภค"
       }
     },
     {
@@ -477,32 +477,55 @@
       }
     },
     {
-      "id": "featured-2026-12-11-tomorrowland-boosts-pattaya-",
-      "source": "khaosod-pattaya",
+      "id": "thailand-general-3377395-thai-lion-air-summoned-",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
-        "pattaya",
         "thailand",
-        "tourism",
-        "event",
-        "money",
-        "leisure"
+        "transport",
+        "safety"
       ],
-      "date": "2026-12-11T13:07:06.000Z",
-      "link": "https://www.khaosodenglish.com/featured/2026/12/11/tomorrowland-boosts-pattaya-hotel-occupancy-to-90-with-6-billion-baht-in-economic-impact-forecast/",
-      "image": "images/news/ebb7f322898a.jpg",
+      "date": "2026-12-22T22:57:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3377395/thai-lion-air-summoned-over-cancelled-flight",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast",
-        "en": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast"
+        "ru": "Thai Lion Air summoned over cancelled flight",
+        "en": "Thai Lion Air summoned over cancelled flight"
       },
       "summary": {
-        "ru": "Festivalgoers filled roads around Wisdom Valley on opening day, as Thai and international fans arrived for the first full-scale Tomorrowland festival in Asia.",
-        "en": "Festivalgoers filled roads around Wisdom Valley on opening day, as Thai and international fans arrived for the first full-scale Tomorrowland festival in Asia."
+        "ru": "The Transport Ministry has summoned Thai Lion Air to explain its cancellation of a Don Mueang&ndash;Surat Thani flight after the airline came under fire online for allegedly failing to notify passengers and provide adequate assistance.",
+        "en": "The Transport Ministry has summoned Thai Lion Air to explain its cancellation of a Don Mueang&ndash;Surat Thani flight after the airline came under fire online for allegedly failing to notify passengers and provide adequate assistance."
       },
       "original": {
         "lang": "en",
-        "title": "Tomorrowland boosts Pattaya hotel occupancy to 90%, with 6 billion baht in economic impact forecast"
+        "title": "Thai Lion Air summoned over cancelled flight"
+      }
+    },
+    {
+      "id": "featured-2026-12-22-pm-tea-banhs-visit-seen-as-p",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "visa",
+        "leisure"
+      ],
+      "date": "2026-12-22T12:34:17.000Z",
+      "link": "https://www.khaosodenglish.com/featured/2026/12/22/pm-tea-banhs-visit-seen-as-positive-signal-to-renew-border-talks/",
+      "image": "images/news/c037c096a8df.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "PM: Tea Banh’s visit seen as positive signal to renew border talks",
+        "en": "PM: Tea Banh’s visit seen as positive signal to renew border talks"
+      },
+      "summary": {
+        "ru": "Prime Minister Anutin Charnvirakul said Cambodia’s decision to send senior representatives to Thailand was a positive signal that could help pave the way for talks on land and maritime boundaries.",
+        "en": "Prime Minister Anutin Charnvirakul said Cambodia’s decision to send senior representatives to Thailand was a positive signal that could help pave the way for talks on land and maritime boundaries."
+      },
+      "original": {
+        "lang": "en",
+        "title": "PM: Tea Banh’s visit seen as positive signal to renew border talks"
       }
     },
     {
@@ -621,33 +644,6 @@
       }
     },
     {
-      "id": "life-arts-2026-12-22-vietnamese-first-lady-visit",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "event",
-        "weather"
-      ],
-      "date": "2026-12-22T00:21:27.000Z",
-      "link": "https://www.khaosodenglish.com/life/arts/2026/12/22/vietnamese-first-lady-visits-bangkok-to-mark-50-years-of-diplomatic-ties/",
-      "image": "images/news/1b19dd61d74d.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Vietnamese first lady visits Bangkok to mark 50 years of diplomatic ties",
-        "en": "Vietnamese first lady visits Bangkok to mark 50 years of diplomatic ties"
-      },
-      "summary": {
-        "ru": "BANGKOK — Thananon Charnvirakul, wife of Thai Prime Minister Anutin Charnvirakul, welcomed Vietnamese first lady Ngo Phuong Ly to Bangkok for a cultural exchange event marking the 50th anniversary of diplomatic relations between Thailand and Vietnam.",
-        "en": "BANGKOK — Thananon Charnvirakul, wife of Thai Prime Minister Anutin Charnvirakul, welcomed Vietnamese first lady Ngo Phuong Ly to Bangkok for a cultural exchange event marking the 50th anniversary of diplomatic relations between Thailand and Vietnam."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Vietnamese first lady visits Bangkok to mark 50 years of diplomatic ties"
-      }
-    },
-    {
       "id": "news-crimecourtscalamity-2026-12-11-korean-man-d",
       "source": "khaosod-pattaya",
       "official": false,
@@ -673,28 +669,53 @@
       }
     },
     {
-      "id": "thailand-general-3376379-ministry-keeps-13-infla",
+      "id": "featured-2026-12-23-over-150000-visit-queen-moth",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism"
+      ],
+      "date": "2026-12-23T02:53:38.000Z",
+      "link": "https://www.khaosodenglish.com/featured/2026/12/23/over-150000-visit-queen-mothers-royal-crematorium-in-three-days/",
+      "image": "images/news/4e810f5a5225.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Over 150,000 visit Queen Mother’s Royal Crematorium in three days",
+        "en": "Over 150,000 visit Queen Mother’s Royal Crematorium in three days"
+      },
+      "summary": {
+        "ru": "BANGKOK — 23 December 2026, More than 150,000 people visited the Royal Crematorium of Her Majesty Queen Sirikit The Queen Mother during its three-day public opening at Sanam Luang, as the Fine Arts Department begins preparations for the Royal Cremation…",
+        "en": "BANGKOK — 23 December 2026, More than 150,000 people visited the Royal Crematorium of Her Majesty Queen Sirikit The Queen Mother during its three-day public opening at Sanam Luang, as the Fine Arts Department begins preparations for the Royal Cremation…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Over 150,000 visit Queen Mother’s Royal Crematorium in three days"
+      }
+    },
+    {
+      "id": "thailand-general-3377227-green-gold-lines-get-ha",
       "source": "bangkokpost",
       "official": false,
       "tags": [
         "thailand",
-        "money"
+        "weather"
       ],
-      "date": "2026-12-21T21:41:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3376379/ministry-keeps-13-inflation-target",
+      "date": "2026-12-22T22:33:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3377227/green-gold-lines-get-handover-goahead",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Ministry keeps 1-3% inflation target",
-        "en": "Ministry keeps 1-3% inflation target"
+        "ru": "Green, Gold lines get handover go-ahead",
+        "en": "Green, Gold lines get handover go-ahead"
       },
       "summary": {
-        "ru": "The Finance Ministry will ask the cabinet to acknowledge an unchanged inflation target of 1-3% for 2027 after agreeing on the range with the Bank of Thailand (BoT), Finance Minister Ekniti Nitithanprapas said.",
-        "en": "The Finance Ministry will ask the cabinet to acknowledge an unchanged inflation target of 1-3% for 2027 after agreeing on the range with the Bank of Thailand (BoT), Finance Minister Ekniti Nitithanprapas said."
+        "ru": "The cabinet has approved the transfer of Bangkok's Green and Gold electric train lines to the Mass Rapid Transit Authority of Thailand (MRTA), paving the way for unified management and a common fare system aimed at reducing commuting costs.",
+        "en": "The cabinet has approved the transfer of Bangkok's Green and Gold electric train lines to the Mass Rapid Transit Authority of Thailand (MRTA), paving the way for unified management and a common fare system aimed at reducing commuting costs."
       },
       "original": {
         "lang": "en",
-        "title": "Ministry keeps 1-3% inflation target"
+        "title": "Green, Gold lines get handover go-ahead"
       }
     },
     {
@@ -725,30 +746,6 @@
       "original": {
         "lang": "en",
         "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
-      }
-    },
-    {
-      "id": "thailand-general-3376494-smog-threat-up-as-winds",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "weather"
-      ],
-      "date": "2026-12-21T22:45:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3376494/smog-threat-up-as-winds-get-weaker",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Smog threat up as winds get weaker",
-        "en": "Smog threat up as winds get weaker"
-      },
-      "summary": {
-        "ru": "The Pollution Control Department says PM2.5 levels remain within acceptable limits thanks to favourable winds, but warns that weaker air circulation will require renewed monitoring from Wednesday until Friday.",
-        "en": "The Pollution Control Department says PM2.5 levels remain within acceptable limits thanks to favourable winds, but warns that weaker air circulation will require renewed monitoring from Wednesday until Friday."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Smog threat up as winds get weaker"
       }
     }
   ]
