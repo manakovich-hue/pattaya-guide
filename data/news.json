@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2026-12-23T03:11:15.762Z",
+  "version": 19,
+  "updatedAt": "2026-12-24T03:03:55.616Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -148,82 +148,29 @@
       }
     },
     {
-      "id": "2026-12-21-f0-9f-93-a2-e2-9b-91-ef-b8-8f-e0-b9-8",
+      "id": "2026-12-23-f0-9f-8c-8c-e0-b9-80-e0-b8-95-e0-b8-b",
       "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
         "pattaya",
-        "tourism",
-        "leisure"
+        "thailand"
       ],
-      "date": "2026-12-21T08:33:30.000Z",
-      "link": "https://pattaya.go.th/2026/12/21/%f0%9f%93%a2%e2%9b%91%ef%b8%8f%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9c%e0%b8%99%e0%b8%b6%e0%b8%81%e0%b8%81%e0%b8%b3%e0%b8%a5%e0%b8%b1/",
-      "image": "images/news/7871ea95fb50.jpg",
+      "date": "2026-12-23T09:16:52.000Z",
+      "link": "https://pattaya.go.th/2026/12/23/%f0%9f%8c%8c%e0%b9%80%e0%b8%95%e0%b8%b4%e0%b8%a1%e0%b8%aa%e0%b8%b5%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%97/",
+      "image": "images/news/c428e87ddce1.jpg",
       "lang": "th",
       "title": {
-        "ru": "เมืองพัทยาผนึกกำลัง 5 ภาคีเครือข่าย ชวนร่วมฝึกทักษะช่วยชีวิต ในโครงการ “CPR on the Beach 2026” 23 ธ.ค.นี้ ณ แหลมบาลีฮาย",
-        "en": "เมืองพัทยาผนึกกำลัง 5 ภาคีเครือข่าย ชวนร่วมฝึกทักษะช่วยชีวิต ในโครงการ “CPR on the Beach 2026” 23 ธ.ค.นี้ ณ แหลมบาลีฮาย"
+        "ru": "เติมสีสันเมืองท่องเที่ยว! รองบอยหารือจัดกิจกรรมการบินโดรนในพื้นที่พัทยา",
+        "en": "เติมสีสันเมืองท่องเที่ยว! รองบอยหารือจัดกิจกรรมการบินโดรนในพื้นที่พัทยา"
       },
       "summary": {
-        "ru": "เมืองพัทยา ร่วมกับองค์การบริหารส่วนจังหวัดชลบุรี, สถาบันการแพทย์ฉุกเฉินแห่งชาติ (สพฉ.), รพ.กรุงเทพพัทยา และมูลนิธิสว่างบริบูรณ์ฯ ขอเชิญชวนประชาชนและนักท่องเที่ยวสมัครเข้าร่วมโครงการ “CPR on the Beach 2026” ปีที่ 2…",
-        "en": "เมืองพัทยา ร่วมกับองค์การบริหารส่วนจังหวัดชลบุรี, สถาบันการแพทย์ฉุกเฉินแห่งชาติ (สพฉ.), รพ.กรุงเทพพัทยา และมูลนิธิสว่างบริบูรณ์ฯ ขอเชิญชวนประชาชนและนักท่องเที่ยวสมัครเข้าร่วมโครงการ “CPR on the Beach 2026” ปีที่ 2…"
+        "ru": "(23 ธันวาคม 2026) ณ ห้องรับรองรองนายกเมืองพัทยา ศาลาว่าการเมืองพัทยา นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนางสาววิภาวดี วงษ์บริสุทธิ์ ผู้อำนวยการสำนักการท่องเที่ยวฯ และเจ้าหน้าที่ที่เกี่ยวข้อง ร่วมให้การต้อนรับผู้แทนจากบริษัท Thai AAM Co.,Ltd…",
+        "en": "(23 ธันวาคม 2026) ณ ห้องรับรองรองนายกเมืองพัทยา ศาลาว่าการเมืองพัทยา นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนางสาววิภาวดี วงษ์บริสุทธิ์ ผู้อำนวยการสำนักการท่องเที่ยวฯ และเจ้าหน้าที่ที่เกี่ยวข้อง ร่วมให้การต้อนรับผู้แทนจากบริษัท Thai AAM Co.,Ltd…"
       },
       "original": {
         "lang": "th",
-        "title": "เมืองพัทยาผนึกกำลัง 5 ภาคีเครือข่าย ชวนร่วมฝึกทักษะช่วยชีวิต ในโครงการ “CPR on the Beach 2026” 23 ธ.ค.นี้ ณ แหลมบาลีฮาย"
-      }
-    },
-    {
-      "id": "2026-12-21-f0-9f-a4-9c-f0-9f-8f-bb-f0-9f-a4-9b-f",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "tourism"
-      ],
-      "date": "2026-12-21T06:14:49.000Z",
-      "link": "https://pattaya.go.th/2026/12/21/%f0%9f%a4%9c%f0%9f%8f%bb%f0%9f%a4%9b%f0%9f%8f%bb%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1-2/",
-      "image": "images/news/4025e9b929fc.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยาเตรียมทัพนักกีฬา! ลุยศึกกีฬานักเรียน อปท. ครั้งที่ 41 ชิงชัยระดับประเทศ “แม่ระมิงค์เกมส์” จ.เชียงใหม่",
-        "en": "เมืองพัทยาเตรียมทัพนักกีฬา! ลุยศึกกีฬานักเรียน อปท. ครั้งที่ 41 ชิงชัยระดับประเทศ “แม่ระมิงค์เกมส์” จ.เชียงใหม่"
-      },
-      "summary": {
-        "ru": "(21 ธ.ค. 2026) เวลา 09.30 น. นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา มอบหมาย ดร.สุรีย์ วรรณา ผู้อำนวยการสำนักการศึกษา เป็นประธานในการประชุมเตรียมความพร้อมการส่งนักกีฬาเข้าร่วมการแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่นแห่งประเทศไทย ครั้งที่ 41…",
-        "en": "(21 ธ.ค. 2026) เวลา 09.30 น. นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา มอบหมาย ดร.สุรีย์ วรรณา ผู้อำนวยการสำนักการศึกษา เป็นประธานในการประชุมเตรียมความพร้อมการส่งนักกีฬาเข้าร่วมการแข่งขันกีฬานักเรียนองค์กรปกครองส่วนท้องถิ่นแห่งประเทศไทย ครั้งที่ 41…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยาเตรียมทัพนักกีฬา! ลุยศึกกีฬานักเรียน อปท. ครั้งที่ 41 ชิงชัยระดับประเทศ “แม่ระมิงค์เกมส์” จ.เชียงใหม่"
-      }
-    },
-    {
-      "id": "2026-12-21-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "leisure"
-      ],
-      "date": "2026-12-21T07:21:08.000Z",
-      "link": "https://pattaya.go.th/2026/12/21/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b9%89%e0%b8%b2%e0%b8%aa%e0%b8%b9%e0%b9%88-smart-city/",
-      "image": "images/news/406308138509.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยาเดินหน้าสู่ Smart City! บริษัท SeatOS เสนอแนวคิด Smart Pier ยกระดับท่าเรือแหลมบาลีฮาย",
-        "en": "เมืองพัทยาเดินหน้าสู่ Smart City! บริษัท SeatOS เสนอแนวคิด Smart Pier ยกระดับท่าเรือแหลมบาลีฮาย"
-      },
-      "summary": {
-        "ru": "(21 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา คณะทำงานนายกเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้อง ให้การต้อนรับผู้แทนบริษัท…",
-        "en": "(21 ธันวาคม 2026) ณ ห้องประชุม 131 ศาลาว่าการเมืองพัทยา นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายมาโนช หนองใหญ่ รองนายกเมืองพัทยา คณะผู้บริหารเมืองพัทยา คณะทำงานนายกเมืองพัทยา หัวหน้าส่วนราชการ และเจ้าหน้าที่ที่เกี่ยวข้อง ให้การต้อนรับผู้แทนบริษัท…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยาเดินหน้าสู่ Smart City! บริษัท SeatOS เสนอแนวคิด Smart Pier ยกระดับท่าเรือแหลมบาลีฮาย"
+        "title": "เติมสีสันเมืองท่องเที่ยว! รองบอยหารือจัดกิจกรรมการบินโดรนในพื้นที่พัทยา"
       }
     },
     {
@@ -340,6 +287,31 @@
       }
     },
     {
+      "id": "2026-12-23-104-e0-b8-9b-e0-b8-b5-e0-b8-90-e0-b8-",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya"
+      ],
+      "date": "2026-12-23T08:15:45.000Z",
+      "link": "https://pattaya.go.th/2026/12/23/104-%e0%b8%9b%e0%b8%b5-%e0%b8%90%e0%b8%b2%e0%b8%99%e0%b8%97%e0%b8%b1%e0%b8%9e%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b8%ad%e0%b8%aa%e0%b8%b1%e0%b8%95%e0%b8%ab%e0%b8%b5%e0%b8%9a-%e0%b8%99%e0%b8%b2%e0%b8%a2/",
+      "image": "images/news/82735658e408.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "104 ปี ฐานทัพเรือสัตหีบ! นายกเมืองพัทยาร่วมแสดงความยินดี สานสัมพันธ์หน่วยงานภาครัฐ",
+        "en": "104 ปี ฐานทัพเรือสัตหีบ! นายกเมืองพัทยาร่วมแสดงความยินดี สานสัมพันธ์หน่วยงานภาครัฐ"
+      },
+      "summary": {
+        "ru": "(23 ธันวาคม 2026) ณ อาคารกองบัญชาการฐานทัพเรือสัตหีบ นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา นายวชิร ทองดีเลิศ ผู้ช่วยเลขานุการนายกเมืองพัทยา เข้าร่วมงานวันคล้ายวันสถาปนาฐานทัพเรือสัตหีบ ครบรอบ 104 ปี…",
+        "en": "(23 ธันวาคม 2026) ณ อาคารกองบัญชาการฐานทัพเรือสัตหีบ นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา นายวชิร ทองดีเลิศ ผู้ช่วยเลขานุการนายกเมืองพัทยา เข้าร่วมงานวันคล้ายวันสถาปนาฐานทัพเรือสัตหีบ ครบรอบ 104 ปี…"
+      },
+      "original": {
+        "lang": "th",
+        "title": "104 ปี ฐานทัพเรือสัตหีบ! นายกเมืองพัทยาร่วมแสดงความยินดี สานสัมพันธ์หน่วยงานภาครัฐ"
+      }
+    },
+    {
       "id": "2026-12-22-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
       "source": "pattaya-city",
       "official": true,
@@ -365,31 +337,28 @@
       }
     },
     {
-      "id": "2026-12-tat-welcomes-launch-of-sass-first-ever-d",
-      "source": "tat",
+      "id": "2026-12-22-f0-9f-91-b5-f0-9f-8f-bc-e0-b9-80-e0-b",
+      "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
-        "thailand",
-        "tourism",
-        "transport",
-        "leisure"
+        "pattaya"
       ],
-      "date": "2026-12-11T07:15:26.000Z",
-      "link": "https://www.tatnews.org/2026/12/tat-welcomes-launch-of-sass-first-ever-direct-flights-to-krabi-and-phuket/",
-      "image": "",
-      "lang": "en",
+      "date": "2026-12-22T06:36:50.000Z",
+      "link": "https://pattaya.go.th/2026/12/22/%f0%9f%91%b5%f0%9f%8f%bc-%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a1%e0%b8%ab%e0%b8%81%e0%b8%a3%e0%b8%a3/",
+      "image": "images/news/058f291552f1.jpg",
+      "lang": "th",
       "title": {
-        "ru": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket",
-        "en": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
+        "ru": "เมืองพัทยาเปิดมหกรรมสร้างสุข รวมพลคนสูงวัย ต้อนรับผู้สูงอายุรุ่นที่ 5 ส่งเสริมสุขภาพดี มีความสุขทุกช่วงวัย",
+        "en": "เมืองพัทยาเปิดมหกรรมสร้างสุข รวมพลคนสูงวัย ต้อนรับผู้สูงอายุรุ่นที่ 5 ส่งเสริมสุขภาพดี มีความสุขทุกช่วงวัย"
       },
       "summary": {
-        "ru": "TAT welcomes SAS’s first direct flights from Copenhagen to Krabi and Phuket, adding up to 1,500 inbound seats weekly this winter. An executive familiarisation trip showcases wellness, nature and distinctive community experiences to Scandinavian travel…",
-        "en": "TAT welcomes SAS’s first direct flights from Copenhagen to Krabi and Phuket, adding up to 1,500 inbound seats weekly this winter. An executive familiarisation trip showcases wellness, nature and distinctive community experiences to Scandinavian travel…"
+        "ru": "(22 ธันวาคม 2026) ณ ห้องประชุมมิราจ แกรนด์ บอลรูม โรงแรมเซ็นทารา แกรนด์ มิราจ บีช รีสอร์ท นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานเปิดกิจกรรม “Open House” มหกรรมเปิดบ้านสร้างสุข รวมพลคนสูงวัย ใส่ใจสุขภาพ…",
+        "en": "(22 ธันวาคม 2026) ณ ห้องประชุมมิราจ แกรนด์ บอลรูม โรงแรมเซ็นทารา แกรนด์ มิราจ บีช รีสอร์ท นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานเปิดกิจกรรม “Open House” มหกรรมเปิดบ้านสร้างสุข รวมพลคนสูงวัย ใส่ใจสุขภาพ…"
       },
       "original": {
-        "lang": "en",
-        "title": "TAT welcomes launch of SAS’s first-ever direct flights to Krabi and Phuket"
+        "lang": "th",
+        "title": "เมืองพัทยาเปิดมหกรรมสร้างสุข รวมพลคนสูงวัย ต้อนรับผู้สูงอายุรุ่นที่ 5 ส่งเสริมสุขภาพดี มีความสุขทุกช่วงวัย"
       }
     },
     {
@@ -418,6 +387,33 @@
       "original": {
         "lang": "en",
         "title": "Vijit Chao Phraya 2026 delivers 5.44 billion Baht boost to the Thai economy"
+      }
+    },
+    {
+      "id": "2026-12-tat-announces-amazing-thailand-countdown",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "event"
+      ],
+      "date": "2026-12-24T02:58:00.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-announces-amazing-thailand-countdown-in-ayothaya-2027-and-nationwide-new-year-celebrations/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "TAT announces Amazing Thailand Countdown in ‘Ayothaya’ 2027 and nationwide New Year celebrations",
+        "en": "TAT announces Amazing Thailand Countdown in ‘Ayothaya’ 2027 and nationwide New Year celebrations"
+      },
+      "summary": {
+        "ru": "TAT brings Amazing Thailand Countdown in ‘Ayothaya’ 2027 to Ayutthaya Historical Park from 27–31 December 2026. Visitors can enjoy illuminated heritage landmarks, contemporary art, live music and local food.",
+        "en": "TAT brings Amazing Thailand Countdown in ‘Ayothaya’ 2027 to Ayutthaya Historical Park from 27–31 December 2026. Visitors can enjoy illuminated heritage landmarks, contemporary art, live music and local food."
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT announces Amazing Thailand Countdown in ‘Ayothaya’ 2027 and nationwide New Year celebrations"
       }
     },
     {
@@ -450,82 +446,84 @@
       }
     },
     {
-      "id": "news-pattaya-elderly-french-man-drowns-pattaya-p",
-      "source": "thaiger-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
-        "leisure",
-        "safety"
-      ],
-      "date": "2026-12-17T06:30:38.000Z",
-      "link": "https://thethaiger.com/news/pattaya/elderly-french-man-drowns-pattaya-pool",
-      "image": "images/news/289046309f7f.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Elderly French man dies after drowning in Pattaya swimming pool",
-        "en": "Elderly French man dies after drowning in Pattaya swimming pool"
-      },
-      "summary": {
-        "ru": "Elderly French man dies after drowning in Pattaya swimming pool Legacy An elderly French man died after drowning in a Pattaya swimming pool on December 15, despite several hours of efforts by rescuers and doctors to revive him.",
-        "en": "Elderly French man dies after drowning in Pattaya swimming pool Legacy An elderly French man died after drowning in a Pattaya swimming pool on December 15, despite several hours of efforts by rescuers and doctors to revive him."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Elderly French man dies after drowning in Pattaya swimming pool"
-      }
-    },
-    {
-      "id": "thailand-general-3377395-thai-lion-air-summoned-",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "thailand",
-        "transport",
-        "safety"
-      ],
-      "date": "2026-12-22T22:57:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3377395/thai-lion-air-summoned-over-cancelled-flight",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Thai Lion Air summoned over cancelled flight",
-        "en": "Thai Lion Air summoned over cancelled flight"
-      },
-      "summary": {
-        "ru": "The Transport Ministry has summoned Thai Lion Air to explain its cancellation of a Don Mueang&ndash;Surat Thani flight after the airline came under fire online for allegedly failing to notify passengers and provide adequate assistance.",
-        "en": "The Transport Ministry has summoned Thai Lion Air to explain its cancellation of a Don Mueang&ndash;Surat Thani flight after the airline came under fire online for allegedly failing to notify passengers and provide adequate assistance."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Thai Lion Air summoned over cancelled flight"
-      }
-    },
-    {
-      "id": "featured-2026-12-22-pm-tea-banhs-visit-seen-as-p",
+      "id": "tech-2026-12-23-siriraj-hospital-building-to-hou",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
-        "visa",
-        "leisure"
+        "tourism",
+        "transport",
+        "money",
+        "weather"
       ],
-      "date": "2026-12-22T12:34:17.000Z",
-      "link": "https://www.khaosodenglish.com/featured/2026/12/22/pm-tea-banhs-visit-seen-as-positive-signal-to-renew-border-talks/",
-      "image": "images/news/c037c096a8df.jpg",
+      "date": "2026-12-23T10:22:02.000Z",
+      "link": "https://www.khaosodenglish.com/tech/2026/12/23/siriraj-hospital-building-to-house-two-rail-lines-under-one-roof/",
+      "image": "images/news/e0367bb7fdba.jpg",
       "lang": "en",
       "title": {
-        "ru": "PM: Tea Banh’s visit seen as positive signal to renew border talks",
-        "en": "PM: Tea Banh’s visit seen as positive signal to renew border talks"
+        "ru": "Siriraj hospital building to house two rail lines under one roof",
+        "en": "Siriraj hospital building to house two rail lines under one roof"
       },
       "summary": {
-        "ru": "Prime Minister Anutin Charnvirakul said Cambodia’s decision to send senior representatives to Thailand was a positive signal that could help pave the way for talks on land and maritime boundaries.",
-        "en": "Prime Minister Anutin Charnvirakul said Cambodia’s decision to send senior representatives to Thailand was a positive signal that could help pave the way for talks on land and maritime boundaries."
+        "ru": "A new 15-storey hospital building at Siriraj will house stations for two rail lines, in a first for Thailand, and is expected to handle up to 10,000 patient visits a day.",
+        "en": "A new 15-storey hospital building at Siriraj will house stations for two rail lines, in a first for Thailand, and is expected to handle up to 10,000 patient visits a day."
       },
       "original": {
         "lang": "en",
-        "title": "PM: Tea Banh’s visit seen as positive signal to renew border talks"
+        "title": "Siriraj hospital building to house two rail lines under one roof"
+      }
+    },
+    {
+      "id": "thailand-general-3378044-aot-readies-for-yearend",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "tourism",
+        "transport"
+      ],
+      "date": "2026-12-23T22:29:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378044/aot-readies-for-yearend-holiday-rush",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "AoT readies for year-end holiday rush",
+        "en": "AoT readies for year-end holiday rush"
+      },
+      "summary": {
+        "ru": "Suvarnabhumi airport expects 2.3 million passengers over the New Year holiday from Dec 25 to Jan 4, prompting expanded transport services and safety measures to handle heavier traffic.",
+        "en": "Suvarnabhumi airport expects 2.3 million passengers over the New Year holiday from Dec 25 to Jan 4, prompting expanded transport services and safety measures to handle heavier traffic."
+      },
+      "original": {
+        "lang": "en",
+        "title": "AoT readies for year-end holiday rush"
+      }
+    },
+    {
+      "id": "news-2026-12-23-chinese-man-arrested-for-luring-",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "money",
+        "safety"
+      ],
+      "date": "2026-12-23T10:35:23.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
+      "image": "images/news/a1e03ec09724.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her",
+        "en": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her"
+      },
+      "summary": {
+        "ru": "CHONBURI — 23 December 2026, Tourist police arrested a 26-year-old Chinese man, 14 days after a Chinese woman reported being lured to Thailand with a job offer, then threatened, confined and forced to hand over money.",
+        "en": "CHONBURI — 23 December 2026, Tourist police arrested a 26-year-old Chinese man, 14 days after a Chinese woman reported being lured to Thailand with a job offer, then threatened, confined and forced to hand over money."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her"
       }
     },
     {
@@ -558,164 +556,54 @@
       }
     },
     {
-      "id": "news-pattaya-pattaya-chinese-men-mystery-passpor",
-      "source": "thaiger-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "visa",
-        "transport",
-        "money",
-        "leisure",
-        "safety"
-      ],
-      "date": "2026-12-17T02:25:00.000Z",
-      "link": "https://thethaiger.com/news/pattaya/pattaya-chinese-men-mystery-passports",
-      "image": "images/news/95bf4a5831d1.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "В ходе рейда в Паттайе удалось поймать двух китайцев и четыре загадочных паспорта",
-        "en": "Pattaya raid nets two Chinese men, four mystery passports"
-      },
-      "summary": {
-        "ru": "В ходе рейда в Паттайе были обнаружены двое китайцев и четыре загадочных паспорта. Иммиграционная полиция Legacy Chon Buri вчера, 16 декабря, арестовала двух китайцев в роскошном кондоминиуме в Паттайе, обнаружив четыре паспорта, что повлекло за собой дальнейшее расследование.",
-        "en": "Pattaya raid nets two Chinese men, four mystery passports Legacy Chon Buri immigration police arrested two Chinese men at a luxury condominium in Pattaya yesterday, December 16, uncovering four passports that have prompted a further investigation."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Pattaya raid nets two Chinese men, four mystery passports"
-      }
-    },
-    {
-      "id": "news-pattaya-pattaya-foreigner-songthaew-driver-",
-      "source": "thaiger-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "weather",
-        "safety"
-      ],
-      "date": "2026-12-16T07:50:36.000Z",
-      "link": "https://thethaiger.com/news/pattaya/pattaya-foreigner-songthaew-driver-chase",
-      "image": "images/news/12655301f483.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Иностранца преследовали в Паттайе после того, как машина затащила водителя сонгтеу",
-        "en": "Foreigner chased in Pattaya after car drags songthaew driver"
-      },
-      "summary": {
-        "ru": "Иностранец преследуется в Паттайе после того, как машина затащила водителя сонгтеу Legacy Видео, на котором более 10 мотоциклистов преследуют иностранного водителя по Паттайе после столкновения и физической ссоры с водителем сонгтеу, вызвало широкую критику в Интернете…",
-        "en": "Foreigner chased in Pattaya after car drags songthaew driver Legacy A video showing more than 10 motorcyclists chasing a foreign driver through Pattaya following a collision and physical altercation with a songthaew driver drew widespread criticism online…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Foreigner chased in Pattaya after car drags songthaew driver"
-      }
-    },
-    {
-      "id": "news-2026-12-15-bangkok-man-arrested-for-stabbin",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "weather",
-        "leisure",
-        "safety"
-      ],
-      "date": "2026-12-15T03:58:23.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/15/bangkok-man-arrested-for-stabbing-ex-girlfriends-australian-boyfriend-in-pattaya/",
-      "image": "images/news/70432461107c.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya",
-        "en": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya"
-      },
-      "summary": {
-        "ru": "CHONBURI — 14 December 2026, A 26-year-old Bangkok man was arrested after allegedly stabbing his ex-girlfriend’s Australian boyfriend during a confrontation in Pattaya, claiming he had been challenged to settle their dispute in person.",
-        "en": "CHONBURI — 14 December 2026, A 26-year-old Bangkok man was arrested after allegedly stabbing his ex-girlfriend’s Australian boyfriend during a confrontation in Pattaya, claiming he had been challenged to settle their dispute in person."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Bangkok man arrested for stabbing ex-girlfriend’s Australian boyfriend in Pattaya"
-      }
-    },
-    {
-      "id": "news-crimecourtscalamity-2026-12-11-korean-man-d",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "safety"
-      ],
-      "date": "2026-12-11T13:41:07.000Z",
-      "link": "https://www.khaosodenglish.com/news/crimecourtscalamity/2026/12/11/korean-man-detained-after-womans-body-found-in-pattaya-condo/",
-      "image": "images/news/fc2b72718fd5.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Korean man detained after woman’s body found in Pattaya condo",
-        "en": "Korean man detained after woman’s body found in Pattaya condo"
-      },
-      "summary": {
-        "ru": "Police are investigating a suspected homicide after a woman’s body was discovered in a 30th-floor apartment on Phra Tamnak Hill. The suspect allegedly fled in a BMW and rammed a police vehicle before being detained.",
-        "en": "Police are investigating a suspected homicide after a woman’s body was discovered in a 30th-floor apartment on Phra Tamnak Hill. The suspect allegedly fled in a BMW and rammed a police vehicle before being detained."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Korean man detained after woman’s body found in Pattaya condo"
-      }
-    },
-    {
-      "id": "featured-2026-12-23-over-150000-visit-queen-moth",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism"
-      ],
-      "date": "2026-12-23T02:53:38.000Z",
-      "link": "https://www.khaosodenglish.com/featured/2026/12/23/over-150000-visit-queen-mothers-royal-crematorium-in-three-days/",
-      "image": "images/news/4e810f5a5225.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Over 150,000 visit Queen Mother’s Royal Crematorium in three days",
-        "en": "Over 150,000 visit Queen Mother’s Royal Crematorium in three days"
-      },
-      "summary": {
-        "ru": "BANGKOK — 23 December 2026, More than 150,000 people visited the Royal Crematorium of Her Majesty Queen Sirikit The Queen Mother during its three-day public opening at Sanam Luang, as the Fine Arts Department begins preparations for the Royal Cremation…",
-        "en": "BANGKOK — 23 December 2026, More than 150,000 people visited the Royal Crematorium of Her Majesty Queen Sirikit The Queen Mother during its three-day public opening at Sanam Luang, as the Fine Arts Department begins preparations for the Royal Cremation…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Over 150,000 visit Queen Mother’s Royal Crematorium in three days"
-      }
-    },
-    {
-      "id": "thailand-general-3377227-green-gold-lines-get-ha",
+      "id": "thailand-general-3378008-chinese-man-held-over-a",
       "source": "bangkokpost",
       "official": false,
       "tags": [
+        "pattaya",
         "thailand",
-        "weather"
+        "safety"
       ],
-      "date": "2026-12-22T22:33:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3377227/green-gold-lines-get-handover-goahead",
+      "date": "2026-12-23T23:03:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378008/chinese-man-held-over-abduction-case",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Green, Gold lines get handover go-ahead",
-        "en": "Green, Gold lines get handover go-ahead"
+        "ru": "Chinese man held over abduction case",
+        "en": "Chinese man held over abduction case"
       },
       "summary": {
-        "ru": "The cabinet has approved the transfer of Bangkok's Green and Gold electric train lines to the Mass Rapid Transit Authority of Thailand (MRTA), paving the way for unified management and a common fare system aimed at reducing commuting costs.",
-        "en": "The cabinet has approved the transfer of Bangkok's Green and Gold electric train lines to the Mass Rapid Transit Authority of Thailand (MRTA), paving the way for unified management and a common fare system aimed at reducing commuting costs."
+        "ru": "A Chinese man has been arrested in Pattaya over the alleged abduction and extortion of a Chinese woman who was lured to Bangkok with a job offer.",
+        "en": "A Chinese man has been arrested in Pattaya over the alleged abduction and extortion of a Chinese woman who was lured to Bangkok with a job offer."
       },
       "original": {
         "lang": "en",
-        "title": "Green, Gold lines get handover go-ahead"
+        "title": "Chinese man held over abduction case"
+      }
+    },
+    {
+      "id": "news-2026-12-23-dutch-man-dies-after-motorcycle-",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "safety"
+      ],
+      "date": "2026-12-23T07:48:46.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/23/dutch-man-dies-after-motorcycle-hits-tree-with-speedometer-stuck-at-140/",
+      "image": "images/news/3af6fedaf3c3.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140",
+        "en": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140"
+      },
+      "summary": {
+        "ru": "CHONBURI — 23 December 2026, a 64-year-old Dutch man died after his motorcycle fell on a bend in Pattaya, and he struck a tree on the central reservation. Police said the speedometer, which came off the wreck, was stuck at 140. CCTV shows he was riding alone.",
+        "en": "CHONBURI — 23 December 2026, a 64-year-old Dutch man died after his motorcycle fell on a bend in Pattaya, and he struck a tree on the central reservation. Police said the speedometer, which came off the wreck, was stuck at 140. CCTV shows he was riding alone."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140"
       }
     },
     {
@@ -746,6 +634,58 @@
       "original": {
         "lang": "en",
         "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
+      }
+    },
+    {
+      "id": "news-2026-12-24-wild-elephant-turns-on-tap-befor",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "leisure",
+        "safety"
+      ],
+      "date": "2026-12-24T02:24:05.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/24/wild-elephant-turns-on-tap-before-raiding-kitchen-for-salt/",
+      "image": "images/news/dcdd637acd61.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Wild elephant turns on tap before raiding kitchen for salt",
+        "en": "Wild elephant turns on tap before raiding kitchen for salt"
+      },
+      "summary": {
+        "ru": "PRACHIN BURI — 23 December 2026, A wild elephant from Khao Yai National Park surprised residents after wandering into a village late at night, turning on a water tap to fill a traditional earthenware jar before helping itself to a bag of salt in a family’s…",
+        "en": "PRACHIN BURI — 23 December 2026, A wild elephant from Khao Yai National Park surprised residents after wandering into a village late at night, turning on a water tap to fill a traditional earthenware jar before helping itself to a bag of salt in a family’s…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Wild elephant turns on tap before raiding kitchen for salt"
+      }
+    },
+    {
+      "id": "news-2026-12-22-three-us-navy-ships-with-4000-sa",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "leisure"
+      ],
+      "date": "2026-12-22T11:05:17.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/22/three-us-navy-ships-with-4000-sailors-visit-pattaya-boosting-year-end-economy/",
+      "image": "images/news/76c73bbac228.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy",
+        "en": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
+      },
+      "summary": {
+        "ru": "A US Navy group of three ships carrying more than 4,000 sailors and Marines is visiting Thailand for a scheduled port call, according to reports. The visit is for rest after maritime operations and to promote ties between Thailand and the United States.",
+        "en": "A US Navy group of three ships carrying more than 4,000 sailors and Marines is visiting Thailand for a scheduled port call, according to reports. The visit is for rest after maritime operations and to promote ties between Thailand and the United States."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
       }
     }
   ]
