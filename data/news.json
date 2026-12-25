@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "updatedAt": "2026-12-24T03:03:55.616Z",
+  "version": 20,
+  "updatedAt": "2026-12-25T02:56:15.174Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -446,59 +446,6 @@
       }
     },
     {
-      "id": "tech-2026-12-23-siriraj-hospital-building-to-hou",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "transport",
-        "money",
-        "weather"
-      ],
-      "date": "2026-12-23T10:22:02.000Z",
-      "link": "https://www.khaosodenglish.com/tech/2026/12/23/siriraj-hospital-building-to-house-two-rail-lines-under-one-roof/",
-      "image": "images/news/e0367bb7fdba.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Siriraj hospital building to house two rail lines under one roof",
-        "en": "Siriraj hospital building to house two rail lines under one roof"
-      },
-      "summary": {
-        "ru": "A new 15-storey hospital building at Siriraj will house stations for two rail lines, in a first for Thailand, and is expected to handle up to 10,000 patient visits a day.",
-        "en": "A new 15-storey hospital building at Siriraj will house stations for two rail lines, in a first for Thailand, and is expected to handle up to 10,000 patient visits a day."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Siriraj hospital building to house two rail lines under one roof"
-      }
-    },
-    {
-      "id": "thailand-general-3378044-aot-readies-for-yearend",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "tourism",
-        "transport"
-      ],
-      "date": "2026-12-23T22:29:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378044/aot-readies-for-yearend-holiday-rush",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "AoT readies for year-end holiday rush",
-        "en": "AoT readies for year-end holiday rush"
-      },
-      "summary": {
-        "ru": "Suvarnabhumi airport expects 2.3 million passengers over the New Year holiday from Dec 25 to Jan 4, prompting expanded transport services and safety measures to handle heavier traffic.",
-        "en": "Suvarnabhumi airport expects 2.3 million passengers over the New Year holiday from Dec 25 to Jan 4, prompting expanded transport services and safety measures to handle heavier traffic."
-      },
-      "original": {
-        "lang": "en",
-        "title": "AoT readies for year-end holiday rush"
-      }
-    },
-    {
       "id": "news-2026-12-23-chinese-man-arrested-for-luring-",
       "source": "khaosod-pattaya",
       "official": false,
@@ -556,29 +503,53 @@
       }
     },
     {
-      "id": "thailand-general-3378008-chinese-man-held-over-a",
+      "id": "thailand-general-3378293-border-with-cambodia-to",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "pattaya",
         "thailand",
-        "safety"
+        "visa"
       ],
-      "date": "2026-12-23T23:03:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378008/chinese-man-held-over-abduction-case",
+      "date": "2026-12-25T00:18:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378293/border-with-cambodia-to-stay-closed",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Chinese man held over abduction case",
-        "en": "Chinese man held over abduction case"
+        "ru": "Border with Cambodia to stay closed",
+        "en": "Border with Cambodia to stay closed"
       },
       "summary": {
-        "ru": "A Chinese man has been arrested in Pattaya over the alleged abduction and extortion of a Chinese woman who was lured to Bangkok with a job offer.",
-        "en": "A Chinese man has been arrested in Pattaya over the alleged abduction and extortion of a Chinese woman who was lured to Bangkok with a job offer."
+        "ru": "Prime Minister Anutin Charnvirakul has insisted that Thailand will maintain its border restrictions with Cambodia until outstanding territorial disputes are resolved and diplomatic relations are restored.",
+        "en": "Prime Minister Anutin Charnvirakul has insisted that Thailand will maintain its border restrictions with Cambodia until outstanding territorial disputes are resolved and diplomatic relations are restored."
       },
       "original": {
         "lang": "en",
-        "title": "Chinese man held over abduction case"
+        "title": "Border with Cambodia to stay closed"
+      }
+    },
+    {
+      "id": "news-pattaya-pattaya-officials-raid-host-bar-for",
+      "source": "thaiger-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "safety"
+      ],
+      "date": "2026-12-24T07:10:02.000Z",
+      "link": "https://thethaiger.com/news/pattaya/pattaya-officials-raid-host-bar-for-operating-without-licence",
+      "image": "images/news/7f9fd8b5e28a.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Pattaya officials raid host bar for operating without licence",
+        "en": "Pattaya officials raid host bar for operating without licence"
+      },
+      "summary": {
+        "ru": "Pattaya officials raid host bar for operating without licence Legacy Chon Buri administrative officials raided an unlicensed host bar in Pattaya in the early hours of today, December 24, and discovered that the venue was operating despite an order to close…",
+        "en": "Pattaya officials raid host bar for operating without licence Legacy Chon Buri administrative officials raided an unlicensed host bar in Pattaya in the early hours of today, December 24, and discovered that the venue was operating despite an order to close…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Pattaya officials raid host bar for operating without licence"
       }
     },
     {
@@ -604,6 +575,31 @@
       "original": {
         "lang": "en",
         "title": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140"
+      }
+    },
+    {
+      "id": "news-2026-12-24-former-lao-deputy-pm-awarded-hon",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "event",
+        "leisure"
+      ],
+      "date": "2026-12-24T14:33:27.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/24/former-lao-deputy-pm-awarded-honorary-doctorate-by-khon-kaen-university/",
+      "image": "images/news/bf43e9f08690.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Former Lao deputy PM awarded honorary doctorate by Khon Kaen University",
+        "en": "Former Lao deputy PM awarded honorary doctorate by Khon Kaen University"
+      },
+      "summary": {
+        "ru": "KHON KAEN — Khon Kaen University has awarded an honorary doctorate to Somsavath Lengsavad, former deputy prime minister of Laos, in recognition of his contributions to public administration, international diplomacy and regional development.",
+        "en": "KHON KAEN — Khon Kaen University has awarded an honorary doctorate to Somsavath Lengsavad, former deputy prime minister of Laos, in recognition of his contributions to public administration, international diplomacy and regional development."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Former Lao deputy PM awarded honorary doctorate by Khon Kaen University"
       }
     },
     {
@@ -637,28 +633,52 @@
       }
     },
     {
-      "id": "news-2026-12-24-wild-elephant-turns-on-tap-befor",
-      "source": "khaosod",
+      "id": "thailand-general-3378413-anutin-vows-to-expand-3",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
-        "leisure",
-        "safety"
+        "money"
       ],
-      "date": "2026-12-24T02:24:05.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/24/wild-elephant-turns-on-tap-before-raiding-kitchen-for-salt/",
-      "image": "images/news/dcdd637acd61.jpg",
+      "date": "2026-12-24T23:43:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378413/anutin-vows-to-expand-30baht-scheme",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Wild elephant turns on tap before raiding kitchen for salt",
-        "en": "Wild elephant turns on tap before raiding kitchen for salt"
+        "ru": "Anutin vows to expand 30-baht scheme",
+        "en": "Anutin vows to expand 30-baht scheme"
       },
       "summary": {
-        "ru": "PRACHIN BURI — 23 December 2026, A wild elephant from Khao Yai National Park surprised residents after wandering into a village late at night, turning on a water tap to fill a traditional earthenware jar before helping itself to a bag of salt in a family’s…",
-        "en": "PRACHIN BURI — 23 December 2026, A wild elephant from Khao Yai National Park surprised residents after wandering into a village late at night, turning on a water tap to fill a traditional earthenware jar before helping itself to a bag of salt in a family’s…"
+        "ru": "Prime Minister Anutin Charnvirakul has ruled out cuts to universal healthcare benefits or the introduction of co-payments, insisting that the scheme should expand rather than scale back coverage.",
+        "en": "Prime Minister Anutin Charnvirakul has ruled out cuts to universal healthcare benefits or the introduction of co-payments, insisting that the scheme should expand rather than scale back coverage."
       },
       "original": {
         "lang": "en",
-        "title": "Wild elephant turns on tap before raiding kitchen for salt"
+        "title": "Anutin vows to expand 30-baht scheme"
+      }
+    },
+    {
+      "id": "thailand-general-3378371-injured-green-sea-turtl",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "leisure"
+      ],
+      "date": "2026-12-24T23:18:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378371/injured-green-sea-turtle-brought-in-for-treatment",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Injured green sea turtle brought in for treatment",
+        "en": "Injured green sea turtle brought in for treatment"
+      },
+      "summary": {
+        "ru": "PHUKET: Marine officials have rescued an injured green sea turtle found near Ao Po Pier in Thalang district and transferred it to a marine animal rescue centre for treatment and rehabilitation.",
+        "en": "PHUKET: Marine officials have rescued an injured green sea turtle found near Ao Po Pier in Thalang district and transferred it to a marine animal rescue centre for treatment and rehabilitation."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Injured green sea turtle brought in for treatment"
       }
     },
     {
