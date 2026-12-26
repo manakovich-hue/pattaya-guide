@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "updatedAt": "2026-12-25T02:56:15.174Z",
+  "version": 21,
+  "updatedAt": "2026-12-26T02:49:37.621Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -96,6 +96,58 @@
   ],
   "items": [
     {
+      "id": "2026-12-25-f0-9f-8e-a1-e2-9c-a8-e0-b9-80-e0-b8-a",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "event"
+      ],
+      "date": "2026-12-25T08:03:43.000Z",
+      "link": "https://pattaya.go.th/2026/12/25/%f0%9f%8e%a1%e2%9c%a8%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%8a%e0%b8%a7%e0%b8%99%e0%b8%aa%e0%b8%b1%e0%b8%a1%e0%b8%9c%e0%b8%b1%e0%b8%aa/",
+      "image": "images/news/28f8ddfd7a91.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "เมืองพัทยาชวนสัมผัสเสน่ห์ย่านเก่า อิ่มอร่อยกับของกินพื้นถิ่นและอาหารทะเลสดๆ ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 เริ่ม..เสาร์ที่ 26 ธ.ค.นี้ 16.00 น.เป็นต้นไป!!",
+        "en": "เมืองพัทยาชวนสัมผัสเสน่ห์ย่านเก่า อิ่มอร่อยกับของกินพื้นถิ่นและอาหารทะเลสดๆ ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 เริ่ม..เสาร์ที่ 26 ธ.ค.นี้ 16.00 น.เป็นต้นไป!!"
+      },
+      "summary": {
+        "ru": "เดินชิม เดินชิล ถ่ายรูปเช็กอินย่านชุมชนเก่า พร้อมรวบรวมร้านอาหารพื้นถิ่นและซีฟู้ดกว่า 180 ร้านค้า 26 ธ.ค. 2026 – 31 ม.ค. 2027 (เฉพาะวันเสาร์–อาทิตย์ เท่านั้น) 16.00 – 22.30 น.",
+        "en": "เดินชิม เดินชิล ถ่ายรูปเช็กอินย่านชุมชนเก่า พร้อมรวบรวมร้านอาหารพื้นถิ่นและซีฟู้ดกว่า 180 ร้านค้า 26 ธ.ค. 2026 – 31 ม.ค. 2027 (เฉพาะวันเสาร์–อาทิตย์ เท่านั้น) 16.00 – 22.30 น."
+      },
+      "original": {
+        "lang": "th",
+        "title": "เมืองพัทยาชวนสัมผัสเสน่ห์ย่านเก่า อิ่มอร่อยกับของกินพื้นถิ่นและอาหารทะเลสดๆ ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 เริ่ม..เสาร์ที่ 26 ธ.ค.นี้ 16.00 น.เป็นต้นไป!!"
+      }
+    },
+    {
+      "id": "2026-12-25-f0-9f-8c-a4-ef-b8-8f-e0-b8-a3-e0-b8-b",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "weather"
+      ],
+      "date": "2026-12-25T03:53:33.000Z",
+      "link": "https://pattaya.go.th/2026/12/25/%f0%9f%8c%a4%ef%b8%8f%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%a0%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b9%83%e0%b8%99-10/",
+      "image": "images/news/42275a7cc37b.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น.",
+        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น."
+      },
+      "summary": {
+        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 20.76 ไมโครกรัม/ลบ.ม.",
+        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 20.76 ไมโครกรัม/ลบ.ม."
+      },
+      "original": {
+        "lang": "th",
+        "title": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2569 เมื่อเวลา 06.00 น."
+      }
+    },
+    {
       "id": "2026-12-22-f0-9f-a4-9d-f0-9f-8f-ab-e0-b9-80-e0-b",
       "source": "pattaya-city",
       "official": true,
@@ -119,32 +171,6 @@
       "original": {
         "lang": "th",
         "title": "​เมืองพัทยาผนึกกำลังวิทยาลัยเทคโนโลยีพระมหาไถ่ฯ หนุนงบ 1 ล้านบาท สร้างโอกาสทางการศึกษาและอาชีพที่มั่นคงแก่คนพิการ"
-      }
-    },
-    {
-      "id": "2026-12-22-e2-9b-85-ef-b8-8f-e0-b8-a3-e0-b8-b2-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "weather"
-      ],
-      "date": "2026-12-22T02:25:49.000Z",
-      "link": "https://pattaya.go.th/2026/12/22/%e2%9b%85%ef%b8%8f%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%a0%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b9%83%e0%b8%99-67/",
-      "image": "images/news/be80227be66d.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น.",
-        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น."
-      },
-      "summary": {
-        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 9.09 ไมโครกรัม/ลบ.ม.",
-        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 9.09 ไมโครกรัม/ลบ.ม."
-      },
-      "original": {
-        "lang": "th",
-        "title": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 22 ธันวาคม 2569 เมื่อเวลา 06.00 น."
       }
     },
     {
@@ -337,31 +363,6 @@
       }
     },
     {
-      "id": "2026-12-22-f0-9f-91-b5-f0-9f-8f-bc-e0-b9-80-e0-b",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya"
-      ],
-      "date": "2026-12-22T06:36:50.000Z",
-      "link": "https://pattaya.go.th/2026/12/22/%f0%9f%91%b5%f0%9f%8f%bc-%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b9%80%e0%b8%9b%e0%b8%b4%e0%b8%94%e0%b8%a1%e0%b8%ab%e0%b8%81%e0%b8%a3%e0%b8%a3/",
-      "image": "images/news/058f291552f1.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยาเปิดมหกรรมสร้างสุข รวมพลคนสูงวัย ต้อนรับผู้สูงอายุรุ่นที่ 5 ส่งเสริมสุขภาพดี มีความสุขทุกช่วงวัย",
-        "en": "เมืองพัทยาเปิดมหกรรมสร้างสุข รวมพลคนสูงวัย ต้อนรับผู้สูงอายุรุ่นที่ 5 ส่งเสริมสุขภาพดี มีความสุขทุกช่วงวัย"
-      },
-      "summary": {
-        "ru": "(22 ธันวาคม 2026) ณ ห้องประชุมมิราจ แกรนด์ บอลรูม โรงแรมเซ็นทารา แกรนด์ มิราจ บีช รีสอร์ท นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานเปิดกิจกรรม “Open House” มหกรรมเปิดบ้านสร้างสุข รวมพลคนสูงวัย ใส่ใจสุขภาพ…",
-        "en": "(22 ธันวาคม 2026) ณ ห้องประชุมมิราจ แกรนด์ บอลรูม โรงแรมเซ็นทารา แกรนด์ มิราจ บีช รีสอร์ท นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา เป็นประธานเปิดกิจกรรม “Open House” มหกรรมเปิดบ้านสร้างสุข รวมพลคนสูงวัย ใส่ใจสุขภาพ…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยาเปิดมหกรรมสร้างสุข รวมพลคนสูงวัย ต้อนรับผู้สูงอายุรุ่นที่ 5 ส่งเสริมสุขภาพดี มีความสุขทุกช่วงวัย"
-      }
-    },
-    {
       "id": "2026-12-vijit-chao-phraya-2026-delivers-5-44-bil",
       "source": "tat",
       "official": true,
@@ -446,6 +447,33 @@
       }
     },
     {
+      "id": "news-2026-12-25-mahan-air-cancels-phuket-tehran-",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "transport",
+        "leisure"
+      ],
+      "date": "2026-12-25T11:55:00.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/25/mahan-air-cancels-phuket-tehran-flight-affecting-nearly-300-passengers/",
+      "image": "images/news/f2c1fc941d18.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Mahan Air cancels Phuket–Tehran flight, affecting nearly 300 passengers",
+        "en": "Mahan Air cancels Phuket–Tehran flight, affecting nearly 300 passengers"
+      },
+      "summary": {
+        "ru": "PHUKET — 25 December 2026, a Mahan Air repatriation flight from Phuket to Tehran was cancelled after it did not receive permission from Thailand’s civil aviation regulator, leaving nearly 300 passengers with disrupted travel plans, Phuket International…",
+        "en": "PHUKET — 25 December 2026, a Mahan Air repatriation flight from Phuket to Tehran was cancelled after it did not receive permission from Thailand’s civil aviation regulator, leaving nearly 300 passengers with disrupted travel plans, Phuket International…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Mahan Air cancels Phuket–Tehran flight, affecting nearly 300 passengers"
+      }
+    },
+    {
       "id": "news-2026-12-23-chinese-man-arrested-for-luring-",
       "source": "khaosod-pattaya",
       "official": false,
@@ -503,28 +531,29 @@
       }
     },
     {
-      "id": "thailand-general-3378293-border-with-cambodia-to",
-      "source": "bangkokpost",
+      "id": "news-2026-12-25-monk-says-e0-b8-bf8m-maybach-at-",
+      "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
-        "visa"
+        "tourism",
+        "leisure"
       ],
-      "date": "2026-12-25T00:18:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378293/border-with-cambodia-to-stay-closed",
-      "image": "",
+      "date": "2026-12-25T11:54:48.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/25/monk-says-%e0%b8%bf8m-maybach-at-phetchabun-temple-was-donated-for-abbots-hospital-trips/",
+      "image": "images/news/ea885df28174.jpg",
       "lang": "en",
       "title": {
-        "ru": "Border with Cambodia to stay closed",
-        "en": "Border with Cambodia to stay closed"
+        "ru": "Monk says ฿8m Maybach at Phetchabun temple was donated for abbot’s hospital trips",
+        "en": "Monk says ฿8m Maybach at Phetchabun temple was donated for abbot’s hospital trips"
       },
       "summary": {
-        "ru": "Prime Minister Anutin Charnvirakul has insisted that Thailand will maintain its border restrictions with Cambodia until outstanding territorial disputes are resolved and diplomatic relations are restored.",
-        "en": "Prime Minister Anutin Charnvirakul has insisted that Thailand will maintain its border restrictions with Cambodia until outstanding territorial disputes are resolved and diplomatic relations are restored."
+        "ru": "A monk at Wat Pa Phu Thap Boek in Phetchabun has defended the temple’s use of an ฿8 million Maybach, saying devotees donated the luxury car to help the abbot travel safely for medical care.",
+        "en": "A monk at Wat Pa Phu Thap Boek in Phetchabun has defended the temple’s use of an ฿8 million Maybach, saying devotees donated the luxury car to help the abbot travel safely for medical care."
       },
       "original": {
         "lang": "en",
-        "title": "Border with Cambodia to stay closed"
+        "title": "Monk says ฿8m Maybach at Phetchabun temple was donated for abbot’s hospital trips"
       }
     },
     {
@@ -578,31 +607,6 @@
       }
     },
     {
-      "id": "news-2026-12-24-former-lao-deputy-pm-awarded-hon",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "event",
-        "leisure"
-      ],
-      "date": "2026-12-24T14:33:27.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/24/former-lao-deputy-pm-awarded-honorary-doctorate-by-khon-kaen-university/",
-      "image": "images/news/bf43e9f08690.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Former Lao deputy PM awarded honorary doctorate by Khon Kaen University",
-        "en": "Former Lao deputy PM awarded honorary doctorate by Khon Kaen University"
-      },
-      "summary": {
-        "ru": "KHON KAEN — Khon Kaen University has awarded an honorary doctorate to Somsavath Lengsavad, former deputy prime minister of Laos, in recognition of his contributions to public administration, international diplomacy and regional development.",
-        "en": "KHON KAEN — Khon Kaen University has awarded an honorary doctorate to Somsavath Lengsavad, former deputy prime minister of Laos, in recognition of his contributions to public administration, international diplomacy and regional development."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Former Lao deputy PM awarded honorary doctorate by Khon Kaen University"
-      }
-    },
-    {
       "id": "news-2026-12-17-russian-streamer-arrested-after-",
       "source": "khaosod-pattaya",
       "official": false,
@@ -633,52 +637,51 @@
       }
     },
     {
-      "id": "thailand-general-3378413-anutin-vows-to-expand-3",
+      "id": "thailand-general-3378729-mnre-targets-1m-visitor",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "tourism"
+      ],
+      "date": "2026-12-25T22:43:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378729/mnre-targets-1m-visitors-with-tours",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "MNRE targets 1m visitors with tours",
+        "en": "MNRE targets 1m visitors with tours"
+      },
+      "summary": {
+        "ru": "The Ministry of Natural Resources and Environment plans to launch joint tourism packages across its agencies next year, targeting one million visitors annually and higher incomes for communities near ecotourism sites.",
+        "en": "The Ministry of Natural Resources and Environment plans to launch joint tourism packages across its agencies next year, targeting one million visitors annually and higher incomes for communities near ecotourism sites."
+      },
+      "original": {
+        "lang": "en",
+        "title": "MNRE targets 1m visitors with tours"
+      }
+    },
+    {
+      "id": "thailand-general-3378711-job-creation-in-deep-so",
       "source": "bangkokpost",
       "official": false,
       "tags": [
         "money"
       ],
-      "date": "2026-12-24T23:43:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378413/anutin-vows-to-expand-30baht-scheme",
+      "date": "2026-12-25T22:35:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378711/job-creation-in-deep-south-a-top-priority",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Anutin vows to expand 30-baht scheme",
-        "en": "Anutin vows to expand 30-baht scheme"
+        "ru": "Job creation in deep South a top priority",
+        "en": "Job creation in deep South a top priority"
       },
       "summary": {
-        "ru": "Prime Minister Anutin Charnvirakul has ruled out cuts to universal healthcare benefits or the introduction of co-payments, insisting that the scheme should expand rather than scale back coverage.",
-        "en": "Prime Minister Anutin Charnvirakul has ruled out cuts to universal healthcare benefits or the introduction of co-payments, insisting that the scheme should expand rather than scale back coverage."
+        "ru": "The government is stepping up efforts to create jobs and attract investment in the deep South, with a plan to offer two billion baht in low-interest loans to local businesses, Deputy Prime Minister and Foreign Minister Sihasak Phuangketkeow said.",
+        "en": "The government is stepping up efforts to create jobs and attract investment in the deep South, with a plan to offer two billion baht in low-interest loans to local businesses, Deputy Prime Minister and Foreign Minister Sihasak Phuangketkeow said."
       },
       "original": {
         "lang": "en",
-        "title": "Anutin vows to expand 30-baht scheme"
-      }
-    },
-    {
-      "id": "thailand-general-3378371-injured-green-sea-turtl",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "thailand",
-        "leisure"
-      ],
-      "date": "2026-12-24T23:18:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378371/injured-green-sea-turtle-brought-in-for-treatment",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Injured green sea turtle brought in for treatment",
-        "en": "Injured green sea turtle brought in for treatment"
-      },
-      "summary": {
-        "ru": "PHUKET: Marine officials have rescued an injured green sea turtle found near Ao Po Pier in Thalang district and transferred it to a marine animal rescue centre for treatment and rehabilitation.",
-        "en": "PHUKET: Marine officials have rescued an injured green sea turtle found near Ao Po Pier in Thalang district and transferred it to a marine animal rescue centre for treatment and rehabilitation."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Injured green sea turtle brought in for treatment"
+        "title": "Job creation in deep South a top priority"
       }
     },
     {
