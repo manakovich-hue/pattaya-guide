@@ -1,6 +1,6 @@
 {
-  "version": 21,
-  "updatedAt": "2026-12-26T02:49:37.621Z",
+  "version": 22,
+  "updatedAt": "2026-12-27T02:21:45.084Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -447,30 +447,56 @@
       }
     },
     {
-      "id": "news-2026-12-25-mahan-air-cancels-phuket-tehran-",
-      "source": "khaosod",
+      "id": "thailand-general-3379023-chiang-mai-airport-insp",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
         "thailand",
         "tourism",
         "transport",
-        "leisure"
+        "money"
       ],
-      "date": "2026-12-25T11:55:00.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/25/mahan-air-cancels-phuket-tehran-flight-affecting-nearly-300-passengers/",
-      "image": "images/news/f2c1fc941d18.jpg",
+      "date": "2026-12-26T23:21:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379023/chiang-mai-airport-inspection-targets-high-airfares-ahead-of-new-year-rush",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Mahan Air cancels Phuket–Tehran flight, affecting nearly 300 passengers",
-        "en": "Mahan Air cancels Phuket–Tehran flight, affecting nearly 300 passengers"
+        "ru": "Инспекция аэропорта Чиангмая выявила высокие цены на авиабилеты в преддверии новогодней суеты",
+        "en": "Chiang Mai airport inspection targets high airfares ahead of New Year rush"
       },
       "summary": {
-        "ru": "PHUKET — 25 December 2026, a Mahan Air repatriation flight from Phuket to Tehran was cancelled after it did not receive permission from Thailand’s civil aviation regulator, leaving nearly 300 passengers with disrupted travel plans, Phuket International…",
-        "en": "PHUKET — 25 December 2026, a Mahan Air repatriation flight from Phuket to Tehran was cancelled after it did not receive permission from Thailand’s civil aviation regulator, leaving nearly 300 passengers with disrupted travel plans, Phuket International…"
+        "ru": "ЧИАНГ МАЙ – Заместитель министра транспорта Пхаттарапонг Пхаттарапрасит посетил международный аэропорт Чиангмая в пятницу, чтобы обеспечить соблюдение потолков цен на авиабилеты в преддверии новогоднего ажиотажа, поскольку власти стремятся снизить высокие расходы на билеты.",
+        "en": "CHIANG MAI &ndash; Deputy Transport Minister Phattarapong Phattaraprasit visited Chiang Mai International Airport on Friday to enforce airfare price ceilings ahead of the New Year travel rush, as authorities seek to curb high ticket costs."
       },
       "original": {
         "lang": "en",
-        "title": "Mahan Air cancels Phuket–Tehran flight, affecting nearly 300 passengers"
+        "title": "Chiang Mai airport inspection targets high airfares ahead of New Year rush"
+      }
+    },
+    {
+      "id": "thailand-general-3379029-chaiyaphum-revives-fire",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "tourism",
+        "event",
+        "safety"
+      ],
+      "date": "2026-12-27T00:19:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379029/chaiyaphum-revives-firehockey-festival-as-winter-chill-sets-in",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Чайяпхум возрождает фестиваль «огненного хоккея» с наступлением зимних холодов",
+        "en": "Chaiyaphum revives ‘fire-hockey’ festival as winter chill sets in"
+      },
+      "summary": {
+        "ru": "Жители подрайона Кут Тум возобновили традиционный в провинции турнир по хоккею с огнем, чтобы привлечь зимних туристов и сохранить народный вид спорта, пропагандируемый как местная мягкая сила.",
+        "en": "Residents in Kut Tum subdistrict have revived the province&rsquo;s traditional ti khli fai, or fire-hockey, tournament to draw winter tourists and preserve a folk sport promoted as local soft power."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Chaiyaphum revives ‘fire-hockey’ festival as winter chill sets in"
       }
     },
     {
@@ -531,29 +557,56 @@
       }
     },
     {
-      "id": "news-2026-12-25-monk-says-e0-b8-bf8m-maybach-at-",
+      "id": "thailand-general-3378948-pm25s-impacts-felt-wide",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "weather",
+        "leisure"
+      ],
+      "date": "2026-12-26T22:11:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3378948/pm25s-impacts-felt-widely",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Воздействие PM2,5 ощущалось широко",
+        "en": "PM2.5's impacts felt widely"
+      },
+      "summary": {
+        "ru": "Исследования Университета Чиангмая связали сезонное загрязнение PM2,5 в северных провинциях с широко распространенными респираторными проблемами и повышенным риском сердечно-сосудистых осложнений и преждевременных родов.",
+        "en": "Research by Chiang Mai University has linked seasonal PM2.5 pollution in northern provinces to widespread respiratory problems and increased risks of cardiovascular complications and premature births."
+      },
+      "original": {
+        "lang": "en",
+        "title": "PM2.5's impacts felt widely"
+      }
+    },
+    {
+      "id": "life-events-2026-12-26-vienna-electronic-duo-hvo",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
-        "tourism",
-        "leisure"
+        "visa",
+        "event",
+        "money"
       ],
-      "date": "2026-12-25T11:54:48.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/25/monk-says-%e0%b8%bf8m-maybach-at-phetchabun-temple-was-donated-for-abbots-hospital-trips/",
-      "image": "images/news/ea885df28174.jpg",
+      "date": "2026-12-26T12:30:52.000Z",
+      "link": "https://www.khaosodenglish.com/life/events/2026/12/26/vienna-electronic-duo-hvob-to-perform-in-bangkok-in-january/",
+      "image": "images/news/3f1cbbe96f95.jpg",
       "lang": "en",
       "title": {
-        "ru": "Monk says ฿8m Maybach at Phetchabun temple was donated for abbot’s hospital trips",
-        "en": "Monk says ฿8m Maybach at Phetchabun temple was donated for abbot’s hospital trips"
+        "ru": "Венский электронный дуэт HVOB выступит в Бангкоке в январе",
+        "en": "Vienna electronic duo HVOB to perform in Bangkok in January"
       },
       "summary": {
-        "ru": "A monk at Wat Pa Phu Thap Boek in Phetchabun has defended the temple’s use of an ฿8 million Maybach, saying devotees donated the luxury car to help the abbot travel safely for medical care.",
-        "en": "A monk at Wat Pa Phu Thap Boek in Phetchabun has defended the temple’s use of an ฿8 million Maybach, saying devotees donated the luxury car to help the abbot travel safely for medical care."
+        "ru": "Австрийский электронный дуэт HVOB выступит в Mr.FOX Live House в Бангкоке 12 января 2027 года на шоу, организованном Overdrive и Prart Music Group. HVOB, сокращение от Her Voice Over Boys, была основана в Вене в 2012 году Анной Мюллер и Полом Валлнером.",
+        "en": "Austrian electronic duo HVOB will perform at Mr.FOX Live House in Bangkok on 12 January 2027, in a show organised by Overdrive and Prart Music Group. HVOB, short for Her Voice Over Boys, was formed in Vienna in 2012 by Anna Müller and Paul Wallner."
       },
       "original": {
         "lang": "en",
-        "title": "Monk says ฿8m Maybach at Phetchabun temple was donated for abbot’s hospital trips"
+        "title": "Vienna electronic duo HVOB to perform in Bangkok in January"
       }
     },
     {
@@ -634,54 +687,6 @@
       "original": {
         "lang": "en",
         "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
-      }
-    },
-    {
-      "id": "thailand-general-3378729-mnre-targets-1m-visitor",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "tourism"
-      ],
-      "date": "2026-12-25T22:43:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378729/mnre-targets-1m-visitors-with-tours",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "MNRE targets 1m visitors with tours",
-        "en": "MNRE targets 1m visitors with tours"
-      },
-      "summary": {
-        "ru": "The Ministry of Natural Resources and Environment plans to launch joint tourism packages across its agencies next year, targeting one million visitors annually and higher incomes for communities near ecotourism sites.",
-        "en": "The Ministry of Natural Resources and Environment plans to launch joint tourism packages across its agencies next year, targeting one million visitors annually and higher incomes for communities near ecotourism sites."
-      },
-      "original": {
-        "lang": "en",
-        "title": "MNRE targets 1m visitors with tours"
-      }
-    },
-    {
-      "id": "thailand-general-3378711-job-creation-in-deep-so",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "money"
-      ],
-      "date": "2026-12-25T22:35:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378711/job-creation-in-deep-south-a-top-priority",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Job creation in deep South a top priority",
-        "en": "Job creation in deep South a top priority"
-      },
-      "summary": {
-        "ru": "The government is stepping up efforts to create jobs and attract investment in the deep South, with a plan to offer two billion baht in low-interest loans to local businesses, Deputy Prime Minister and Foreign Minister Sihasak Phuangketkeow said.",
-        "en": "The government is stepping up efforts to create jobs and attract investment in the deep South, with a plan to offer two billion baht in low-interest loans to local businesses, Deputy Prime Minister and Foreign Minister Sihasak Phuangketkeow said."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Job creation in deep South a top priority"
       }
     },
     {
