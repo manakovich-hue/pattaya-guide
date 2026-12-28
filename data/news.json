@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "updatedAt": "2026-12-27T02:21:45.084Z",
+  "version": 23,
+  "updatedAt": "2026-12-28T02:43:35.594Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -447,84 +447,110 @@
       }
     },
     {
-      "id": "thailand-general-3379023-chiang-mai-airport-insp",
-      "source": "bangkokpost",
+      "id": "news-2026-12-27-suvarnabhumi-struggles-with-1000",
+      "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
         "tourism",
+        "visa",
         "transport",
-        "money"
+        "leisure"
       ],
-      "date": "2026-12-26T23:21:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379023/chiang-mai-airport-inspection-targets-high-airfares-ahead-of-new-year-rush",
-      "image": "",
+      "date": "2026-12-27T10:31:55.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/27/suvarnabhumi-struggles-with-100000-daily-arrivals-as-passenger-numbers-exceed-capacity/",
+      "image": "images/news/2aaedda6cc63.jpg",
       "lang": "en",
       "title": {
-        "ru": "Инспекция аэропорта Чиангмая выявила высокие цены на авиабилеты в преддверии новогодней суеты",
-        "en": "Chiang Mai airport inspection targets high airfares ahead of New Year rush"
+        "ru": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity",
+        "en": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity"
       },
       "summary": {
-        "ru": "ЧИАНГ МАЙ – Заместитель министра транспорта Пхаттарапонг Пхаттарапрасит посетил международный аэропорт Чиангмая в пятницу, чтобы обеспечить соблюдение потолков цен на авиабилеты в преддверии новогоднего ажиотажа, поскольку власти стремятся снизить высокие расходы на билеты.",
-        "en": "CHIANG MAI &ndash; Deputy Transport Minister Phattarapong Phattaraprasit visited Chiang Mai International Airport on Friday to enforce airfare price ceilings ahead of the New Year travel rush, as authorities seek to curb high ticket costs."
+        "ru": "BANGKOK — Thai authorities are stepping up efforts to ease congestion at Suvarnabhumi Airport as international passenger arrivals reach approximately 100,000 per day during the peak tourism season, far exceeding the immigration hall’s daily capacity of around…",
+        "en": "BANGKOK — Thai authorities are stepping up efforts to ease congestion at Suvarnabhumi Airport as international passenger arrivals reach approximately 100,000 per day during the peak tourism season, far exceeding the immigration hall’s daily capacity of around…"
       },
       "original": {
         "lang": "en",
-        "title": "Chiang Mai airport inspection targets high airfares ahead of New Year rush"
+        "title": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity"
       }
     },
     {
-      "id": "thailand-general-3379029-chaiyaphum-revives-fire",
-      "source": "bangkokpost",
+      "id": "tech-2026-12-28-ptt-offers-1-baht-per-litre-fuel",
+      "source": "khaosod",
       "official": false,
       "tags": [
-        "tourism",
-        "event",
-        "safety"
-      ],
-      "date": "2026-12-27T00:19:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379029/chaiyaphum-revives-firehockey-festival-as-winter-chill-sets-in",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Чайяпхум возрождает фестиваль «огненного хоккея» с наступлением зимних холодов",
-        "en": "Chaiyaphum revives ‘fire-hockey’ festival as winter chill sets in"
-      },
-      "summary": {
-        "ru": "Жители подрайона Кут Тум возобновили традиционный в провинции турнир по хоккею с огнем, чтобы привлечь зимних туристов и сохранить народный вид спорта, пропагандируемый как местная мягкая сила.",
-        "en": "Residents in Kut Tum subdistrict have revived the province&rsquo;s traditional ti khli fai, or fire-hockey, tournament to draw winter tourists and preserve a folk sport promoted as local soft power."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Chaiyaphum revives ‘fire-hockey’ festival as winter chill sets in"
-      }
-    },
-    {
-      "id": "news-2026-12-23-chinese-man-arrested-for-luring-",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
         "thailand",
         "tourism",
         "money",
-        "safety"
+        "leisure"
       ],
-      "date": "2026-12-23T10:35:23.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
-      "image": "images/news/a1e03ec09724.jpg",
+      "date": "2026-12-28T02:40:29.000Z",
+      "link": "https://www.khaosodenglish.com/tech/2026/12/28/ptt-offers-1-baht-per-litre-fuel-discount-for-five-days-over-new-year/",
+      "image": "images/news/d9cb680cb4b7.jpg",
       "lang": "en",
       "title": {
-        "ru": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her",
-        "en": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her"
+        "ru": "PTT offers 1-baht-per-litre fuel discount for five days over New Year",
+        "en": "PTT offers 1-baht-per-litre fuel discount for five days over New Year"
       },
       "summary": {
-        "ru": "CHONBURI — 23 December 2026, Tourist police arrested a 26-year-old Chinese man, 14 days after a Chinese woman reported being lured to Thailand with a job offer, then threatened, confined and forced to hand over money.",
-        "en": "CHONBURI — 23 December 2026, Tourist police arrested a 26-year-old Chinese man, 14 days after a Chinese woman reported being lured to Thailand with a job offer, then threatened, confined and forced to hand over money."
+        "ru": "PTT Group is offering motorists a New Year gift with a fuel price reduction of 1 baht per litre across all standard-grade fuels at PTT Stations nationwide from 30 December 2026 to 3 January 2027, aiming to ease travel expenses during the holiday period.",
+        "en": "PTT Group is offering motorists a New Year gift with a fuel price reduction of 1 baht per litre across all standard-grade fuels at PTT Stations nationwide from 30 December 2026 to 3 January 2027, aiming to ease travel expenses during the holiday period."
       },
       "original": {
         "lang": "en",
-        "title": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her"
+        "title": "PTT offers 1-baht-per-litre fuel discount for five days over New Year"
+      }
+    },
+    {
+      "id": "thailand-general-3379127-ending-thaicambodia-dis",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "visa",
+        "event"
+      ],
+      "date": "2026-12-27T22:02:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379127/ending-thaicambodia-dispute-will-take-time",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Ending Thai-Cambodia dispute 'will take time'",
+        "en": "Ending Thai-Cambodia dispute 'will take time'"
+      },
+      "summary": {
+        "ru": "Thailand and Cambodia are showing greater willingness to ease tensions, but resolving disputes over their land and maritime borders will take time, Foreign Affairs Minister Sihasak Phuangketkeow said Sunday.",
+        "en": "Thailand and Cambodia are showing greater willingness to ease tensions, but resolving disputes over their land and maritime borders will take time, Foreign Affairs Minister Sihasak Phuangketkeow said Sunday."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Ending Thai-Cambodia dispute 'will take time'"
+      }
+    },
+    {
+      "id": "news-2026-12-27-hlun-solos-brother-questions-mis",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "transport"
+      ],
+      "date": "2026-12-27T11:42:11.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/27/hlun-solos-brother-questions-missing-belongings-returned-from-georgia/",
+      "image": "images/news/2487ec16a18a.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Hlun Solo’s brother questions missing belongings returned from Georgia",
+        "en": "Hlun Solo’s brother questions missing belongings returned from Georgia"
+      },
+      "summary": {
+        "ru": "27 December 2026 — The brother of Thai travel YouTuber Hlun Solo says some of his belongings are missing after Georgian officials returned part of his property nearly five months after his death. Hlun Solo, whose real name was Boworntat Pengsuk, was 26.",
+        "en": "27 December 2026 — The brother of Thai travel YouTuber Hlun Solo says some of his belongings are missing after Georgian officials returned part of his property nearly five months after his death. Hlun Solo, whose real name was Boworntat Pengsuk, was 26."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Hlun Solo’s brother questions missing belongings returned from Georgia"
       }
     },
     {
@@ -557,59 +583,6 @@
       }
     },
     {
-      "id": "thailand-general-3378948-pm25s-impacts-felt-wide",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "thailand",
-        "weather",
-        "leisure"
-      ],
-      "date": "2026-12-26T22:11:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3378948/pm25s-impacts-felt-widely",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Воздействие PM2,5 ощущалось широко",
-        "en": "PM2.5's impacts felt widely"
-      },
-      "summary": {
-        "ru": "Исследования Университета Чиангмая связали сезонное загрязнение PM2,5 в северных провинциях с широко распространенными респираторными проблемами и повышенным риском сердечно-сосудистых осложнений и преждевременных родов.",
-        "en": "Research by Chiang Mai University has linked seasonal PM2.5 pollution in northern provinces to widespread respiratory problems and increased risks of cardiovascular complications and premature births."
-      },
-      "original": {
-        "lang": "en",
-        "title": "PM2.5's impacts felt widely"
-      }
-    },
-    {
-      "id": "life-events-2026-12-26-vienna-electronic-duo-hvo",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "visa",
-        "event",
-        "money"
-      ],
-      "date": "2026-12-26T12:30:52.000Z",
-      "link": "https://www.khaosodenglish.com/life/events/2026/12/26/vienna-electronic-duo-hvob-to-perform-in-bangkok-in-january/",
-      "image": "images/news/3f1cbbe96f95.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Венский электронный дуэт HVOB выступит в Бангкоке в январе",
-        "en": "Vienna electronic duo HVOB to perform in Bangkok in January"
-      },
-      "summary": {
-        "ru": "Австрийский электронный дуэт HVOB выступит в Mr.FOX Live House в Бангкоке 12 января 2027 года на шоу, организованном Overdrive и Prart Music Group. HVOB, сокращение от Her Voice Over Boys, была основана в Вене в 2012 году Анной Мюллер и Полом Валлнером.",
-        "en": "Austrian electronic duo HVOB will perform at Mr.FOX Live House in Bangkok on 12 January 2027, in a show organised by Overdrive and Prart Music Group. HVOB, short for Her Voice Over Boys, was formed in Vienna in 2012 by Anna Müller and Paul Wallner."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Vienna electronic duo HVOB to perform in Bangkok in January"
-      }
-    },
-    {
       "id": "news-pattaya-pattaya-officials-raid-host-bar-for",
       "source": "thaiger-pattaya",
       "official": false,
@@ -635,85 +608,52 @@
       }
     },
     {
-      "id": "news-2026-12-23-dutch-man-dies-after-motorcycle-",
-      "source": "khaosod-pattaya",
+      "id": "thailand-general-3379121-thailand-seeks-help-fro",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
-        "pattaya",
-        "safety"
+        "thailand",
+        "visa"
       ],
-      "date": "2026-12-23T07:48:46.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/23/dutch-man-dies-after-motorcycle-hits-tree-with-speedometer-stuck-at-140/",
-      "image": "images/news/3af6fedaf3c3.jpg",
+      "date": "2026-12-27T21:57:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379121/thailand-seeks-help-from-china-myanmar-laos-to-tackle-mining-pollution",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140",
-        "en": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140"
+        "ru": "Thailand seeks help from China, Myanmar, Laos to tackle mining pollution",
+        "en": "Thailand seeks help from China, Myanmar, Laos to tackle mining pollution"
       },
       "summary": {
-        "ru": "CHONBURI — 23 December 2026, a 64-year-old Dutch man died after his motorcycle fell on a bend in Pattaya, and he struck a tree on the central reservation. Police said the speedometer, which came off the wreck, was stuck at 140. CCTV shows he was riding alone.",
-        "en": "CHONBURI — 23 December 2026, a 64-year-old Dutch man died after his motorcycle fell on a bend in Pattaya, and he struck a tree on the central reservation. Police said the speedometer, which came off the wreck, was stuck at 140. CCTV shows he was riding alone."
+        "ru": "Thailand will seek cooperation from China, Myanmar and Laos to tackle cross-border pollution from mining, proposing inspections of 33 mines and joint water-quality monitoring at the fifth Mekong-Lancang Cooperation (MLC) Leaders' Meeting in China.",
+        "en": "Thailand will seek cooperation from China, Myanmar and Laos to tackle cross-border pollution from mining, proposing inspections of 33 mines and joint water-quality monitoring at the fifth Mekong-Lancang Cooperation (MLC) Leaders' Meeting in China."
       },
       "original": {
         "lang": "en",
-        "title": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140"
+        "title": "Thailand seeks help from China, Myanmar, Laos to tackle mining pollution"
       }
     },
     {
-      "id": "news-2026-12-17-russian-streamer-arrested-after-",
-      "source": "khaosod-pattaya",
+      "id": "thailand-politics-3379190-senate-urges-action-to",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "visa",
-        "transport",
-        "leisure",
-        "safety"
+        "thailand"
       ],
-      "date": "2026-12-17T03:57:50.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/17/russian-streamer-arrested-after-throwing-bottle-at-woman-during-pattaya-livestream/",
-      "image": "images/news/ca170c09ea95.jpg",
+      "date": "2026-12-27T22:33:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/politics/3379190/senate-urges-action-to-reverse-thailands-falling-birth-rate",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream",
-        "en": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
+        "ru": "Senate urges action to reverse Thailand's falling birth rate",
+        "en": "Senate urges action to reverse Thailand's falling birth rate"
       },
       "summary": {
-        "ru": "SAMUT PRAKAN — 17 December 2026, A Russian streamer known as Big Boy has been arrested after a video showed him throwing a liquor bottle at a woman during a livestream at a Pattaya pool villa.",
-        "en": "SAMUT PRAKAN — 17 December 2026, A Russian streamer known as Big Boy has been arrested after a video showed him throwing a liquor bottle at a woman during a livestream at a Pattaya pool villa."
+        "ru": "Financial insecurity, unstable employment and rising childcare costs are discouraging Thais from having children, raising concerns about the country's demographic and economic future.",
+        "en": "Financial insecurity, unstable employment and rising childcare costs are discouraging Thais from having children, raising concerns about the country's demographic and economic future."
       },
       "original": {
         "lang": "en",
-        "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
-      }
-    },
-    {
-      "id": "news-2026-12-22-three-us-navy-ships-with-4000-sa",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "leisure"
-      ],
-      "date": "2026-12-22T11:05:17.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/22/three-us-navy-ships-with-4000-sailors-visit-pattaya-boosting-year-end-economy/",
-      "image": "images/news/76c73bbac228.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy",
-        "en": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
-      },
-      "summary": {
-        "ru": "A US Navy group of three ships carrying more than 4,000 sailors and Marines is visiting Thailand for a scheduled port call, according to reports. The visit is for rest after maritime operations and to promote ties between Thailand and the United States.",
-        "en": "A US Navy group of three ships carrying more than 4,000 sailors and Marines is visiting Thailand for a scheduled port call, according to reports. The visit is for rest after maritime operations and to promote ties between Thailand and the United States."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
+        "title": "Senate urges action to reverse Thailand's falling birth rate"
       }
     }
   ]
