@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "updatedAt": "2026-12-28T02:43:35.594Z",
+  "version": 24,
+  "updatedAt": "2026-12-29T04:36:04.736Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -174,6 +174,35 @@
       }
     },
     {
+      "id": "2026-12-tat-announces-twin-flagship-new-year-cou",
+      "source": "tat",
+      "official": true,
+      "tags": [
+        "official",
+        "thailand",
+        "tourism",
+        "event",
+        "money",
+        "safety"
+      ],
+      "date": "2026-12-28T09:56:00.000Z",
+      "link": "https://www.tatnews.org/2026/12/tat-announces-twin-flagship-new-year-countdowns-at-bangkoks-wat-arun-and-ayutthaya-historical-park/",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "ТАТ объявляет о двойном флагманском обратном отсчете до Нового года в бангкокском храме Ват Арун и историческом парке Аюттхая.",
+        "en": "TAT announces twin flagship New Year countdowns at Bangkok’s Wat Arun and Ayutthaya Historical Park"
+      },
+      "summary": {
+        "ru": "Два флагманских новогодних отсчета ТАТ включают в себя проекционное картографирование, впечатляющие показы дронов и фейерверки в храме Ват Арун в Бангкоке, а в историческом парке Аюттхая проходят освещенные экспозиции наследия, представления и церемония пения.",
+        "en": "TAT’s two flagship New Year countdowns bring projection mapping, spectacular drone displays and fireworks to Bangkok’s Wat Arun, while Ayutthaya Historical Park hosts illuminated heritage displays, performances and a chanting ceremony."
+      },
+      "original": {
+        "lang": "en",
+        "title": "TAT announces twin flagship New Year countdowns at Bangkok’s Wat Arun and Ayutthaya Historical Park"
+      }
+    },
+    {
       "id": "2026-12-23-f0-9f-8c-8c-e0-b9-80-e0-b8-95-e0-b8-b",
       "source": "pattaya-city",
       "official": true,
@@ -285,34 +314,6 @@
       }
     },
     {
-      "id": "2026-12-thailand-makes-history-with-the-debut-of",
-      "source": "tat",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "thailand",
-        "event",
-        "money"
-      ],
-      "date": "2026-12-12T05:47:57.000Z",
-      "link": "https://www.tatnews.org/2026/12/thailand-makes-history-with-the-debut-of-tomorrowland-thailand-2026/",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Thailand makes history with the debut of Tomorrowland Thailand 2026",
-        "en": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
-      },
-      "summary": {
-        "ru": "Tomorrowland Thailand 2026 marks Asia’s first full-scale edition of the world-renowned electronic dance music festival. The sold-out event in Pattaya showcases distinctive Thai cultural experiences through TAT’s Amazing Thailand activities and supports the…",
-        "en": "Tomorrowland Thailand 2026 marks Asia’s first full-scale edition of the world-renowned electronic dance music festival. The sold-out event in Pattaya showcases distinctive Thai cultural experiences through TAT’s Amazing Thailand activities and supports the…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Thailand makes history with the debut of Tomorrowland Thailand 2026"
-      }
-    },
-    {
       "id": "2026-12-23-104-e0-b8-9b-e0-b8-b5-e0-b8-90-e0-b8-",
       "source": "pattaya-city",
       "official": true,
@@ -418,168 +419,83 @@
       }
     },
     {
-      "id": "news-pattaya-tomorrowland-thailand-organiser-awa",
-      "source": "thaiger-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
-        "tourism",
-        "event",
-        "money",
-        "leisure"
-      ],
-      "date": "2026-12-18T09:18:56.000Z",
-      "link": "https://thethaiger.com/news/pattaya/tomorrowland-thailand-organiser-awaits-payment-from-tat",
-      "image": "images/news/991814397882.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT",
-        "en": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT"
-      },
-      "summary": {
-        "ru": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT Legacy The organiser of Tomorrowland Thailand reportedly has yet to receive confirmation from the Tourism Authority of Thailand (TAT) regarding a second payment of 158 million baht…",
-        "en": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT Legacy The organiser of Tomorrowland Thailand reportedly has yet to receive confirmation from the Tourism Authority of Thailand (TAT) regarding a second payment of 158 million baht…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Pattaya Tomorrowland organiser awaits 158 million baht payment from TAT"
-      }
-    },
-    {
-      "id": "news-2026-12-27-suvarnabhumi-struggles-with-1000",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "visa",
-        "transport",
-        "leisure"
-      ],
-      "date": "2026-12-27T10:31:55.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/27/suvarnabhumi-struggles-with-100000-daily-arrivals-as-passenger-numbers-exceed-capacity/",
-      "image": "images/news/2aaedda6cc63.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity",
-        "en": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity"
-      },
-      "summary": {
-        "ru": "BANGKOK — Thai authorities are stepping up efforts to ease congestion at Suvarnabhumi Airport as international passenger arrivals reach approximately 100,000 per day during the peak tourism season, far exceeding the immigration hall’s daily capacity of around…",
-        "en": "BANGKOK — Thai authorities are stepping up efforts to ease congestion at Suvarnabhumi Airport as international passenger arrivals reach approximately 100,000 per day during the peak tourism season, far exceeding the immigration hall’s daily capacity of around…"
-      },
-      "original": {
-        "lang": "en",
-        "title": "Suvarnabhumi struggles with 100,000 daily arrivals as passenger numbers exceed capacity"
-      }
-    },
-    {
-      "id": "tech-2026-12-28-ptt-offers-1-baht-per-litre-fuel",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "money",
-        "leisure"
-      ],
-      "date": "2026-12-28T02:40:29.000Z",
-      "link": "https://www.khaosodenglish.com/tech/2026/12/28/ptt-offers-1-baht-per-litre-fuel-discount-for-five-days-over-new-year/",
-      "image": "images/news/d9cb680cb4b7.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "PTT offers 1-baht-per-litre fuel discount for five days over New Year",
-        "en": "PTT offers 1-baht-per-litre fuel discount for five days over New Year"
-      },
-      "summary": {
-        "ru": "PTT Group is offering motorists a New Year gift with a fuel price reduction of 1 baht per litre across all standard-grade fuels at PTT Stations nationwide from 30 December 2026 to 3 January 2027, aiming to ease travel expenses during the holiday period.",
-        "en": "PTT Group is offering motorists a New Year gift with a fuel price reduction of 1 baht per litre across all standard-grade fuels at PTT Stations nationwide from 30 December 2026 to 3 January 2027, aiming to ease travel expenses during the holiday period."
-      },
-      "original": {
-        "lang": "en",
-        "title": "PTT offers 1-baht-per-litre fuel discount for five days over New Year"
-      }
-    },
-    {
-      "id": "thailand-general-3379127-ending-thaicambodia-dis",
+      "id": "thailand-general-3379526-chadchart-balances-city",
       "source": "bangkokpost",
       "official": false,
       "tags": [
         "thailand",
-        "visa",
-        "event"
+        "money",
+        "weather"
       ],
-      "date": "2026-12-27T22:02:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379127/ending-thaicambodia-dispute-will-take-time",
+      "date": "2026-12-28T23:11:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379526/chadchart-balances-city-ambitions",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Ending Thai-Cambodia dispute 'will take time'",
-        "en": "Ending Thai-Cambodia dispute 'will take time'"
+        "ru": "Чадчарт балансирует амбиции города",
+        "en": "Chadchart balances city ambitions"
       },
       "summary": {
-        "ru": "Thailand and Cambodia are showing greater willingness to ease tensions, but resolving disputes over their land and maritime borders will take time, Foreign Affairs Minister Sihasak Phuangketkeow said Sunday.",
-        "en": "Thailand and Cambodia are showing greater willingness to ease tensions, but resolving disputes over their land and maritime borders will take time, Foreign Affairs Minister Sihasak Phuangketkeow said Sunday."
+        "ru": "Губернатор Бангкока Чадчарт Ситтипунт хочет привлечь международный бизнес, одновременно улучшая жизнь жителей, но бремя Зеленой линии в 6 миллиардов бат обнажает финансовые ограничения города.",
+        "en": "Bangkok Governor Chadchart Sittipunt wants to attract international businesses while improving residents' lives, but a 6-billion-baht Green Line burden exposes the city's financial constraints."
       },
       "original": {
         "lang": "en",
-        "title": "Ending Thai-Cambodia dispute 'will take time'"
+        "title": "Chadchart balances city ambitions"
       }
     },
     {
-      "id": "news-2026-12-27-hlun-solos-brother-questions-mis",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "tourism",
-        "transport"
-      ],
-      "date": "2026-12-27T11:42:11.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/27/hlun-solos-brother-questions-missing-belongings-returned-from-georgia/",
-      "image": "images/news/2487ec16a18a.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Hlun Solo’s brother questions missing belongings returned from Georgia",
-        "en": "Hlun Solo’s brother questions missing belongings returned from Georgia"
-      },
-      "summary": {
-        "ru": "27 December 2026 — The brother of Thai travel YouTuber Hlun Solo says some of his belongings are missing after Georgian officials returned part of his property nearly five months after his death. Hlun Solo, whose real name was Boworntat Pengsuk, was 26.",
-        "en": "27 December 2026 — The brother of Thai travel YouTuber Hlun Solo says some of his belongings are missing after Georgian officials returned part of his property nearly five months after his death. Hlun Solo, whose real name was Boworntat Pengsuk, was 26."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Hlun Solo’s brother questions missing belongings returned from Georgia"
-      }
-    },
-    {
-      "id": "news-pattaya-indian-tourist-missing-scuba-dive-k",
-      "source": "thaiger-pattaya",
+      "id": "news-2026-12-23-chinese-man-arrested-for-luring-",
+      "source": "khaosod-pattaya",
       "official": false,
       "tags": [
         "pattaya",
         "thailand",
         "tourism",
-        "transport",
-        "leisure",
+        "money",
         "safety"
       ],
-      "date": "2026-12-21T07:02:30.000Z",
-      "link": "https://thethaiger.com/news/pattaya/indian-tourist-missing-scuba-dive-koh-larn-pattaya",
-      "image": "images/news/c1dbab5f20e1.jpg",
+      "date": "2026-12-23T10:35:23.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/23/chinese-man-arrested-for-luring-chinese-woman-to-thailand-with-fake-job-offer-and-extorting-her/",
+      "image": "images/news/a1e03ec09724.jpg",
       "lang": "en",
       "title": {
-        "ru": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn",
-        "en": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn"
+        "ru": "Китаец арестован за то, что заманил китаянку в Таиланд фальшивым предложением о работе и вымогал у нее",
+        "en": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her"
       },
       "summary": {
-        "ru": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn Legacy A 31 year old Indian woman went missing during a scuba diving trip off Koh Larn near Pattaya on December 20 after the Thai staff member assigned to dive with her resurfaced alone.",
-        "en": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn Legacy A 31 year old Indian woman went missing during a scuba diving trip off Koh Larn near Pattaya on December 20 after the Thai staff member assigned to dive with her resurfaced alone."
+        "ru": "ЧОНБУРИ — 23 декабря 2026 года. Туристическая полиция арестовала 26-летнего китайца через 14 дней после того, как китаянка сообщила, что ее заманили в Таиланд с предложением о работе, затем угрожали, держали под стражей и заставили отдать деньги.",
+        "en": "CHONBURI — 23 December 2026, Tourist police arrested a 26-year-old Chinese man, 14 days after a Chinese woman reported being lured to Thailand with a job offer, then threatened, confined and forced to hand over money."
       },
       "original": {
         "lang": "en",
-        "title": "Indian tourist missing after scuba dive off Pattaya’s Koh Larn"
+        "title": "Chinese man arrested for luring Chinese woman to Thailand with fake job offer and extorting her"
+      }
+    },
+    {
+      "id": "thailand-general-3379475-frost-grips-northern-vi",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "weather",
+        "leisure"
+      ],
+      "date": "2026-12-28T21:56:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379475/frost-grips-northern-villages-as-rising-seas-flood-the-south",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Мороз охватывает северные деревни, а поднимающееся уровень моря затопляет юг",
+        "en": "Frost grips northern villages as rising seas flood the South"
+      },
+      "summary": {
+        "ru": "В понедельник в горных деревнях на севере Таиланда образовался иней, когда приливы затопили прибрежные поселения в Сурат Тани, вынудив жителей и спасателей перевезти имущество в безопасное место.",
+        "en": "Frost formed in mountain villages in northern Thailand on Monday as high tides flooded coastal communities in Surat Thani, forcing residents and rescue workers to move belongings to safety."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Frost grips northern villages as rising seas flood the South"
       }
     },
     {
@@ -608,52 +524,160 @@
       }
     },
     {
-      "id": "thailand-general-3379121-thailand-seeks-help-fro",
+      "id": "news-2026-12-23-dutch-man-dies-after-motorcycle-",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "safety"
+      ],
+      "date": "2026-12-23T07:48:46.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/23/dutch-man-dies-after-motorcycle-hits-tree-with-speedometer-stuck-at-140/",
+      "image": "images/news/3af6fedaf3c3.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Голландец погиб после того, как мотоцикл врезался в дерево, спидометр застрял на отметке 140",
+        "en": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140"
+      },
+      "summary": {
+        "ru": "ЧОНБУРИ — 23 декабря 2026 года 64-летний голландец погиб после того, как его мотоцикл упал на повороте в Паттайе и врезался в дерево в центральной резервации. Полиция сообщила, что спидометр, оторвавшийся от места крушения, застрял на отметке 140. Видеонаблюдение показывает, что он ехал один.",
+        "en": "CHONBURI — 23 December 2026, a 64-year-old Dutch man died after his motorcycle fell on a bend in Pattaya, and he struck a tree on the central reservation. Police said the speedometer, which came off the wreck, was stuck at 140. CCTV shows he was riding alone."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Dutch man dies after motorcycle hits tree with speedometer stuck at 140"
+      }
+    },
+    {
+      "id": "news-2026-12-17-russian-streamer-arrested-after-",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "visa",
+        "transport",
+        "leisure",
+        "safety"
+      ],
+      "date": "2026-12-17T03:57:50.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/17/russian-streamer-arrested-after-throwing-bottle-at-woman-during-pattaya-livestream/",
+      "image": "images/news/ca170c09ea95.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Российский стример арестован после того, как бросил бутылку в женщину во время прямой трансляции в Паттайе",
+        "en": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
+      },
+      "summary": {
+        "ru": "САМУТ ПРАКАН — 17 декабря 2026 г. Российский стример, известный как Big Boy, был арестован после того, как на видео видно, как он бросает бутылку спиртного в женщину во время прямой трансляции на вилле с бассейном в Паттайе.",
+        "en": "SAMUT PRAKAN — 17 December 2026, A Russian streamer known as Big Boy has been arrested after a video showed him throwing a liquor bottle at a woman during a livestream at a Pattaya pool villa."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
+      }
+    },
+    {
+      "id": "thailand-general-3379472-obesity-treatment-expan",
       "source": "bangkokpost",
       "official": false,
       "tags": [
         "thailand",
-        "visa"
+        "leisure"
       ],
-      "date": "2026-12-27T21:57:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379121/thailand-seeks-help-from-china-myanmar-laos-to-tackle-mining-pollution",
+      "date": "2026-12-29T00:14:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379472/obesity-treatment-expands",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Thailand seeks help from China, Myanmar, Laos to tackle mining pollution",
-        "en": "Thailand seeks help from China, Myanmar, Laos to tackle mining pollution"
+        "ru": "Лечение ожирения расширяется",
+        "en": "Obesity treatment expands"
       },
       "summary": {
-        "ru": "Thailand will seek cooperation from China, Myanmar and Laos to tackle cross-border pollution from mining, proposing inspections of 33 mines and joint water-quality monitoring at the fifth Mekong-Lancang Cooperation (MLC) Leaders' Meeting in China.",
-        "en": "Thailand will seek cooperation from China, Myanmar and Laos to tackle cross-border pollution from mining, proposing inspections of 33 mines and joint water-quality monitoring at the fifth Mekong-Lancang Cooperation (MLC) Leaders' Meeting in China."
+        "ru": "Университетская больница Таммасат расширяет свою программу лечения ожирения, поскольку почти половина населения Таиланда в возрасте 15 лет и старше в настоящее время имеет избыточный вес или страдает ожирением, что вызывает обеспокоенность по поводу связанных с этим хронических заболеваний.",
+        "en": "Thammasat University Hospital is expanding its obesity treatment programme as nearly half of Thailand's population aged 15 and over is now overweight or obese, raising concerns about related chronic diseases."
       },
       "original": {
         "lang": "en",
-        "title": "Thailand seeks help from China, Myanmar, Laos to tackle mining pollution"
+        "title": "Obesity treatment expands"
       }
     },
     {
-      "id": "thailand-politics-3379190-senate-urges-action-to",
-      "source": "bangkokpost",
+      "id": "tech-2026-12-29-move-over-shopee-thailand-plans-",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "money",
+        "weather"
+      ],
+      "date": "2026-12-29T04:15:32.000Z",
+      "link": "https://www.khaosodenglish.com/tech/2026/12/29/move-over-shopee-thailand-plans-its-own-online-marketplace/",
+      "image": "images/news/ab53437a1eaa.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Подвинься, Шопи? Таиланд планирует создать собственный онлайн-рынок",
+        "en": "Move over, Shopee? Thailand plans its own online marketplace"
+      },
+      "summary": {
+        "ru": "БАНГКОК — 29 декабря 2026 года. Таиланд готовится к запуску поддерживаемой правительством платформы онлайн-торговли, взимающей с продавцов комиссию в размере 5%, конкурируя с гигантами электронной коммерции Shopee, Lazada и TikTok Shop.",
+        "en": "BANGKOK — 29 December 2026, Thailand is preparing to launch a government-backed online shopping platform charging sellers a 5% commission, taking on e-commerce giants Shopee, Lazada and TikTok Shop."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Move over, Shopee? Thailand plans its own online marketplace"
+      }
+    },
+    {
+      "id": "news-2026-12-29-thai-senator-claims-japanese-eat",
+      "source": "khaosod",
       "official": false,
       "tags": [
         "thailand"
       ],
-      "date": "2026-12-27T22:33:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/politics/3379190/senate-urges-action-to-reverse-thailands-falling-birth-rate",
-      "image": "",
+      "date": "2026-12-29T04:04:24.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/29/thai-senator-claims-japanese-eat-raw-fish-because-others-would-steal-it-if-they-took-too-long-to-cook/",
+      "image": "images/news/2d08c894cd47.jpg",
       "lang": "en",
       "title": {
-        "ru": "Senate urges action to reverse Thailand's falling birth rate",
-        "en": "Senate urges action to reverse Thailand's falling birth rate"
+        "ru": "Тайский сенатор утверждает, что японцы едят сырую рыбу, потому что другие украли бы ее, если бы они готовили слишком долго",
+        "en": "Thai senator claims Japanese eat raw fish because others would steal it if they took too long to cook"
       },
       "summary": {
-        "ru": "Financial insecurity, unstable employment and rising childcare costs are discouraging Thais from having children, raising concerns about the country's demographic and economic future.",
-        "en": "Financial insecurity, unstable employment and rising childcare costs are discouraging Thais from having children, raising concerns about the country's demographic and economic future."
+        "ru": "БАНГКОК – Тайский сенатор Деча Нуталаи предложил необычное объяснение того, почему японцы едят сырую рыбу, заявив, что из-за большой численности населения страны людям приходилось быстро съедать улов, прежде чем другие могли его украсть.",
+        "en": "BANGKOK — Thai Senator Decha Nutalai has offered an unusual explanation for why Japanese people eat raw fish, claiming that the country’s large population meant people had to eat their catch quickly before others could snatch it away."
       },
       "original": {
         "lang": "en",
-        "title": "Senate urges action to reverse Thailand's falling birth rate"
+        "title": "Thai senator claims Japanese eat raw fish because others would steal it if they took too long to cook"
+      }
+    },
+    {
+      "id": "news-2026-12-22-three-us-navy-ships-with-4000-sa",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "leisure"
+      ],
+      "date": "2026-12-22T11:05:17.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/22/three-us-navy-ships-with-4000-sailors-visit-pattaya-boosting-year-end-economy/",
+      "image": "images/news/76c73bbac228.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Три корабля ВМС США с 4000 моряками посетили Паттайю, что способствовало росту экономики в конце года",
+        "en": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
+      },
+      "summary": {
+        "ru": "По сообщениям, группа ВМС США из трех кораблей, на борту которых находится более 4000 моряков и морских пехотинцев, посещает Таиланд с запланированным заходом в порт. Целью визита является отдых после морских операций и развитие связей между Таиландом и Соединенными Штатами.",
+        "en": "A US Navy group of three ships carrying more than 4,000 sailors and Marines is visiting Thailand for a scheduled port call, according to reports. The visit is for rest after maritime operations and to promote ties between Thailand and the United States."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
       }
     }
   ]
