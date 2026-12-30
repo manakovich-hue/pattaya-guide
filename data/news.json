@@ -1,6 +1,6 @@
 {
-  "version": 24,
-  "updatedAt": "2026-12-29T04:36:04.736Z",
+  "version": 25,
+  "updatedAt": "2026-12-30T03:20:30.106Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -96,7 +96,34 @@
   ],
   "items": [
     {
-      "id": "2026-12-25-f0-9f-8e-a1-e2-9c-a8-e0-b9-80-e0-b8-a",
+      "id": "2026-12-29-f0-9f-a4-9d-e2-9a-a1-e0-b9-80-e0-b8-a",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "tourism",
+        "event"
+      ],
+      "date": "2026-12-29T07:32:56.000Z",
+      "link": "https://pattaya.go.th/2026/12/29/%f0%9f%a4%9d%e2%9a%a1%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2-%e0%b8%88%e0%b8%b1%e0%b8%9a%e0%b8%a1%e0%b8%b7%e0%b8%ad-%e0%b8%81%e0%b8%9f%e0%b8%a0/",
+      "image": "images/news/2282ada3bb98.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "Pattaya City joins hands with PEA to invite Pattaya residents to join the public sector solar project, install a solar roof, and receive support up to 75,000 baht until March 2027.",
+        "en": "Pattaya City joins hands with PEA to invite Pattaya residents to join the public sector solar project, install a solar roof, and receive support up to 75,000 baht until March 2027."
+      },
+      "summary": {
+        "ru": "Pattaya City joins hands with PEA to invite Pattaya residents to join the public sector solar project, install a solar roof, and receive support up to 75,000 baht until March 2027 (No. 1,375/69 dated 29 Dec. 2026) (29 Dec. 2026) at 10:00 a.m.",
+        "en": "Pattaya City joins hands with PEA to invite Pattaya residents to join the public sector solar project, install a solar roof, and receive support up to 75,000 baht until March 2027 (No. 1,375/69 dated 29 Dec. 2026) (29 Dec. 2026) at 10:00 a.m."
+      },
+      "original": {
+        "lang": "th",
+        "title": "เมืองพัทยา จับมือ กฟภ. ชวนชาวพัทยาร่วมโครงการโซลาร์ภาคประชาชน ติดโซลาร์รูฟ รับสิทธิ์สนับสนุนสูงสุด 75,000 บาท ถึงมีนาคม 2570"
+      }
+    },
+    {
+      "id": "2026-12-29-e0-b8-a3-e0-b8-ad-e0-b8-87-e0-b8-9a-e",
       "source": "pattaya-city",
       "official": true,
       "tags": [
@@ -104,73 +131,75 @@
         "pattaya",
         "event"
       ],
-      "date": "2026-12-25T08:03:43.000Z",
-      "link": "https://pattaya.go.th/2026/12/25/%f0%9f%8e%a1%e2%9c%a8%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%8a%e0%b8%a7%e0%b8%99%e0%b8%aa%e0%b8%b1%e0%b8%a1%e0%b8%9c%e0%b8%b1%e0%b8%aa/",
-      "image": "images/news/28f8ddfd7a91.jpg",
+      "date": "2026-12-29T07:31:13.000Z",
+      "link": "https://pattaya.go.th/2026/12/29/%e0%b8%a3%e0%b8%ad%e0%b8%87%e0%b8%9a%e0%b8%ad%e0%b8%a2%e0%b8%a5%e0%b8%87%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%95%e0%b8%a3%e0%b8%a7%e0%b8%88%e0%b8%84%e0%b8%a7%e0%b8%b2/",
+      "image": "images/news/aa7875d2ff15.jpg",
       "lang": "th",
       "title": {
-        "ru": "เมืองพัทยาชวนสัมผัสเสน่ห์ย่านเก่า อิ่มอร่อยกับของกินพื้นถิ่นและอาหารทะเลสดๆ ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 เริ่ม..เสาร์ที่ 26 ธ.ค.นี้ 16.00 น.เป็นต้นไป!!",
-        "en": "เมืองพัทยาชวนสัมผัสเสน่ห์ย่านเก่า อิ่มอร่อยกับของกินพื้นถิ่นและอาหารทะเลสดๆ ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 เริ่ม..เสาร์ที่ 26 ธ.ค.นี้ 16.00 น.เป็นต้นไป!!"
+        "ru": "Deputy Boy went to the area to inspect the readiness of the Pattaya Countdown 2027 venue, preparing the stage and area to accommodate tourists.",
+        "en": "Deputy Boy went to the area to inspect the readiness of the Pattaya Countdown 2027 venue, preparing the stage and area to accommodate tourists."
       },
       "summary": {
-        "ru": "เดินชิม เดินชิล ถ่ายรูปเช็กอินย่านชุมชนเก่า พร้อมรวบรวมร้านอาหารพื้นถิ่นและซีฟู้ดกว่า 180 ร้านค้า 26 ธ.ค. 2026 – 31 ม.ค. 2027 (เฉพาะวันเสาร์–อาทิตย์ เท่านั้น) 16.00 – 22.30 น.",
-        "en": "เดินชิม เดินชิล ถ่ายรูปเช็กอินย่านชุมชนเก่า พร้อมรวบรวมร้านอาหารพื้นถิ่นและซีฟู้ดกว่า 180 ร้านค้า 26 ธ.ค. 2026 – 31 ม.ค. 2027 (เฉพาะวันเสาร์–อาทิตย์ เท่านั้น) 16.00 – 22.30 น."
+        "ru": "Deputy Boy went to the area to inspect the readiness of the venue for the Pattaya Countdown 2027 event, preparing the stage and area to accommodate tourists. Yesterday (28 December 2026) Mr. Damrongkiat Phinijkarn, Deputy Mayor of Pattaya City (Rong Boy) went to the area to inspect the readiness for the Pattaya Countdown 2027 event...",
+        "en": "Deputy Boy went to the area to inspect the readiness of the venue for the Pattaya Countdown 2027 event, preparing the stage and area to accommodate tourists. Yesterday (28 December 2026) Mr. Damrongkiat Phinijkarn, Deputy Mayor of Pattaya City (Rong Boy) went to the area to inspect the readiness for the Pattaya Countdown 2027 event..."
       },
       "original": {
         "lang": "th",
-        "title": "เมืองพัทยาชวนสัมผัสเสน่ห์ย่านเก่า อิ่มอร่อยกับของกินพื้นถิ่นและอาหารทะเลสดๆ ในงาน “เดินกินถิ่นนาเกลือ” ปีที่ 18 เริ่ม..เสาร์ที่ 26 ธ.ค.นี้ 16.00 น.เป็นต้นไป!!"
+        "title": "รองบอยลงพื้นที่ตรวจความพร้อมสถานที่จัดงาน Pattaya Countdown 2027 เตรียมเวทีและพื้นที่รองรับนักท่องเที่ยว"
       }
     },
     {
-      "id": "2026-12-25-f0-9f-8c-a4-ef-b8-8f-e0-b8-a3-e0-b8-b",
+      "id": "2026-12-29-f0-9f-93-a2-e0-b8-82-e0-b8-ad-e0-b9-8",
       "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
         "pattaya",
-        "weather"
+        "tourism",
+        "event"
       ],
-      "date": "2026-12-25T03:53:33.000Z",
-      "link": "https://pattaya.go.th/2026/12/25/%f0%9f%8c%a4%ef%b8%8f%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%a0%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b9%83%e0%b8%99-10/",
-      "image": "images/news/42275a7cc37b.jpg",
+      "date": "2026-12-29T07:29:36.000Z",
+      "link": "https://pattaya.go.th/2026/12/29/%f0%9f%93%a2%e0%b8%82%e0%b8%ad%e0%b9%80%e0%b8%8a%e0%b8%b4%e0%b8%8d%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%8a%e0%b8%b2%e0%b8%8a%e0%b8%99%e0%b8%a3%e0%b9%88%e0%b8%a7%e0%b8%a1%e0%b8%a5%e0%b8%87%e0%b8%97/",
+      "image": "images/news/09210b37f27a.jpg",
       "lang": "th",
       "title": {
-        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น.",
-        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น."
+        "ru": "Inviting the public to register for the public sector solar project. Receive government support up to 75,000 baht",
+        "en": "Inviting the public to register for the public sector solar project. Receive government support up to 75,000 baht"
       },
       "summary": {
-        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 20.76 ไมโครกรัม/ลบ.ม.",
-        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 20.76 ไมโครกรัม/ลบ.ม."
+        "ru": "Inviting the public to register for the public sector solar project. Receive government support up to 75,000 baht from the Provincial Electricity Authority. Pattaya City Branch We invite interested citizens to join the project. Public sector solar To promote the use of clean energy and solar energy in households…",
+        "en": "Inviting the public to register for the public sector solar project. Receive government support up to 75,000 baht from the Provincial Electricity Authority. Pattaya City Branch We invite interested citizens to join the project. Public sector solar To promote the use of clean energy and solar energy in households…"
       },
       "original": {
         "lang": "th",
-        "title": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 25 ธันวาคม 2569 เมื่อเวลา 06.00 น."
+        "title": "ขอเชิญประชาชนร่วมลงทะเบียนโครงการโซลาร์ภาคประชาชน รับเงินสนับสนุนจากภาครัฐสูงสุด 75,000 บาท"
       }
     },
     {
-      "id": "2026-12-22-f0-9f-a4-9d-f0-9f-8f-ab-e0-b9-80-e0-b",
+      "id": "2026-12-29-f0-9f-91-a8-f0-9f-8f-bb-f0-9f-92-bc-e",
       "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
         "pattaya",
-        "tourism"
+        "tourism",
+        "event"
       ],
-      "date": "2026-12-22T08:04:48.000Z",
-      "link": "https://pattaya.go.th/2026/12/22/%f0%9f%a4%9d%f0%9f%8f%ab%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9c%e0%b8%99%e0%b8%b6%e0%b8%81%e0%b8%81%e0%b8%b3%e0%b8%a5%e0%b8%b1/",
-      "image": "images/news/0385484e2bae.jpg",
+      "date": "2026-12-29T07:28:26.000Z",
+      "link": "https://pattaya.go.th/2026/12/29/%f0%9f%91%a8%f0%9f%8f%bb%f0%9f%92%bc%e2%9c%8d%f0%9f%8f%bb%e0%b8%99%e0%b8%b2%e0%b8%a2%e0%b8%81%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2-2/",
+      "image": "images/news/17180c93ca78.jpg",
       "lang": "th",
       "title": {
-        "ru": "​เมืองพัทยาผนึกกำลังวิทยาลัยเทคโนโลยีพระมหาไถ่ฯ หนุนงบ 1 ล้านบาท สร้างโอกาสทางการศึกษาและอาชีพที่มั่นคงแก่คนพิการ",
-        "en": "​เมืองพัทยาผนึกกำลังวิทยาลัยเทคโนโลยีพระมหาไถ่ฯ หนุนงบ 1 ล้านบาท สร้างโอกาสทางการศึกษาและอาชีพที่มั่นคงแก่คนพิการ"
+        "ru": "นายกเมืองพัทยา ให้โอวาทผู้บริหารและพนักงานบรรจุใหม่ เน้นย้ำปฏิบัติหน้าที่ด้วยความโปร่งใส ยึดประโยชน์ประชาชนเป็นสำคัญ",
+        "en": "นายกเมืองพัทยา ให้โอวาทผู้บริหารและพนักงานบรรจุใหม่ เน้นย้ำปฏิบัติหน้าที่ด้วยความโปร่งใส ยึดประโยชน์ประชาชนเป็นสำคัญ"
       },
       "summary": {
-        "ru": "​(22 ธ.ค. 2026) เวลา 10.30 น. นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนายบรรลือ กุลละวณิชย์ สมาชิกสภาเมืองพัทยา และเจ้าหน้าที่สำนักสวัสดิการสังคม พร้อมด้วยหน่วยงานที่เกี่ยวข้อง เข้าร่วมประชุมคณะกรรมการบริหารสถานศึกษา ครั้งที่ 1 ภาคเรียนที่ 2…",
-        "en": "​(22 ธ.ค. 2026) เวลา 10.30 น. นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนายบรรลือ กุลละวณิชย์ สมาชิกสภาเมืองพัทยา และเจ้าหน้าที่สำนักสวัสดิการสังคม พร้อมด้วยหน่วยงานที่เกี่ยวข้อง เข้าร่วมประชุมคณะกรรมการบริหารสถานศึกษา ครั้งที่ 1 ภาคเรียนที่ 2…"
+        "ru": "นายกเมืองพัทยา ให้โอวาทผู้บริหารและพนักงานบรรจุใหม่ เน้นย้ำปฏิบัติหน้าที่ด้วยความโปร่งใส ยึดประโยชน์ประชาชนเป็นสำคัญ (ฉบับที่ 1,372/69 ประจำวันที่ 28 ธ.ค. 2026) (28 ธ.ค. 2026) เวลา 14.30 น.",
+        "en": "นายกเมืองพัทยา ให้โอวาทผู้บริหารและพนักงานบรรจุใหม่ เน้นย้ำปฏิบัติหน้าที่ด้วยความโปร่งใส ยึดประโยชน์ประชาชนเป็นสำคัญ (ฉบับที่ 1,372/69 ประจำวันที่ 28 ธ.ค. 2026) (28 ธ.ค. 2026) เวลา 14.30 น."
       },
       "original": {
         "lang": "th",
-        "title": "​เมืองพัทยาผนึกกำลังวิทยาลัยเทคโนโลยีพระมหาไถ่ฯ หนุนงบ 1 ล้านบาท สร้างโอกาสทางการศึกษาและอาชีพที่มั่นคงแก่คนพิการ"
+        "title": "นายกเมืองพัทยา ให้โอวาทผู้บริหารและพนักงานบรรจุใหม่ เน้นย้ำปฏิบัติหน้าที่ด้วยความโปร่งใส ยึดประโยชน์ประชาชนเป็นสำคัญ"
       }
     },
     {
@@ -200,32 +229,6 @@
       "original": {
         "lang": "en",
         "title": "TAT announces twin flagship New Year countdowns at Bangkok’s Wat Arun and Ayutthaya Historical Park"
-      }
-    },
-    {
-      "id": "2026-12-23-f0-9f-8c-8c-e0-b9-80-e0-b8-95-e0-b8-b",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya",
-        "thailand"
-      ],
-      "date": "2026-12-23T09:16:52.000Z",
-      "link": "https://pattaya.go.th/2026/12/23/%f0%9f%8c%8c%e0%b9%80%e0%b8%95%e0%b8%b4%e0%b8%a1%e0%b8%aa%e0%b8%b5%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%97%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%97/",
-      "image": "images/news/c428e87ddce1.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เติมสีสันเมืองท่องเที่ยว! รองบอยหารือจัดกิจกรรมการบินโดรนในพื้นที่พัทยา",
-        "en": "เติมสีสันเมืองท่องเที่ยว! รองบอยหารือจัดกิจกรรมการบินโดรนในพื้นที่พัทยา"
-      },
-      "summary": {
-        "ru": "(23 ธันวาคม 2026) ณ ห้องรับรองรองนายกเมืองพัทยา ศาลาว่าการเมืองพัทยา นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนางสาววิภาวดี วงษ์บริสุทธิ์ ผู้อำนวยการสำนักการท่องเที่ยวฯ และเจ้าหน้าที่ที่เกี่ยวข้อง ร่วมให้การต้อนรับผู้แทนจากบริษัท Thai AAM Co.,Ltd…",
-        "en": "(23 ธันวาคม 2026) ณ ห้องรับรองรองนายกเมืองพัทยา ศาลาว่าการเมืองพัทยา นายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา พร้อมด้วยนางสาววิภาวดี วงษ์บริสุทธิ์ ผู้อำนวยการสำนักการท่องเที่ยวฯ และเจ้าหน้าที่ที่เกี่ยวข้อง ร่วมให้การต้อนรับผู้แทนจากบริษัท Thai AAM Co.,Ltd…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เติมสีสันเมืองท่องเที่ยว! รองบอยหารือจัดกิจกรรมการบินโดรนในพื้นที่พัทยา"
       }
     },
     {
@@ -314,53 +317,28 @@
       }
     },
     {
-      "id": "2026-12-23-104-e0-b8-9b-e0-b8-b5-e0-b8-90-e0-b8-",
+      "id": "2026-12-29-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
       "source": "pattaya-city",
       "official": true,
       "tags": [
         "official",
         "pattaya"
       ],
-      "date": "2026-12-23T08:15:45.000Z",
-      "link": "https://pattaya.go.th/2026/12/23/104-%e0%b8%9b%e0%b8%b5-%e0%b8%90%e0%b8%b2%e0%b8%99%e0%b8%97%e0%b8%b1%e0%b8%9e%e0%b9%80%e0%b8%a3%e0%b8%b7%e0%b8%ad%e0%b8%aa%e0%b8%b1%e0%b8%95%e0%b8%ab%e0%b8%b5%e0%b8%9a-%e0%b8%99%e0%b8%b2%e0%b8%a2/",
-      "image": "images/news/82735658e408.jpg",
+      "date": "2026-12-29T07:27:12.000Z",
+      "link": "https://pattaya.go.th/2026/12/29/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9c%e0%b8%99%e0%b8%b6%e0%b8%81%e0%b8%81%e0%b8%b3%e0%b8%a5%e0%b8%b1%e0%b8%87%e0%b8%88%e0%b8%b4%e0%b8%95/",
+      "image": "images/news/312b31c74039.jpg",
       "lang": "th",
       "title": {
-        "ru": "104 ปี ฐานทัพเรือสัตหีบ! นายกเมืองพัทยาร่วมแสดงความยินดี สานสัมพันธ์หน่วยงานภาครัฐ",
-        "en": "104 ปี ฐานทัพเรือสัตหีบ! นายกเมืองพัทยาร่วมแสดงความยินดี สานสัมพันธ์หน่วยงานภาครัฐ"
+        "ru": "เมืองพัทยาผนึกกำลังจิตอาสา ทำความดีถวายพระเจ้าตากสินมหาราช น้อมรำลึกพระมหากรุณาธิคุณกอบกู้เอกราชชาติไทย",
+        "en": "เมืองพัทยาผนึกกำลังจิตอาสา ทำความดีถวายพระเจ้าตากสินมหาราช น้อมรำลึกพระมหากรุณาธิคุณกอบกู้เอกราชชาติไทย"
       },
       "summary": {
-        "ru": "(23 ธันวาคม 2026) ณ อาคารกองบัญชาการฐานทัพเรือสัตหีบ นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา นายวชิร ทองดีเลิศ ผู้ช่วยเลขานุการนายกเมืองพัทยา เข้าร่วมงานวันคล้ายวันสถาปนาฐานทัพเรือสัตหีบ ครบรอบ 104 ปี…",
-        "en": "(23 ธันวาคม 2026) ณ อาคารกองบัญชาการฐานทัพเรือสัตหีบ นายปรเมศวร์ งามพิเชษฐ์ นายกเมืองพัทยา พร้อมด้วยนายดำรงค์เกียรติ พินิจการ รองนายกเมืองพัทยา นายวชิร ทองดีเลิศ ผู้ช่วยเลขานุการนายกเมืองพัทยา เข้าร่วมงานวันคล้ายวันสถาปนาฐานทัพเรือสัตหีบ ครบรอบ 104 ปี…"
+        "ru": "เมืองพัทยาผนึกกำลังจิตอาสา ทำความดีถวายพระเจ้าตากสินมหาราช น้อมรำลึกพระมหากรุณาธิคุณกอบกู้เอกราชชาติไทย (28 ธันวาคม 2026) นายอิสรา เจริญชาศรี รองผู้ว่าราชการจังหวัดชลบุรี เป็นประธานในกิจกรรมจิตอาสาบำเพ็ญสาธารณประโยชน์ เนื่องในวันสมเด็จพระเจ้าตากสินมหาราช…",
+        "en": "เมืองพัทยาผนึกกำลังจิตอาสา ทำความดีถวายพระเจ้าตากสินมหาราช น้อมรำลึกพระมหากรุณาธิคุณกอบกู้เอกราชชาติไทย (28 ธันวาคม 2026) นายอิสรา เจริญชาศรี รองผู้ว่าราชการจังหวัดชลบุรี เป็นประธานในกิจกรรมจิตอาสาบำเพ็ญสาธารณประโยชน์ เนื่องในวันสมเด็จพระเจ้าตากสินมหาราช…"
       },
       "original": {
         "lang": "th",
-        "title": "104 ปี ฐานทัพเรือสัตหีบ! นายกเมืองพัทยาร่วมแสดงความยินดี สานสัมพันธ์หน่วยงานภาครัฐ"
-      }
-    },
-    {
-      "id": "2026-12-22-e0-b9-80-e0-b8-a1-e0-b8-b7-e0-b8-ad-e",
-      "source": "pattaya-city",
-      "official": true,
-      "tags": [
-        "official",
-        "pattaya"
-      ],
-      "date": "2026-12-22T07:36:24.000Z",
-      "link": "https://pattaya.go.th/2026/12/22/%e0%b9%80%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b8%87%e0%b8%9e%e0%b8%b1%e0%b8%97%e0%b8%a2%e0%b8%b2%e0%b8%9c%e0%b8%99%e0%b8%b6%e0%b8%81%e0%b8%81%e0%b8%b3%e0%b8%a5%e0%b8%b1%e0%b8%87%e0%b8%ab%e0%b8%99%e0%b9%88/",
-      "image": "images/news/2a1ed889206c.jpg",
-      "lang": "th",
-      "title": {
-        "ru": "เมืองพัทยาผนึกกำลังหน่วยงานภาครัฐ คุมเข้มตรวจสอบกระเช้าของขวัญปีใหม่ ยกระดับมาตรฐานสินค้า สร้างความมั่นใจผู้บริโภค",
-        "en": "เมืองพัทยาผนึกกำลังหน่วยงานภาครัฐ คุมเข้มตรวจสอบกระเช้าของขวัญปีใหม่ ยกระดับมาตรฐานสินค้า สร้างความมั่นใจผู้บริโภค"
-      },
-      "summary": {
-        "ru": "(22 ธันวาคม 2026) นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา ลงพื้นที่ตรวจสอบผู้ประกอบการจำหน่ายกระเช้าของขวัญ ณ ท็อปส์ สาขาอเวนิว พัทยา เพื่อกำกับดูแลมาตรฐานสินค้าและคุ้มครองสิทธิผู้บริโภคในช่วงเทศกาลปีใหม่…",
-        "en": "(22 ธันวาคม 2026) นายวุฒิศักดิ์ เริ่มกิจการ รองนายกเมืองพัทยา ลงพื้นที่ตรวจสอบผู้ประกอบการจำหน่ายกระเช้าของขวัญ ณ ท็อปส์ สาขาอเวนิว พัทยา เพื่อกำกับดูแลมาตรฐานสินค้าและคุ้มครองสิทธิผู้บริโภคในช่วงเทศกาลปีใหม่…"
-      },
-      "original": {
-        "lang": "th",
-        "title": "เมืองพัทยาผนึกกำลังหน่วยงานภาครัฐ คุมเข้มตรวจสอบกระเช้าของขวัญปีใหม่ ยกระดับมาตรฐานสินค้า สร้างความมั่นใจผู้บริโภค"
+        "title": "เมืองพัทยาผนึกกำลังจิตอาสา ทำความดีถวายพระเจ้าตากสินมหาราช น้อมรำลึกพระมหากรุณาธิคุณกอบกู้เอกราชชาติไทย"
       }
     },
     {
@@ -419,29 +397,54 @@
       }
     },
     {
-      "id": "thailand-general-3379526-chadchart-balances-city",
+      "id": "thailand-general-3379903-krabi-airport-sees-3-mi",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "thailand",
-        "money",
-        "weather"
+        "tourism",
+        "transport"
       ],
-      "date": "2026-12-28T23:11:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379526/chadchart-balances-city-ambitions",
+      "date": "2026-12-29T23:22:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379903/krabi-airport-sees-3-million-passengers-in-2026",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Чадчарт балансирует амбиции города",
-        "en": "Chadchart balances city ambitions"
+        "ru": "Krabi airport sees 3 million passengers in 2026",
+        "en": "Krabi airport sees 3 million passengers in 2026"
       },
       "summary": {
-        "ru": "Губернатор Бангкока Чадчарт Ситтипунт хочет привлечь международный бизнес, одновременно улучшая жизнь жителей, но бремя Зеленой линии в 6 миллиардов бат обнажает финансовые ограничения города.",
-        "en": "Bangkok Governor Chadchart Sittipunt wants to attract international businesses while improving residents' lives, but a 6-billion-baht Green Line burden exposes the city's financial constraints."
+        "ru": "KRABI &mdash; Krabi International Airport handled more than 3 million passengers in 2026, reflecting growing tourism demand and its role in supporting the southern region's economy.",
+        "en": "KRABI &mdash; Krabi International Airport handled more than 3 million passengers in 2026, reflecting growing tourism demand and its role in supporting the southern region's economy."
       },
       "original": {
         "lang": "en",
-        "title": "Chadchart balances city ambitions"
+        "title": "Krabi airport sees 3 million passengers in 2026"
+      }
+    },
+    {
+      "id": "news-bangkok-2026-12-29-bangkok-reviews-its-2026",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "weather"
+      ],
+      "date": "2026-12-29T10:52:23.000Z",
+      "link": "https://www.khaosodenglish.com/news/bangkok/2026/12/29/bangkok-reviews-its-2026-achievements-and-unveils-2027-plans-for-skywalks-and-600-bike-sharing-stations/",
+      "image": "images/news/db89ad18384d.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Bangkok reviews its 2026 achievements and unveils 2027 plans for skywalks and 600 bike-sharing stations",
+        "en": "Bangkok reviews its 2026 achievements and unveils 2027 plans for skywalks and 600 bike-sharing stations"
+      },
+      "summary": {
+        "ru": "BANGKOK — 29 December 2026, Bangkok Governor Chadchart Sittipunt has outlined the city’s development plans for 2027, including new skywalk connections, 600 bike-sharing stations and a tourism website designed to draw visitors to neighbourhoods across the…",
+        "en": "BANGKOK — 29 December 2026, Bangkok Governor Chadchart Sittipunt has outlined the city’s development plans for 2027, including new skywalk connections, 600 bike-sharing stations and a tourism website designed to draw visitors to neighbourhoods across the…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Bangkok reviews its 2026 achievements and unveils 2027 plans for skywalks and 600 bike-sharing stations"
       }
     },
     {
@@ -473,29 +476,28 @@
       }
     },
     {
-      "id": "thailand-general-3379475-frost-grips-northern-vi",
+      "id": "thailand-general-3379804-bus-rail-operators-boos",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "thailand",
-        "weather",
-        "leisure"
+        "tourism",
+        "weather"
       ],
-      "date": "2026-12-28T21:56:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379475/frost-grips-northern-villages-as-rising-seas-flood-the-south",
+      "date": "2026-12-29T22:53:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379804/bus-rail-operators-boost-services-for-holiday-rush",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Мороз охватывает северные деревни, а поднимающееся уровень моря затопляет юг",
-        "en": "Frost grips northern villages as rising seas flood the South"
+        "ru": "Bus, rail operators boost services for holiday rush",
+        "en": "Bus, rail operators boost services for holiday rush"
       },
       "summary": {
-        "ru": "В понедельник в горных деревнях на севере Таиланда образовался иней, когда приливы затопили прибрежные поселения в Сурат Тани, вынудив жителей и спасателей перевезти имущество в безопасное место.",
-        "en": "Frost formed in mountain villages in northern Thailand on Monday as high tides flooded coastal communities in Surat Thani, forcing residents and rescue workers to move belongings to safety."
+        "ru": "Bus and rail operators are preparing for heavier passenger traffic towards the year-end holiday, with bus services expected to carry 120,000 people and additional train services arranged to meet demand.",
+        "en": "Bus and rail operators are preparing for heavier passenger traffic towards the year-end holiday, with bus services expected to carry 120,000 people and additional train services arranged to meet demand."
       },
       "original": {
         "lang": "en",
-        "title": "Frost grips northern villages as rising seas flood the South"
+        "title": "Bus, rail operators boost services for holiday rush"
       }
     },
     {
@@ -549,108 +551,80 @@
       }
     },
     {
-      "id": "news-2026-12-17-russian-streamer-arrested-after-",
-      "source": "khaosod-pattaya",
+      "id": "news-bangkok-2026-12-30-bangkok-pm2-5-exceeds-sa",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "weather"
+      ],
+      "date": "2026-12-30T02:41:56.000Z",
+      "link": "https://www.khaosodenglish.com/news/bangkok/2026/12/30/bangkok-pm2-5-exceeds-safety-standard-with-pathum-wan-recording-highest-level/",
+      "image": "images/news/0932d5004701.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Bangkok PM2.5 exceeds safety standard, with Pathum Wan recording highest level",
+        "en": "Bangkok PM2.5 exceeds safety standard, with Pathum Wan recording highest level"
+      },
+      "summary": {
+        "ru": "30 December 2026 — Bangkok’s average PM2.5 level exceeded Thailand’s air quality standard on Wednesday morning, with Pathum Wan recording the highest concentration in the capital.",
+        "en": "30 December 2026 — Bangkok’s average PM2.5 level exceeded Thailand’s air quality standard on Wednesday morning, with Pathum Wan recording the highest concentration in the capital."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Bangkok PM2.5 exceeds safety standard, with Pathum Wan recording highest level"
+      }
+    },
+    {
+      "id": "thailand-general-3379735-drone-show-coercion-cla",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "event"
+      ],
+      "date": "2026-12-30T00:08:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379735/drone-show-coercion-claims-nixed",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Drone show coercion claims nixed",
+        "en": "Drone show coercion claims nixed"
+      },
+      "summary": {
+        "ru": "The Buri Ram Office of Learning Encouragement denies allegations that teachers and staff were forced to work behind the scenes at a 10,000-drone display during the province's Red Cross fair and pre-New Year countdown celebrations, insisting that participation…",
+        "en": "The Buri Ram Office of Learning Encouragement denies allegations that teachers and staff were forced to work behind the scenes at a 10,000-drone display during the province's Red Cross fair and pre-New Year countdown celebrations, insisting that participation…"
+      },
+      "original": {
+        "lang": "en",
+        "title": "Drone show coercion claims nixed"
+      }
+    },
+    {
+      "id": "news-2026-12-30-chinese-couple-arrested-for-sell",
+      "source": "khaosod",
       "official": false,
       "tags": [
         "pattaya",
         "thailand",
-        "tourism",
-        "visa",
-        "transport",
+        "money",
         "leisure",
         "safety"
       ],
-      "date": "2026-12-17T03:57:50.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/17/russian-streamer-arrested-after-throwing-bottle-at-woman-during-pattaya-livestream/",
-      "image": "images/news/ca170c09ea95.jpg",
+      "date": "2026-12-30T03:05:10.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/30/chinese-couple-arrested-for-selling-ketamine-vape-pods-in-pattaya/",
+      "image": "images/news/f3894c8ad675.jpg",
       "lang": "en",
       "title": {
-        "ru": "Российский стример арестован после того, как бросил бутылку в женщину во время прямой трансляции в Паттайе",
-        "en": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
+        "ru": "Chinese couple arrested for selling ketamine vape pods in Pattaya",
+        "en": "Chinese couple arrested for selling ketamine vape pods in Pattaya"
       },
       "summary": {
-        "ru": "САМУТ ПРАКАН — 17 декабря 2026 г. Российский стример, известный как Big Boy, был арестован после того, как на видео видно, как он бросает бутылку спиртного в женщину во время прямой трансляции на вилле с бассейном в Паттайе.",
-        "en": "SAMUT PRAKAN — 17 December 2026, A Russian streamer known as Big Boy has been arrested after a video showed him throwing a liquor bottle at a woman during a livestream at a Pattaya pool villa."
+        "ru": "CHONBURI — 29 December 2026, Pattaya police arrested a Chinese couple suspected of illegally selling ketamine-laced vape pods following an undercover operation, seizing a total of 115 cartridges. The operation was conducted under the direction of Pol. Maj.",
+        "en": "CHONBURI — 29 December 2026, Pattaya police arrested a Chinese couple suspected of illegally selling ketamine-laced vape pods following an undercover operation, seizing a total of 115 cartridges. The operation was conducted under the direction of Pol. Maj."
       },
       "original": {
         "lang": "en",
-        "title": "Russian streamer arrested after throwing bottle at woman during Pattaya livestream"
-      }
-    },
-    {
-      "id": "thailand-general-3379472-obesity-treatment-expan",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "thailand",
-        "leisure"
-      ],
-      "date": "2026-12-29T00:14:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379472/obesity-treatment-expands",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Лечение ожирения расширяется",
-        "en": "Obesity treatment expands"
-      },
-      "summary": {
-        "ru": "Университетская больница Таммасат расширяет свою программу лечения ожирения, поскольку почти половина населения Таиланда в возрасте 15 лет и старше в настоящее время имеет избыточный вес или страдает ожирением, что вызывает обеспокоенность по поводу связанных с этим хронических заболеваний.",
-        "en": "Thammasat University Hospital is expanding its obesity treatment programme as nearly half of Thailand's population aged 15 and over is now overweight or obese, raising concerns about related chronic diseases."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Obesity treatment expands"
-      }
-    },
-    {
-      "id": "tech-2026-12-29-move-over-shopee-thailand-plans-",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "money",
-        "weather"
-      ],
-      "date": "2026-12-29T04:15:32.000Z",
-      "link": "https://www.khaosodenglish.com/tech/2026/12/29/move-over-shopee-thailand-plans-its-own-online-marketplace/",
-      "image": "images/news/ab53437a1eaa.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Подвинься, Шопи? Таиланд планирует создать собственный онлайн-рынок",
-        "en": "Move over, Shopee? Thailand plans its own online marketplace"
-      },
-      "summary": {
-        "ru": "БАНГКОК — 29 декабря 2026 года. Таиланд готовится к запуску поддерживаемой правительством платформы онлайн-торговли, взимающей с продавцов комиссию в размере 5%, конкурируя с гигантами электронной коммерции Shopee, Lazada и TikTok Shop.",
-        "en": "BANGKOK — 29 December 2026, Thailand is preparing to launch a government-backed online shopping platform charging sellers a 5% commission, taking on e-commerce giants Shopee, Lazada and TikTok Shop."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Move over, Shopee? Thailand plans its own online marketplace"
-      }
-    },
-    {
-      "id": "news-2026-12-29-thai-senator-claims-japanese-eat",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand"
-      ],
-      "date": "2026-12-29T04:04:24.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/29/thai-senator-claims-japanese-eat-raw-fish-because-others-would-steal-it-if-they-took-too-long-to-cook/",
-      "image": "images/news/2d08c894cd47.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Тайский сенатор утверждает, что японцы едят сырую рыбу, потому что другие украли бы ее, если бы они готовили слишком долго",
-        "en": "Thai senator claims Japanese eat raw fish because others would steal it if they took too long to cook"
-      },
-      "summary": {
-        "ru": "БАНГКОК – Тайский сенатор Деча Нуталаи предложил необычное объяснение того, почему японцы едят сырую рыбу, заявив, что из-за большой численности населения страны людям приходилось быстро съедать улов, прежде чем другие могли его украсть.",
-        "en": "BANGKOK — Thai Senator Decha Nutalai has offered an unusual explanation for why Japanese people eat raw fish, claiming that the country’s large population meant people had to eat their catch quickly before others could snatch it away."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Thai senator claims Japanese eat raw fish because others would steal it if they took too long to cook"
+        "title": "Chinese couple arrested for selling ketamine vape pods in Pattaya"
       }
     },
     {
