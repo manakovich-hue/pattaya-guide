@@ -1,6 +1,6 @@
 {
-  "version": 25,
-  "updatedAt": "2026-12-30T03:20:30.106Z",
+  "version": 26,
+  "updatedAt": "2026-12-31T03:30:19.850Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -146,6 +146,32 @@
       "original": {
         "lang": "th",
         "title": "รองบอยลงพื้นที่ตรวจความพร้อมสถานที่จัดงาน Pattaya Countdown 2027 เตรียมเวทีและพื้นที่รองรับนักท่องเที่ยว"
+      }
+    },
+    {
+      "id": "2026-12-29-e0-b8-a3-e0-b8-b2-e0-b8-a2-e0-b8-87-e",
+      "source": "pattaya-city",
+      "official": true,
+      "tags": [
+        "official",
+        "pattaya",
+        "weather"
+      ],
+      "date": "2026-12-29T07:30:19.000Z",
+      "link": "https://pattaya.go.th/2026/12/29/%e0%b8%a3%e0%b8%b2%e0%b8%a2%e0%b8%87%e0%b8%b2%e0%b8%99%e0%b8%84%e0%b8%b8%e0%b8%93%e0%b8%a0%e0%b8%b2%e0%b8%9e%e0%b8%ad%e0%b8%b2%e0%b8%81%e0%b8%b2%e0%b8%a8%e0%b9%83%e0%b8%99%e0%b9%80%e0%b8%82%e0%b8%95-7/",
+      "image": "images/news/4f1c00f5c2a2.jpg",
+      "lang": "th",
+      "title": {
+        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 29 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 14.48 ไมโครกรัม/ลบ.ม.",
+        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 29 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 14.48 ไมโครกรัม/ลบ.ม."
+      },
+      "summary": {
+        "ru": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 29 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 14.48 ไมโครกรัม/ลบ.ม.",
+        "en": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 29 ธันวาคม 2026 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 14.48 ไมโครกรัม/ลบ.ม."
+      },
+      "original": {
+        "lang": "th",
+        "title": "รายงานคุณภาพอากาศในเขตเมืองพัทยา (บริเวณโค้งโรงแรมดุสิตธานี) ประจำวันที่ 29 ธันวาคม 2569 เมื่อเวลา 06.00 น. สามารถตรวจวัดค่าฝุ่นละออง PM 2.5 ได้ 14.48 ไมโครกรัม/ลบ.ม. ซึ่งถือว่าอยู่ในเกณฑ์ 0-15 (สีฟ้า) คุณภาพอากาศดีมาก เหมาะสำหรับกิจกรรมกลางแจ้งและการท่องเที่ยว และตรวจวัดค่าระดับเสียงได้ 51.3 dBA ซึ่งอยู่เกณฑ์สีเขียวน้อยกว่า 55 dBA ค่าระดับเสียงดี"
       }
     },
     {
@@ -397,54 +423,30 @@
       }
     },
     {
-      "id": "thailand-general-3379903-krabi-airport-sees-3-mi",
-      "source": "bangkokpost",
-      "official": false,
-      "tags": [
-        "tourism",
-        "transport"
-      ],
-      "date": "2026-12-29T23:22:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379903/krabi-airport-sees-3-million-passengers-in-2026",
-      "image": "",
-      "lang": "en",
-      "title": {
-        "ru": "Krabi airport sees 3 million passengers in 2026",
-        "en": "Krabi airport sees 3 million passengers in 2026"
-      },
-      "summary": {
-        "ru": "KRABI &mdash; Krabi International Airport handled more than 3 million passengers in 2026, reflecting growing tourism demand and its role in supporting the southern region's economy.",
-        "en": "KRABI &mdash; Krabi International Airport handled more than 3 million passengers in 2026, reflecting growing tourism demand and its role in supporting the southern region's economy."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Krabi airport sees 3 million passengers in 2026"
-      }
-    },
-    {
-      "id": "news-bangkok-2026-12-29-bangkok-reviews-its-2026",
+      "id": "news-international-2026-12-30-us-treasury-claims",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
         "tourism",
-        "weather"
+        "transport",
+        "event"
       ],
-      "date": "2026-12-29T10:52:23.000Z",
-      "link": "https://www.khaosodenglish.com/news/bangkok/2026/12/29/bangkok-reviews-its-2026-achievements-and-unveils-2027-plans-for-skywalks-and-600-bike-sharing-stations/",
-      "image": "images/news/db89ad18384d.jpg",
+      "date": "2026-12-30T09:53:43.000Z",
+      "link": "https://www.khaosodenglish.com/news/international/2026/12/30/us-treasury-claims-role-in-grounding-flight-from-phuket-to-tehran/",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Bangkok reviews its 2026 achievements and unveils 2027 plans for skywalks and 600 bike-sharing stations",
-        "en": "Bangkok reviews its 2026 achievements and unveils 2027 plans for skywalks and 600 bike-sharing stations"
+        "ru": "US Treasury claims role in grounding flight from Phuket to Tehran",
+        "en": "US Treasury claims role in grounding flight from Phuket to Tehran"
       },
       "summary": {
-        "ru": "BANGKOK — 29 December 2026, Bangkok Governor Chadchart Sittipunt has outlined the city’s development plans for 2027, including new skywalk connections, 600 bike-sharing stations and a tourism website designed to draw visitors to neighbourhoods across the…",
-        "en": "BANGKOK — 29 December 2026, Bangkok Governor Chadchart Sittipunt has outlined the city’s development plans for 2027, including new skywalk connections, 600 bike-sharing stations and a tourism website designed to draw visitors to neighbourhoods across the…"
+        "ru": "BANGKOK — 30 December 2026, Iran’s embassy in Bangkok says it will seek compensation for passengers affected by the cancellation of a Mahan Air repatriation flight from Phuket to Tehran.",
+        "en": "BANGKOK — 30 December 2026, Iran’s embassy in Bangkok says it will seek compensation for passengers affected by the cancellation of a Mahan Air repatriation flight from Phuket to Tehran."
       },
       "original": {
         "lang": "en",
-        "title": "Bangkok reviews its 2026 achievements and unveils 2027 plans for skywalks and 600 bike-sharing stations"
+        "title": "US Treasury claims role in grounding flight from Phuket to Tehran"
       }
     },
     {
@@ -476,28 +478,28 @@
       }
     },
     {
-      "id": "thailand-general-3379804-bus-rail-operators-boos",
+      "id": "thailand-general-3379980-us-admits-blocking-thai",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "tourism",
-        "weather"
+        "thailand",
+        "transport"
       ],
-      "date": "2026-12-29T22:53:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379804/bus-rail-operators-boost-services-for-holiday-rush",
+      "date": "2026-12-30T10:50:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3379980/us-admits-blocking-thailandiran-flight",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Bus, rail operators boost services for holiday rush",
-        "en": "Bus, rail operators boost services for holiday rush"
+        "ru": "US admits blocking Thailand-Iran flight",
+        "en": "US admits blocking Thailand-Iran flight"
       },
       "summary": {
-        "ru": "Bus and rail operators are preparing for heavier passenger traffic towards the year-end holiday, with bus services expected to carry 120,000 people and additional train services arranged to meet demand.",
-        "en": "Bus and rail operators are preparing for heavier passenger traffic towards the year-end holiday, with bus services expected to carry 120,000 people and additional train services arranged to meet demand."
+        "ru": "The United States has admitted it was behind efforts to ground a Mahan Air flight from Phuket, where a repatriation service to Iran was cancelled on Christmas Eve.",
+        "en": "The United States has admitted it was behind efforts to ground a Mahan Air flight from Phuket, where a repatriation service to Iran was cancelled on Christmas Eve."
       },
       "original": {
         "lang": "en",
-        "title": "Bus, rail operators boost services for holiday rush"
+        "title": "US admits blocking Thailand-Iran flight"
       }
     },
     {
@@ -551,80 +553,79 @@
       }
     },
     {
-      "id": "news-bangkok-2026-12-30-bangkok-pm2-5-exceeds-sa",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "thailand",
-        "weather"
-      ],
-      "date": "2026-12-30T02:41:56.000Z",
-      "link": "https://www.khaosodenglish.com/news/bangkok/2026/12/30/bangkok-pm2-5-exceeds-safety-standard-with-pathum-wan-recording-highest-level/",
-      "image": "images/news/0932d5004701.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Bangkok PM2.5 exceeds safety standard, with Pathum Wan recording highest level",
-        "en": "Bangkok PM2.5 exceeds safety standard, with Pathum Wan recording highest level"
-      },
-      "summary": {
-        "ru": "30 December 2026 — Bangkok’s average PM2.5 level exceeded Thailand’s air quality standard on Wednesday morning, with Pathum Wan recording the highest concentration in the capital.",
-        "en": "30 December 2026 — Bangkok’s average PM2.5 level exceeded Thailand’s air quality standard on Wednesday morning, with Pathum Wan recording the highest concentration in the capital."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Bangkok PM2.5 exceeds safety standard, with Pathum Wan recording highest level"
-      }
-    },
-    {
-      "id": "thailand-general-3379735-drone-show-coercion-cla",
+      "id": "thailand-general-3380143-hospital-launches-new-o",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "event"
+        "transport"
       ],
-      "date": "2026-12-30T00:08:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379735/drone-show-coercion-claims-nixed",
+      "date": "2026-12-30T22:13:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3380143/hospital-launches-new-online-system",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Drone show coercion claims nixed",
-        "en": "Drone show coercion claims nixed"
+        "ru": "Hospital launches new online system",
+        "en": "Hospital launches new online system"
       },
       "summary": {
-        "ru": "The Buri Ram Office of Learning Encouragement denies allegations that teachers and staff were forced to work behind the scenes at a 10,000-drone display during the province's Red Cross fair and pre-New Year countdown celebrations, insisting that participation…",
-        "en": "The Buri Ram Office of Learning Encouragement denies allegations that teachers and staff were forced to work behind the scenes at a 10,000-drone display during the province's Red Cross fair and pre-New Year countdown celebrations, insisting that participation…"
+        "ru": "Khon Kaen Hospital has launched an online appointment system to cut outpatient waiting times and ease overcrowding as part of the Public Health Ministry's 2027 New Year programme.",
+        "en": "Khon Kaen Hospital has launched an online appointment system to cut outpatient waiting times and ease overcrowding as part of the Public Health Ministry's 2027 New Year programme."
       },
       "original": {
         "lang": "en",
-        "title": "Drone show coercion claims nixed"
+        "title": "Hospital launches new online system"
       }
     },
     {
-      "id": "news-2026-12-30-chinese-couple-arrested-for-sell",
-      "source": "khaosod",
+      "id": "news-pattaya-foreign-tourists-joke-about-having-",
+      "source": "thaiger-pattaya",
       "official": false,
       "tags": [
         "pattaya",
         "thailand",
-        "money",
-        "leisure",
-        "safety"
+        "tourism",
+        "weather",
+        "leisure"
       ],
-      "date": "2026-12-30T03:05:10.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/30/chinese-couple-arrested-for-selling-ketamine-vape-pods-in-pattaya/",
-      "image": "images/news/f3894c8ad675.jpg",
+      "date": "2026-12-30T09:24:21.000Z",
+      "link": "https://thethaiger.com/news/pattaya/foreign-tourists-joke-about-having-pattaya-toddler-as-navigator",
+      "image": "images/news/36f47626db5c.jpg",
       "lang": "en",
       "title": {
-        "ru": "Chinese couple arrested for selling ketamine vape pods in Pattaya",
-        "en": "Chinese couple arrested for selling ketamine vape pods in Pattaya"
+        "ru": "Tourists joke about having Pattaya toddler as navigator",
+        "en": "Tourists joke about having Pattaya toddler as navigator"
       },
       "summary": {
-        "ru": "CHONBURI — 29 December 2026, Pattaya police arrested a Chinese couple suspected of illegally selling ketamine-laced vape pods following an undercover operation, seizing a total of 115 cartridges. The operation was conducted under the direction of Pol. Maj.",
-        "en": "CHONBURI — 29 December 2026, Pattaya police arrested a Chinese couple suspected of illegally selling ketamine-laced vape pods following an undercover operation, seizing a total of 115 cartridges. The operation was conducted under the direction of Pol. Maj."
+        "ru": "Tourists joke about having Pattaya toddler as navigator Legacy A foreign tourists ‘ Bolt ride in Pattaya attracted attention on TikTok after footage showed a young child sitting on the vehicle’s centre console and apparently helping the driver navigate.",
+        "en": "Tourists joke about having Pattaya toddler as navigator Legacy A foreign tourists ‘ Bolt ride in Pattaya attracted attention on TikTok after footage showed a young child sitting on the vehicle’s centre console and apparently helping the driver navigate."
       },
       "original": {
         "lang": "en",
-        "title": "Chinese couple arrested for selling ketamine vape pods in Pattaya"
+        "title": "Tourists joke about having Pattaya toddler as navigator"
+      }
+    },
+    {
+      "id": "news-2026-12-31-young-hawksbill-turtle-rescued-f",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "leisure"
+      ],
+      "date": "2026-12-31T03:13:23.000Z",
+      "link": "https://www.khaosodenglish.com/news/2026/12/31/young-hawksbill-turtle-rescued-from-ghost-fishing-gear-in-phang-nga/",
+      "image": "images/news/9d3dfbdf8807.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Young hawksbill turtle rescued from ghost fishing gear in Phang Nga",
+        "en": "Young hawksbill turtle rescued from ghost fishing gear in Phang Nga"
+      },
+      "summary": {
+        "ru": "PHANG NGA — 30 December 2026, a juvenile hawksbill turtle entangled in abandoned fishing gear was rescued by local fishermen and is now receiving treatment ahead of its eventual release back into the sea.",
+        "en": "PHANG NGA — 30 December 2026, a juvenile hawksbill turtle entangled in abandoned fishing gear was rescued by local fishermen and is now receiving treatment ahead of its eventual release back into the sea."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Young hawksbill turtle rescued from ghost fishing gear in Phang Nga"
       }
     },
     {
