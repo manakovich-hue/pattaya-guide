@@ -1,6 +1,6 @@
 {
-  "version": 26,
-  "updatedAt": "2026-12-31T03:30:19.850Z",
+  "version": 27,
+  "updatedAt": "2027-01-01T03:37:16.383Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -423,30 +423,60 @@
       }
     },
     {
-      "id": "news-international-2026-12-30-us-treasury-claims",
+      "id": "life-2026-12-31-fans-brave-scorching-heat-ahead-",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "thailand",
+        "tourism",
+        "event",
+        "weather",
+        "leisure",
+        "safety"
+      ],
+      "date": "2026-12-31T09:46:50.000Z",
+      "link": "https://www.khaosodenglish.com/life/2026/12/31/fans-brave-scorching-heat-ahead-of-pattaya-countdown-2027/",
+      "image": "images/news/720fadae0467.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Fans brave scorching heat ahead of Pattaya Countdown 2027",
+        "en": "Fans brave scorching heat ahead of Pattaya Countdown 2027"
+      },
+      "summary": {
+        "ru": "CHONBURI — 31 December 2026, enthusiastic fans braved the scorching heat and began gathering outside the Pattaya Countdown 2027 concert venue early on New Year’s Eve, as traffic grew increasingly congested across the coastal city.",
+        "en": "CHONBURI — 31 December 2026, enthusiastic fans braved the scorching heat and began gathering outside the Pattaya Countdown 2027 concert venue early on New Year’s Eve, as traffic grew increasingly congested across the coastal city."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Fans brave scorching heat ahead of Pattaya Countdown 2027"
+      }
+    },
+    {
+      "id": "life-2026-12-31-lisa-had-the-best-year-in-asia-i",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
-        "tourism",
-        "transport",
-        "event"
+        "event",
+        "money",
+        "weather"
       ],
-      "date": "2026-12-30T09:53:43.000Z",
-      "link": "https://www.khaosodenglish.com/news/international/2026/12/30/us-treasury-claims-role-in-grounding-flight-from-phuket-to-tehran/",
-      "image": "",
+      "date": "2026-12-31T11:57:49.000Z",
+      "link": "https://www.khaosodenglish.com/life/2026/12/31/lisa-had-the-best-year-in-asia-in-2026-cnbc-columnists-say/",
+      "image": "images/news/03a2c0b9b3bc.jpg",
       "lang": "en",
       "title": {
-        "ru": "US Treasury claims role in grounding flight from Phuket to Tehran",
-        "en": "US Treasury claims role in grounding flight from Phuket to Tehran"
+        "ru": "Lisa had the best year in Asia in 2026, CNBC columnists say",
+        "en": "Lisa had the best year in Asia in 2026, CNBC columnists say"
       },
       "summary": {
-        "ru": "BANGKOK — 30 December 2026, Iran’s embassy in Bangkok says it will seek compensation for passengers affected by the cancellation of a Mahan Air repatriation flight from Phuket to Tehran.",
-        "en": "BANGKOK — 30 December 2026, Iran’s embassy in Bangkok says it will seek compensation for passengers affected by the cancellation of a Mahan Air repatriation flight from Phuket to Tehran."
+        "ru": "A decade after making her debut with BLACKPINK, Thailand’s Lalisa “Lisa” Manobal is closing out an extraordinary year that has seen her break records, make history and take Thai culture to some of the world’s biggest stages.",
+        "en": "A decade after making her debut with BLACKPINK, Thailand’s Lalisa “Lisa” Manobal is closing out an extraordinary year that has seen her break records, make history and take Thai culture to some of the world’s biggest stages."
       },
       "original": {
         "lang": "en",
-        "title": "US Treasury claims role in grounding flight from Phuket to Tehran"
+        "title": "Lisa had the best year in Asia in 2026, CNBC columnists say"
       }
     },
     {
@@ -478,28 +508,53 @@
       }
     },
     {
-      "id": "thailand-general-3379980-us-admits-blocking-thai",
+      "id": "thailand-general-3380178-thai-pm-defends-blockin",
       "source": "bangkokpost",
       "official": false,
       "tags": [
         "thailand",
         "transport"
       ],
-      "date": "2026-12-30T10:50:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3379980/us-admits-blocking-thailandiran-flight",
+      "date": "2026-12-31T11:45:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3380178/thai-pm-defends-blocking-of-iranian-flight",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "US admits blocking Thailand-Iran flight",
-        "en": "US admits blocking Thailand-Iran flight"
+        "ru": "Thai PM defends blocking of Iranian flight",
+        "en": "Thai PM defends blocking of Iranian flight"
       },
       "summary": {
-        "ru": "The United States has admitted it was behind efforts to ground a Mahan Air flight from Phuket, where a repatriation service to Iran was cancelled on Christmas Eve.",
-        "en": "The United States has admitted it was behind efforts to ground a Mahan Air flight from Phuket, where a repatriation service to Iran was cancelled on Christmas Eve."
+        "ru": "The Thai government blocked an Iranian airline from picking up Iranians in Phuket in order to prevent a conflict involving other countries from spilling into Thailand, Prime Minister Anutin Charnvirakul said on Thursday.",
+        "en": "The Thai government blocked an Iranian airline from picking up Iranians in Phuket in order to prevent a conflict involving other countries from spilling into Thailand, Prime Minister Anutin Charnvirakul said on Thursday."
       },
       "original": {
         "lang": "en",
-        "title": "US admits blocking Thailand-Iran flight"
+        "title": "Thai PM defends blocking of Iranian flight"
+      }
+    },
+    {
+      "id": "tourism-2026-12-31-five-tonne-wild-elephant-raid",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "tourism",
+        "weather"
+      ],
+      "date": "2026-12-31T09:23:20.000Z",
+      "link": "https://www.khaosodenglish.com/tourism/2026/12/31/five-tonne-wild-elephant-raids-tourists-campsite-for-new-year-feast-in-khao-yai/",
+      "image": "images/news/16d01a17a7da.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Five-tonne wild elephant raids tourists’ campsite for New Year feast in Khao Yai",
+        "en": "Five-tonne wild elephant raids tourists’ campsite for New Year feast in Khao Yai"
+      },
+      "summary": {
+        "ru": "NAKHON RATCHASIMA — 31 December 2026, A wild elephant weighing more than five tonnes wandered into a campsite at Khao Yai National Park, helping himself to food prepared by tourists before park officials intervened and guided him back into the forest.",
+        "en": "NAKHON RATCHASIMA — 31 December 2026, A wild elephant weighing more than five tonnes wandered into a campsite at Khao Yai National Park, helping himself to food prepared by tourists before park officials intervened and guided him back into the forest."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Five-tonne wild elephant raids tourists’ campsite for New Year feast in Khao Yai"
       }
     },
     {
@@ -553,27 +608,28 @@
       }
     },
     {
-      "id": "thailand-general-3380143-hospital-launches-new-o",
-      "source": "bangkokpost",
+      "id": "life-2026-12-31-explore-sa-kaeos-ancient-sdok-ko",
+      "source": "khaosod",
       "official": false,
       "tags": [
-        "transport"
+        "tourism",
+        "leisure"
       ],
-      "date": "2026-12-30T22:13:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3380143/hospital-launches-new-online-system",
-      "image": "",
+      "date": "2026-12-31T09:56:14.000Z",
+      "link": "https://www.khaosodenglish.com/life/2026/12/31/explore-sa-kaeos-ancient-sdok-kok-thom-temple-for-free-this-holiday/",
+      "image": "images/news/cea52e97d4a4.jpg",
       "lang": "en",
       "title": {
-        "ru": "Hospital launches new online system",
-        "en": "Hospital launches new online system"
+        "ru": "Explore Sa Kaeo’s ancient Sdok Kok Thom temple for free this holiday",
+        "en": "Explore Sa Kaeo’s ancient Sdok Kok Thom temple for free this holiday"
       },
       "summary": {
-        "ru": "Khon Kaen Hospital has launched an online appointment system to cut outpatient waiting times and ease overcrowding as part of the Public Health Ministry's 2027 New Year programme.",
-        "en": "Khon Kaen Hospital has launched an online appointment system to cut outpatient waiting times and ease overcrowding as part of the Public Health Ministry's 2027 New Year programme."
+        "ru": "SA KAEO — 31 December 2026, tourists are flocking to Sdok Kok Thom Historical Park in Khok Sung district after the Fine Arts Department under the Ministry of Culture announced two days of free admission as a New Year gift to the public.",
+        "en": "SA KAEO — 31 December 2026, tourists are flocking to Sdok Kok Thom Historical Park in Khok Sung district after the Fine Arts Department under the Ministry of Culture announced two days of free admission as a New Year gift to the public."
       },
       "original": {
         "lang": "en",
-        "title": "Hospital launches new online system"
+        "title": "Explore Sa Kaeo’s ancient Sdok Kok Thom temple for free this holiday"
       }
     },
     {
@@ -605,54 +661,29 @@
       }
     },
     {
-      "id": "news-2026-12-31-young-hawksbill-turtle-rescued-f",
-      "source": "khaosod",
+      "id": "thailand-general-3380368-eleven-timorese-held-fo",
+      "source": "bangkokpost",
       "official": false,
       "tags": [
-        "leisure"
-      ],
-      "date": "2026-12-31T03:13:23.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/31/young-hawksbill-turtle-rescued-from-ghost-fishing-gear-in-phang-nga/",
-      "image": "images/news/9d3dfbdf8807.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Young hawksbill turtle rescued from ghost fishing gear in Phang Nga",
-        "en": "Young hawksbill turtle rescued from ghost fishing gear in Phang Nga"
-      },
-      "summary": {
-        "ru": "PHANG NGA — 30 December 2026, a juvenile hawksbill turtle entangled in abandoned fishing gear was rescued by local fishermen and is now receiving treatment ahead of its eventual release back into the sea.",
-        "en": "PHANG NGA — 30 December 2026, a juvenile hawksbill turtle entangled in abandoned fishing gear was rescued by local fishermen and is now receiving treatment ahead of its eventual release back into the sea."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Young hawksbill turtle rescued from ghost fishing gear in Phang Nga"
-      }
-    },
-    {
-      "id": "news-2026-12-22-three-us-navy-ships-with-4000-sa",
-      "source": "khaosod-pattaya",
-      "official": false,
-      "tags": [
-        "pattaya",
-        "thailand",
         "tourism",
-        "leisure"
+        "visa",
+        "safety"
       ],
-      "date": "2026-12-22T11:05:17.000Z",
-      "link": "https://www.khaosodenglish.com/news/2026/12/22/three-us-navy-ships-with-4000-sailors-visit-pattaya-boosting-year-end-economy/",
-      "image": "images/news/76c73bbac228.jpg",
+      "date": "2026-12-31T20:46:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3380368/eleven-timorese-held-for-overstays",
+      "image": "",
       "lang": "en",
       "title": {
-        "ru": "Три корабля ВМС США с 4000 моряками посетили Паттайю, что способствовало росту экономики в конце года",
-        "en": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
+        "ru": "Eleven Timorese held for overstays",
+        "en": "Eleven Timorese held for overstays"
       },
       "summary": {
-        "ru": "По сообщениям, группа ВМС США из трех кораблей, на борту которых находится более 4000 моряков и морских пехотинцев, посещает Таиланд с запланированным заходом в порт. Целью визита является отдых после морских операций и развитие связей между Таиландом и Соединенными Штатами.",
-        "en": "A US Navy group of three ships carrying more than 4,000 sailors and Marines is visiting Thailand for a scheduled port call, according to reports. The visit is for rest after maritime operations and to promote ties between Thailand and the United States."
+        "ru": "SONGKHLA: Immigration police have arrested 11 Timor-Leste nationals in Hat Yai for overstaying their visas while allegedly preparing to travel through Malaysia to Portugal.",
+        "en": "SONGKHLA: Immigration police have arrested 11 Timor-Leste nationals in Hat Yai for overstaying their visas while allegedly preparing to travel through Malaysia to Portugal."
       },
       "original": {
         "lang": "en",
-        "title": "Three US Navy ships with 4,000 sailors visit Pattaya, boosting year-end economy"
+        "title": "Eleven Timorese held for overstays"
       }
     }
   ]
