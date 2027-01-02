@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updatedAt": "2027-01-01T03:37:16.383Z",
+  "version": 28,
+  "updatedAt": "2027-01-02T03:12:28.592Z",
   "sources": [
     {
       "id": "pattaya-city",
@@ -453,30 +453,139 @@
       }
     },
     {
-      "id": "life-2026-12-31-lisa-had-the-best-year-in-asia-i",
+      "id": "news-sports-2027-01-01-floyd-mayweather-in-bangk",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "transport",
+        "event",
+        "weather"
+      ],
+      "date": "2027-01-01T12:13:39.000Z",
+      "link": "https://www.khaosodenglish.com/news/sports/2027/01/01/floyd-mayweather-in-bangkok-for-exhibition-bout-against-matty-floyd/",
+      "image": "images/news/b6eb379215ae.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Floyd Mayweather in Bangkok for exhibition bout against Matty Floyd",
+        "en": "Floyd Mayweather in Bangkok for exhibition bout against Matty Floyd"
+      },
+      "summary": {
+        "ru": "BANGKOK — Floyd Mayweather Jr. is in Bangkok ahead of an exhibition bout against Australian boxer Matty “The Jedi” Floyd, with the American star also sharing glimpses of his visit to the city online.",
+        "en": "BANGKOK — Floyd Mayweather Jr. is in Bangkok ahead of an exhibition bout against Australian boxer Matty “The Jedi” Floyd, with the American star also sharing glimpses of his visit to the city online."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Floyd Mayweather in Bangkok for exhibition bout against Matty Floyd"
+      }
+    },
+    {
+      "id": "thailand-general-3380589-songkhla-eyes-tourism-w",
+      "source": "bangkokpost",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "event",
+        "money"
+      ],
+      "date": "2027-01-02T00:37:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3380589/songkhla-eyes-tourism-windfall",
+      "image": "",
+      "lang": "en",
+      "title": {
+        "ru": "Songkhla eyes tourism windfall",
+        "en": "Songkhla eyes tourism windfall"
+      },
+      "summary": {
+        "ru": "SONGKHLA: New Year countdown celebrations organised by the Tourism Authority of Thailand (TAT) drew large crowds of Thai and foreign tourists, with the four-day holiday expected to generate at least 1 billion baht in tourism revenue for the province.",
+        "en": "SONGKHLA: New Year countdown celebrations organised by the Tourism Authority of Thailand (TAT) drew large crowds of Thai and foreign tourists, with the four-day holiday expected to generate at least 1 billion baht in tourism revenue for the province."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Songkhla eyes tourism windfall"
+      }
+    },
+    {
+      "id": "tech-2027-01-01-thai-fish-sauce-reaches-more-tha",
       "source": "khaosod",
       "official": false,
       "tags": [
         "thailand",
         "event",
         "money",
-        "weather"
+        "leisure"
       ],
-      "date": "2026-12-31T11:57:49.000Z",
-      "link": "https://www.khaosodenglish.com/life/2026/12/31/lisa-had-the-best-year-in-asia-in-2026-cnbc-columnists-say/",
-      "image": "images/news/03a2c0b9b3bc.jpg",
+      "date": "2027-01-01T13:35:33.000Z",
+      "link": "https://www.khaosodenglish.com/tech/2027/01/01/thai-fish-sauce-reaches-more-than-80-countries-as-squid-brand-eyes-further-growth/",
+      "image": "images/news/e066e9a32308.jpg",
       "lang": "en",
       "title": {
-        "ru": "Lisa had the best year in Asia in 2026, CNBC columnists say",
-        "en": "Lisa had the best year in Asia in 2026, CNBC columnists say"
+        "ru": "Thai fish sauce reaches more than 80 countries as Squid Brand eyes further growth",
+        "en": "Thai fish sauce reaches more than 80 countries as Squid Brand eyes further growth"
       },
       "summary": {
-        "ru": "A decade after making her debut with BLACKPINK, Thailand’s Lalisa “Lisa” Manobal is closing out an extraordinary year that has seen her break records, make history and take Thai culture to some of the world’s biggest stages.",
-        "en": "A decade after making her debut with BLACKPINK, Thailand’s Lalisa “Lisa” Manobal is closing out an extraordinary year that has seen her break records, make history and take Thai culture to some of the world’s biggest stages."
+        "ru": "BANGKOK — Thai fish sauce manufacturer Squid Brand is stepping up its global expansion, targeting new groups of consumers with vegan, keto-friendly and premium fish sauces as it seeks to overcome rising shipping costs and growing competition from Vietnamese…",
+        "en": "BANGKOK — Thai fish sauce manufacturer Squid Brand is stepping up its global expansion, targeting new groups of consumers with vegan, keto-friendly and premium fish sauces as it seeks to overcome rising shipping costs and growing competition from Vietnamese…"
       },
       "original": {
         "lang": "en",
-        "title": "Lisa had the best year in Asia in 2026, CNBC columnists say"
+        "title": "Thai fish sauce reaches more than 80 countries as Squid Brand eyes further growth"
+      }
+    },
+    {
+      "id": "featured-2027-01-01-thailand-ends-2026-with-31-6",
+      "source": "khaosod",
+      "official": false,
+      "tags": [
+        "thailand",
+        "tourism",
+        "transport",
+        "money",
+        "leisure"
+      ],
+      "date": "2027-01-01T12:53:10.000Z",
+      "link": "https://www.khaosodenglish.com/featured/2027/01/01/thailand-ends-2026-with-31-68-million-foreign-tourists/",
+      "image": "images/news/9e87deb38745.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Thailand ends 2026 with 31.68 million foreign tourists",
+        "en": "Thailand ends 2026 with 31.68 million foreign tourists"
+      },
+      "summary": {
+        "ru": "BANGKOK — Thailand welcomed 31.68 million foreign tourists in 2026, down 3.93% from the previous year, while tourism revenue from international visitors fell 2.5% to 1.55 trillion baht, the Tourism and Sports Ministry said.",
+        "en": "BANGKOK — Thailand welcomed 31.68 million foreign tourists in 2026, down 3.93% from the previous year, while tourism revenue from international visitors fell 2.5% to 1.55 trillion baht, the Tourism and Sports Ministry said."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Thailand ends 2026 with 31.68 million foreign tourists"
+      }
+    },
+    {
+      "id": "news-2027-01-01-foreign-man-subdued-with-stun-gu",
+      "source": "khaosod-pattaya",
+      "official": false,
+      "tags": [
+        "pattaya",
+        "tourism",
+        "weather",
+        "safety"
+      ],
+      "date": "2027-01-01T12:32:33.000Z",
+      "link": "https://www.khaosodenglish.com/news/2027/01/01/foreign-man-subdued-with-stun-gun-after-damaging-shrine-outside-bang-lamung-police-station/",
+      "image": "images/news/3a895b8ded72.jpg",
+      "lang": "en",
+      "title": {
+        "ru": "Foreign man subdued with stun gun after damaging shrine outside Bang Lamung police station",
+        "en": "Foreign man subdued with stun gun after damaging shrine outside Bang Lamung police station"
+      },
+      "summary": {
+        "ru": "CHON BURI — Police and district officials used a stun gun to subdue a foreign man after he damaged objects at a shrine outside Bang Lamung police station on New Year’s Day.",
+        "en": "CHON BURI — Police and district officials used a stun gun to subdue a foreign man after he damaged objects at a shrine outside Bang Lamung police station on New Year’s Day."
+      },
+      "original": {
+        "lang": "en",
+        "title": "Foreign man subdued with stun gun after damaging shrine outside Bang Lamung police station"
       }
     },
     {
@@ -508,53 +617,28 @@
       }
     },
     {
-      "id": "thailand-general-3380178-thai-pm-defends-blockin",
+      "id": "thailand-politics-3380435-ny-drone-show-sparks-p",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "thailand",
-        "transport"
+        "event",
+        "weather"
       ],
-      "date": "2026-12-31T11:45:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3380178/thai-pm-defends-blocking-of-iranian-flight",
+      "date": "2027-01-01T22:09:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/politics/3380435/ny-drone-show-sparks-political-row",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Thai PM defends blocking of Iranian flight",
-        "en": "Thai PM defends blocking of Iranian flight"
+        "ru": "NY drone show sparks political row",
+        "en": "NY drone show sparks political row"
       },
       "summary": {
-        "ru": "The Thai government blocked an Iranian airline from picking up Iranians in Phuket in order to prevent a conflict involving other countries from spilling into Thailand, Prime Minister Anutin Charnvirakul said on Thursday.",
-        "en": "The Thai government blocked an Iranian airline from picking up Iranians in Phuket in order to prevent a conflict involving other countries from spilling into Thailand, Prime Minister Anutin Charnvirakul said on Thursday."
+        "ru": "A row over allegations that teachers were pressured to attend New Year countdown celebrations in Buri Ram has escalated into a heated exchange between People's Party MP Rukchanok Srinork and political heavyweight Newin Chidchob, who insists that all…",
+        "en": "A row over allegations that teachers were pressured to attend New Year countdown celebrations in Buri Ram has escalated into a heated exchange between People's Party MP Rukchanok Srinork and political heavyweight Newin Chidchob, who insists that all…"
       },
       "original": {
         "lang": "en",
-        "title": "Thai PM defends blocking of Iranian flight"
-      }
-    },
-    {
-      "id": "tourism-2026-12-31-five-tonne-wild-elephant-raid",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "tourism",
-        "weather"
-      ],
-      "date": "2026-12-31T09:23:20.000Z",
-      "link": "https://www.khaosodenglish.com/tourism/2026/12/31/five-tonne-wild-elephant-raids-tourists-campsite-for-new-year-feast-in-khao-yai/",
-      "image": "images/news/16d01a17a7da.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Five-tonne wild elephant raids tourists’ campsite for New Year feast in Khao Yai",
-        "en": "Five-tonne wild elephant raids tourists’ campsite for New Year feast in Khao Yai"
-      },
-      "summary": {
-        "ru": "NAKHON RATCHASIMA — 31 December 2026, A wild elephant weighing more than five tonnes wandered into a campsite at Khao Yai National Park, helping himself to food prepared by tourists before park officials intervened and guided him back into the forest.",
-        "en": "NAKHON RATCHASIMA — 31 December 2026, A wild elephant weighing more than five tonnes wandered into a campsite at Khao Yai National Park, helping himself to food prepared by tourists before park officials intervened and guided him back into the forest."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Five-tonne wild elephant raids tourists’ campsite for New Year feast in Khao Yai"
+        "title": "NY drone show sparks political row"
       }
     },
     {
@@ -608,31 +692,6 @@
       }
     },
     {
-      "id": "life-2026-12-31-explore-sa-kaeos-ancient-sdok-ko",
-      "source": "khaosod",
-      "official": false,
-      "tags": [
-        "tourism",
-        "leisure"
-      ],
-      "date": "2026-12-31T09:56:14.000Z",
-      "link": "https://www.khaosodenglish.com/life/2026/12/31/explore-sa-kaeos-ancient-sdok-kok-thom-temple-for-free-this-holiday/",
-      "image": "images/news/cea52e97d4a4.jpg",
-      "lang": "en",
-      "title": {
-        "ru": "Explore Sa Kaeo’s ancient Sdok Kok Thom temple for free this holiday",
-        "en": "Explore Sa Kaeo’s ancient Sdok Kok Thom temple for free this holiday"
-      },
-      "summary": {
-        "ru": "SA KAEO — 31 December 2026, tourists are flocking to Sdok Kok Thom Historical Park in Khok Sung district after the Fine Arts Department under the Ministry of Culture announced two days of free admission as a New Year gift to the public.",
-        "en": "SA KAEO — 31 December 2026, tourists are flocking to Sdok Kok Thom Historical Park in Khok Sung district after the Fine Arts Department under the Ministry of Culture announced two days of free admission as a New Year gift to the public."
-      },
-      "original": {
-        "lang": "en",
-        "title": "Explore Sa Kaeo’s ancient Sdok Kok Thom temple for free this holiday"
-      }
-    },
-    {
       "id": "news-pattaya-foreign-tourists-joke-about-having-",
       "source": "thaiger-pattaya",
       "official": false,
@@ -661,29 +720,28 @@
       }
     },
     {
-      "id": "thailand-general-3380368-eleven-timorese-held-fo",
+      "id": "thailand-general-3380586-korea-season-ends-on-hi",
       "source": "bangkokpost",
       "official": false,
       "tags": [
-        "tourism",
-        "visa",
-        "safety"
+        "thailand",
+        "leisure"
       ],
-      "date": "2026-12-31T20:46:00.000Z",
-      "link": "https://www.bangkokpost.com/thailand/general/3380368/eleven-timorese-held-for-overstays",
+      "date": "2027-01-01T23:31:00.000Z",
+      "link": "https://www.bangkokpost.com/thailand/general/3380586/korea-season-ends-on-high-note",
       "image": "",
       "lang": "en",
       "title": {
-        "ru": "Eleven Timorese held for overstays",
-        "en": "Eleven Timorese held for overstays"
+        "ru": "Korea Season ends on high note",
+        "en": "Korea Season ends on high note"
       },
       "summary": {
-        "ru": "SONGKHLA: Immigration police have arrested 11 Timor-Leste nationals in Hat Yai for overstaying their visas while allegedly preparing to travel through Malaysia to Portugal.",
-        "en": "SONGKHLA: Immigration police have arrested 11 Timor-Leste nationals in Hat Yai for overstaying their visas while allegedly preparing to travel through Malaysia to Portugal."
+        "ru": "Korea Season 2026 drew 8,075 attendees in Thailand, with organisers highlighting its contribution to bilateral cultural exchange rather than one-sided promotion of Korean culture.",
+        "en": "Korea Season 2026 drew 8,075 attendees in Thailand, with organisers highlighting its contribution to bilateral cultural exchange rather than one-sided promotion of Korean culture."
       },
       "original": {
         "lang": "en",
-        "title": "Eleven Timorese held for overstays"
+        "title": "Korea Season ends on high note"
       }
     }
   ]
